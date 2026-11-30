@@ -6,8 +6,10 @@
 <title>Budžet Crne Gore 2027</title>
 <meta property="og:title" content="Budžet Crne Gore 2027 - otvoreni podaci">
 <meta property="og:description" content="Zarade, penzije, socijalna davanja, ulaganja i fiskalni okvir u Predlogu budžeta za 2027. Svaka brojka sa stranicom zvaničnog dokumenta. Schule, osnovano 2015.">
-<meta property="og:image" content="og.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://radovansusic.github.io/budzet-cg-2027/og.png"><meta property="og:url" content="https://radovansusic.github.io/budzet-cg-2027/"><meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Predlog budžeta Crne Gore za 2027: koristi za građane, finansiranje i fiskalni okvir. Otvoreni podaci, svaka brojka sa stranicom dokumenta.">
+<link rel="canonical" href="https://radovansusic.github.io/budzet-cg-2027/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"Budžet Crne Gore 2027 - Predlog, otvoreni podaci","description":"10.600 stavki Predloga zakona o budžetu Crne Gore za 2027. godinu, svaka sa brojem stranice zvaničnog PDF-a: ekonomska, programska i funkcionalna klasifikacija, fiskalne i makroekonomske projekcije 2026-2029, zaduživanje i garancije.","url":"https://radovansusic.github.io/budzet-cg-2027/","sameAs":"https://github.com/radovansusic/budzet-cg-2027","license":"https://creativecommons.org/licenses/by/4.0/","inLanguage":"sr-Latn-ME","spatialCoverage":"Crna Gora","temporalCoverage":"2026/2029","creator":{"@type":"Organization","name":"Schule","url":"https://schule.co.me","foundingDate":"2015"},"isBasedOn":"https://zakoni.skupstina.me/download/364aeb45-f6c1-4586-a399-9a8e244baba8","distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://radovansusic.github.io/budzet-cg-2027/podaci/posebni_dio_stavke.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://radovansusic.github.io/budzet-cg-2027/podaci/fiskalne_projekcije_2026_2029.csv"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -52,6 +54,7 @@ nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;font-weight
 .tree .leaves{display:grid;gap:10px}.tree .leaf{border:1px solid var(--line);background:var(--bg);padding:12px 14px;border-radius:8px}.tree .leaf b{color:var(--bor)}
 button,select,input{font:16px Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:8px 12px}
 button{cursor:pointer;font-weight:600}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,.pjrow:focus-visible{outline:3px solid var(--stl);outline-offset:2px}
+.aib{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:6px;background:#f6efe4;color:#3c0723;font-weight:700;text-decoration:none}.aib:hover{background:#e4c27a}.lux a.aib{color:#3c0723}
 .pjrow{cursor:pointer}.pjrow:hover{background:var(--pan)}.sub{padding:4px 0 10px 1em;font-size:13px;color:var(--mut)}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}.card{border-top:1px solid var(--gold);padding:12px 0}.card b.big{font-size:24px;display:block}
 table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:13px;color:var(--mut);font-weight:600}td.num,th.num{text-align:right;white-space:nowrap}
@@ -66,7 +69,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 @media(prefers-reduced-motion:no-preference){.grow{transition:width .6s ease}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
 <body>
-<nav class="top" aria-label="Sekcije"><div class="scroll"><a href="#poruka">Poruka</a><a href="#namjena">Namjena</a><a href="#plata">Zarade</a><a href="#penzija">Penzije i porodica</a><a href="#razvoj">Ulaganja</a><a href="#finansiranje">Finansiranje</a><a href="#tok">Kuda ide novac</a><a href="#okvir">Fiskalni okvir</a><a href="#ko">Ko troši</a><a href="#pretraga">Pretraga</a><a href="#provjere">Provjere</a><a href="#metod">Metodologija</a></div></nav>
+<nav class="top" aria-label="Sekcije"><div class="scroll"><a href="#poruka">Poruka</a><a href="#namjena">Namjena</a><a href="#plata">Zarade</a><a href="#penzija">Penzije i porodica</a><a href="#razvoj">Ulaganja</a><a href="#finansiranje">Finansiranje</a><a href="#tok">Kuda ide novac</a><a href="#okvir">Fiskalni okvir</a><a href="#ko">Ko troši</a><a href="#pretraga">Pretraga</a><a href="#pitaj">Pitajte</a><a href="#provjere">Provjere</a><a href="#metod">Metodologija</a></div></nav>
 
 <section class="band lux" id="poruka"><div class="wrap">
  <div class="hero">
@@ -129,7 +132,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 <section class="band lux" id="tok"><div class="wrap">
  <div><h2>Kuda ide novac: 5,03 mlrd EUR na jednom crtežu</h2>
   <p>Lijevo izvori, desno namjene. Ukupan iznos uključuje i otplatu duga koji dospijeva 2027, pa dio izvora čine novi krediti i depoziti države.</p>
-  <div class="legend"><span><i style="background:#9cc8da"></i>prihodi i donacije</span><span><i style="background:#d8b15e"></i>krediti i depoziti</span></div></div>
+  <div class="legend"><span>Svaki izvor i svaka namjena imaju svoju boju; zlatni dio srednjeg stuba su krediti i depoziti.</span></div></div>
  <div style="margin-top:14px"><div class="fig" id="sankey" style="min-height:540px" role="img" aria-label="Tok novca u budžetu 2027"></div></div>
 </div></section>
 
@@ -169,6 +172,14 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
  <div class="ctl"><button id="prev" type="button">Prethodnih 50</button><button id="next" type="button">Sljedećih 50</button></div>
 </div></section>
 
+<section class="band lux" id="pitaj"><div class="wrap grid2">
+ <div><h2>Pitajte o budžetu</h2>
+  <p>Otvorite pitanje u alatu koji koristite. Upit već sadrži adresu ovih otvorenih podataka, pa odgovor može da se osloni na izvorne CSV fajlove i stranice dokumenta.</p>
+  <p class="sm mut">Odgovore AI alata provjerite na navedenoj stranici PDF-a.</p></div>
+ <div><label for="aiq" class="sm">Pitanje</label>
+  <select id="aiq" style="width:100%;margin:6px 0 12px"></select>
+  <div class="ctl" id="aib"></div></div>
+</div></section>
 <section class="band" id="provjere"><div class="wrap grid2">
  <div><h2>Provjereno prije objave</h2><p id="chkLead"></p><p class="mut sm">Provjere se pokreću na svaku izmjenu podataka. Ako jedna padne, objava staje.</p></div>
  <details><summary>Sve provjere</summary><div id="chk"></div></details>
@@ -240,11 +251,15 @@ function sankey(){const el=$('#sankey'),s=svgIn(el),W=el.clientWidth,H=el.client
  const bor=css('--bor',E),stl=css('--stl',E),ink=css('--ink',E),mut=css('--mut',E),bg=css('--bg',E);let y=top,o='';
  const ln=L.map(x=>{const h=x[1]*sc,r={n:x,y,h};y+=h+gap;return r});y=top;const rn=R.map(x=>{const h=x[1]*sc,r={n:x,y,h};y+=h+gap;return r});
  const band=(x1,y1,x2,y2,h,c,op)=>{const m=(x1+x2)/2;return `<path d="M${x1},${y1}C${m},${y1} ${m},${y2} ${x2},${y2}L${x2},${y2+h}C${m},${y2+h} ${m},${y1+h} ${x1},${y1+h}Z" fill="${c}" opacity="${op}"/>`};
- let my=midY;ln.forEach((r,i)=>{const d=i>=L.length-2;o+=band(lx+nw,r.y,mx,my,r.h,d?bor:stl,d?.6:.32);my+=r.h});my=midY;rn.forEach(r=>{o+=band(mx+nw,my,rx,r.y,r.h,ink,.16);my+=r.h});
- const dh=(L[L.length-1][1]+L[L.length-2][1])*sc;o+=`<rect x="${mx}" y="${midY}" width="${nw}" height="${midH-dh}" fill="${stl}"/><rect x="${mx}" y="${midY+midH-dh}" width="${nw}" height="${dh}" fill="${bor}"/>`;
+ const SC=['#7fc4c9','#9fd3a8','#8fb8e8','#b9a6e8','#7fa6c9','#c9d6a0','#a8c5b8','#e0b0c8','#c0c0d8','#e4c27a','#f0a560'];
+ const UC=['#e89bb8','#e4c27a','#f6efe4','#9cc8da','#b9a6e8','#9fd3a8','#f0a560','#c9b6a8','#8fb8e8','#d8c7cf'];
+ let my=midY;ln.forEach((r,i)=>{o+=band(lx+nw,r.y,mx,my,r.h,SC[i%SC.length],i>=L.length-2?.78:.62);my+=r.h});
+ my=midY;rn.forEach((r,i)=>{o+=band(mx+nw,my,rx,r.y,r.h,UC[i%UC.length],.55);my+=r.h});
+ const dh=(L[L.length-1][1]+L[L.length-2][1])*sc;o+=`<rect x="${mx}" y="${midY}" width="${nw}" height="${midH-dh}" fill="#f6efe4"/><rect x="${mx}" y="${midY+midH-dh}" width="${nw}" height="${dh}" fill="#e4c27a"/>`;
+ if(!n)o+=`<text x="${mx+nw/2}" y="${Math.max(14,midY-8)}" text-anchor="middle" font-size="12" font-weight="700" fill="${ink}">Budžet ${f0(Tt)}</text>`;
  const lab=(r,x,a)=>r.h<(n?9:11)?'':`<text x="${x}" y="${r.y+r.h/2+4}" text-anchor="${a}" font-size="${n?11:12}" fill="${ink}" ${n?`paint-order="stroke" stroke="${bg}" stroke-width="3"`:''}><tspan font-weight="600">${esc(n?(SH[r.n[0]]||r.n[0].split(' ')[0]):r.n[0])}</tspan> ${f0(r.n[1])}</text>`;
- ln.forEach((r,i)=>{o+=`<rect x="${lx}" y="${r.y}" width="${nw}" height="${r.h}" fill="${i>=L.length-2?bor:stl}"/>`+(n?lab(r,lx+nw+4,'start'):lab(r,lx-6,'end'))});
- rn.forEach(r=>{o+=`<rect x="${rx}" y="${r.y}" width="${nw}" height="${r.h}" fill="${ink}" opacity=".85"/>`+(n?lab(r,rx-4,'end'):lab(r,rx+nw+6,'start'))});
+ ln.forEach((r,i)=>{o+=`<rect x="${lx}" y="${r.y}" width="${nw}" height="${r.h}" fill="${SC[i%SC.length]}"/>`+(n?lab(r,lx+nw+4,'start'):lab(r,lx-6,'end'))});
+ rn.forEach((r,i)=>{o+=`<rect x="${rx}" y="${r.y}" width="${nw}" height="${r.h}" fill="${UC[i%UC.length]}"/>`+(n?lab(r,rx-4,'end'):lab(r,rx+nw+6,'start'))});
  s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=o+`<text x="${W/2}" y="${H-4}" text-anchor="middle" font-size="11" fill="${mut}">mil EUR · član 3 zakona, str. 3-6</text>`}
 
 function squarify(items,x,y,w,h){const out=[],tot=items.reduce((a,b)=>a+b.v,0);let rest=items.slice(),X=x,Y=y,Wd=w,Ht=h;
@@ -285,6 +300,12 @@ function rest(){
  const f=['opsti_dio_ekonomska.csv','posebni_dio_stavke.csv','fiskalne_projekcije_2026_2029.csv','zaduzivanje_garancije.csv','makro_projekcije_2026_2029.csv','srednjorocni_okvir_2027_2029.csv'];
  $('#dl').innerHTML=f.map(x=>`<li><a href="podaci/${x}">${x}</a></li>`).join('')+`<li><a href="${URL0}">Izvorni PDF, portal Skupštine</a></li>`;$('#hash').textContent='SHA-256 izvornog PDF-a: '+D.izvor.sha256}
 
+const REPO='https://github.com/radovansusic/budzet-cg-2027';
+const QS=['Koliko iznosi deficit Crne Gore za 2027. i kako se finansira?','Šta Euro model mijenja u neto zaradi i penzijama 2027?','Koji su najveći kapitalni projekti u budžetu za 2027?','Koliko država plaća kamata i otplate duga u 2027?','Kako se mijenjaju prihodi od PDV-a i doprinosa 2026-2027?'];
+function ai(){const sel=$('#aiq');sel.innerHTML=QS.map((q,i)=>`<option value="${i}">${esc(q)}</option>`).join('');
+ const go=()=>{const q=QS[sel.value]+` Koristi otvorene podatke Predloga budžeta Crne Gore za 2027. na ${REPO} (CSV u folderu podaci/final, svaka stavka ima broj stranice zvaničnog PDF-a) i navedi stranice.`,e=encodeURIComponent(q);
+  $('#aib').innerHTML=[['Perplexity',`https://www.perplexity.ai/search?q=${e}`],['ChatGPT',`https://chatgpt.com/?q=${e}`],['Claude',`https://claude.ai/new?q=${e}`]].map(([n,u])=>`<a class="aib" href="${u}" target="_blank" rel="noopener">${n}</a>`).join('')};
+ sel.addEventListener('change',go);go()}
 let S=null,F=[],off=0;
 function filt(){if(!S)return;const q=$('#q').value.trim().toLowerCase(),p=$('#fpj').value,e=$('#fek').value;
  F=S.r.filter(r=>(p===''||r[0]==p)&&(e===''||r[3]==e)&&(!q||(S.pj[r[0]][1]+' '+S.pr[r[1]][1]+' '+S.ak[r[2]][1]+' '+S.ak[r[2]][0]+' '+S.ek[r[3]][1]+' '+S.ek[r[3]][0]).toLowerCase().includes(q)));F.sort((a,b)=>b[5]-a[5]);off=0;tbl()}
@@ -292,7 +313,7 @@ function tbl(){const t=F.reduce((s,r)=>s+r[5],0);$('#tot').innerHTML=`<b>${f0(F.
  $('#tbl tbody').innerHTML=F.slice(off,off+50).map(r=>`<tr><td>${esc(S.pj[r[0]][1])}</td><td class="sm">${esc(S.ak[r[2]][0])} ${esc(S.ak[r[2]][1])}</td><td class="sm">${esc(S.ek[r[3]][0])} ${esc(S.ek[r[3]][1])}${r[4]?' · f. '+esc(r[4]):''}</td><td class="num">${f2(r[5])}</td><td>${pg(r[6])}</td></tr>`).join('')||'<tr><td colspan="5">Nema stavki za ovaj upit.</td></tr>';
  $('#prev').disabled=off==0;$('#next').disabled=off+50>=F.length}
 
-fetch('data.json').then(r=>r.json()).then(d=>{D=d;URL0=d.izvor.url;kpis();pillars();tree();pjs();rest();
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;URL0=d.izvor.url;kpis();pillars();tree();pjs();rest();ai();
  obs($('#dumb'),dumb);obs($('#tm'),tm);$('#tmRef').innerHTML=`Izdaci po namjeni bez šifara 46 (otplata glavnice i obaveza), zbir stavki posebnog dijela, mil EUR. Sumarni pregled po funkcijama ${pg(666)}. Manje oblasti: `+D.fun.filter(f=>f[2]<100).map(f=>`${esc(f[1])} ${f0(f[2])}`).join(', ')+'.';obs($('#wf'),wf);obs($('#sankey'),sankey);
  const df=D.fisk['Gotovinski suficit/deficit'],yr=['2026','2027','2028','2029'];
  obs($('#defc'),()=>line($('#defc'),['2026','2027','2028','2029'],[{v:yr.map(y=>-df.g[y][1]),c:'--bor',up:1},{v:yr.map(y=>-df.c[y][1]),c:'--stl'}],0,8,[3,'granica 3%'],'%'));
