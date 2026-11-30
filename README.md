@@ -6,7 +6,17 @@ Predlog zakona o budžetu Crne Gore za 2027. godinu, od ukupnih brojki do poslje
 
 - Izvor: PDF od 1.805 stranica sa portala Skupštine Crne Gore, preuzet 30.11.2026. ([link](https://zakoni.skupstina.me/download/364aeb45-f6c1-4586-a399-9a8e244baba8))
 - SHA-256: `84ef196f79f90390ef63d5ded7f6b6542efa2929fcbdf75e81207d0817779e1d`
-- Interaktivni prikaz: `web/index.html` (GitHub Pages se objavljuje automatski sa grane `main`)
+- Interaktivni prikaz: **https://radovansusic.github.io/budzet-cg-2027/** (objavljuje se automatski sa grane `main`)
+
+| Najveće promjene | Namjena: gdje ide novac |
+|---|---|
+| ![Zarade prije i poslije](docs/poruka.png) | ![Treemap po namjeni](docs/namjena.png) |
+| **Tok novca: 5,03 mlrd EUR** | **Finansiranje: doprinosi i porezi** |
+| ![Tok novca](docs/tok-novca.png) | ![Vodopad prihoda](docs/finansiranje.png) |
+| **Fiskalni okvir 2026-2029** | **Kapitalna ulaganja** |
+| ![Deficit, dug, otplate](docs/fiskalni-okvir.png) | ![Kapitalni projekti i okvir zaduženja](docs/ulaganja.png) |
+
+Grafikoni na stranici su interaktivni: klik na oblast u prikazu po namjeni otvara njene grupe, klik na grupu ili na namjenu u toku novca filtrira pretragu svih stavki.
 
 ## Ključne brojke
 

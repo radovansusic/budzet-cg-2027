@@ -55,7 +55,11 @@ nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;font-weight
 button,select,input{font:16px Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:8px 12px}
 button{cursor:pointer;font-weight:600}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,.pjrow:focus-visible{outline:3px solid var(--stl);outline-offset:2px}
 .aib{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:6px;background:#f6efe4;color:#3c0723;font-weight:700;text-decoration:none}.aib:hover{background:#e4c27a}.lux a.aib{color:#3c0723}
-.pjrow{cursor:pointer}.pjrow:hover{background:var(--pan)}.sub{padding:4px 0 10px 1em;font-size:13px;color:var(--mut)}
+.pjrow{cursor:pointer}
+.fig svg [data-k]{cursor:pointer}.fig svg .bd{transition:opacity .2s}.fig svg.hl .bd{opacity:.12!important}.fig svg.hl .bd.on{opacity:.9!important}
+.chip{display:inline-flex;align-items:center;gap:8px;background:var(--bor);color:#fff;border-radius:999px;padding:4px 6px 4px 14px;font-size:14px;margin:0 0 10px}.chip button{min-height:32px;padding:2px 10px;border-radius:999px;border:0;background:rgba(255,255,255,.2);color:#fff}
+.tmbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:10px 0}.tmbar button[hidden]{display:none}
+.hint{font-size:13px;color:var(--mut)}.pjrow:hover{background:var(--pan)}.sub{padding:4px 0 10px 1em;font-size:13px;color:var(--mut)}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}.card{border-top:1px solid var(--gold);padding:12px 0}.card b.big{font-size:24px;display:block}
 table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:13px;color:var(--mut);font-weight:600}td.num,th.num{text-align:right;white-space:nowrap}
 .ctl{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.ctl input{flex:1 1 260px}.ctl select{flex:1 1 220px;max-width:100%}
@@ -92,6 +96,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 <section class="band bandc" id="namjena"><div class="wrap">
  <h2>Namjena: gdje ide 3,83 mlrd EUR, bez otplate glavnice duga</h2>
  <p>Izdaci po funkcionalnoj klasifikaciji (COFOG). Površina polja je iznos; unutar svake oblasti su njene grupe. Socijalna zaštita, sa penzijama, čini više od trećine.</p>
+ <div class="tmbar"><button type="button" id="tmBack" hidden>← Sve oblasti</button><span class="hint" id="tmHint">Kliknite oblast za njene grupe, zatim grupu za stavke u pretrazi.</span></div>
  <div class="fig" id="tm" style="min-height:460px" role="img" aria-label="Izdaci po namjeni, treemap"></div>
  <p class="mut sm" id="tmRef"></p>
 </div></section>
@@ -131,7 +136,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 
 <section class="band lux" id="tok"><div class="wrap">
  <div><h2>Kuda ide novac: 5,03 mlrd EUR na jednom crtežu</h2>
-  <p>Lijevo izvori, desno namjene. Ukupan iznos uključuje i otplatu duga koji dospijeva 2027, pa dio izvora čine novi krediti i depoziti države.</p>
+  <p>Lijevo izvori, desno namjene. Pređite mišem preko polja da istaknete tok; kliknite namjenu za njene stavke u pretrazi. Ukupan iznos uključuje i otplatu duga koji dospijeva 2027, pa dio izvora čine novi krediti i depoziti države.</p>
   <div class="legend"><span>Svaki izvor i svaka namjena imaju svoju boju; zlatni dio srednjeg stuba su krediti i depoziti.</span></div></div>
  <div style="margin-top:14px"><div class="fig" id="sankey" style="min-height:540px" role="img" aria-label="Tok novca u budžetu 2027"></div></div>
 </div></section>
@@ -167,7 +172,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
  <div class="ctl"><input id="q" type="search" placeholder="Npr. dječiji dodaci, Bar-Boljare, vrtić" aria-label="Pretraga">
   <select id="fpj" aria-label="Potrošačka jedinica"><option value="">Sve potrošačke jedinice</option></select>
   <select id="fek" aria-label="Ekonomska klasifikacija"><option value="">Sve ekonomske stavke</option></select></div>
- <div class="tot" id="tot">Učitavam stavke…</div>
+ <div id="chipBox"></div><div class="tot" id="tot">Učitavam stavke…</div>
  <div class="scroll"><table class="stack" id="tbl"><thead><tr><th>Potrošačka jedinica</th><th>Aktivnost</th><th>Stavka</th><th class="num">Iznos EUR</th><th>PDF</th></tr></thead><tbody></tbody></table></div>
  <div class="ctl"><button id="prev" type="button">Prethodnih 50</button><button id="next" type="button">Sljedećih 50</button></div>
 </div></section>
@@ -253,13 +258,13 @@ function sankey(){const el=$('#sankey'),s=svgIn(el),W=el.clientWidth,H=el.client
  const band=(x1,y1,x2,y2,h,c,op)=>{const m=(x1+x2)/2;return `<path d="M${x1},${y1}C${m},${y1} ${m},${y2} ${x2},${y2}L${x2},${y2+h}C${m},${y2+h} ${m},${y1+h} ${x1},${y1+h}Z" fill="${c}" opacity="${op}"/>`};
  const SC=['#7fc4c9','#9fd3a8','#8fb8e8','#b9a6e8','#7fa6c9','#c9d6a0','#a8c5b8','#e0b0c8','#c0c0d8','#e4c27a','#f0a560'];
  const UC=['#e89bb8','#e4c27a','#f6efe4','#9cc8da','#b9a6e8','#9fd3a8','#f0a560','#c9b6a8','#8fb8e8','#d8c7cf'];
- let my=midY;ln.forEach((r,i)=>{o+=band(lx+nw,r.y,mx,my,r.h,SC[i%SC.length],i>=L.length-2?.78:.62);my+=r.h});
- my=midY;rn.forEach((r,i)=>{o+=band(mx+nw,my,rx,r.y,r.h,UC[i%UC.length],.55);my+=r.h});
+ let my=midY;ln.forEach((r,i)=>{o+=band(lx+nw,r.y,mx,my,r.h,SC[i%SC.length],i>=L.length-2?.78:.62).replace('<path','<path class="bd s'+i+'"');my+=r.h});
+ my=midY;rn.forEach((r,i)=>{o+=band(mx+nw,my,rx,r.y,r.h,UC[i%UC.length],.55).replace('<path','<path class="bd u'+i+'"');my+=r.h});
  const dh=(L[L.length-1][1]+L[L.length-2][1])*sc;o+=`<rect x="${mx}" y="${midY}" width="${nw}" height="${midH-dh}" fill="#f6efe4"/><rect x="${mx}" y="${midY+midH-dh}" width="${nw}" height="${dh}" fill="#e4c27a"/>`;
  if(!n)o+=`<text x="${mx+nw/2}" y="${Math.max(14,midY-8)}" text-anchor="middle" font-size="12" font-weight="700" fill="${ink}">Budžet ${f0(Tt)}</text>`;
- const lab=(r,x,a)=>r.h<(n?9:11)?'':`<text x="${x}" y="${r.y+r.h/2+4}" text-anchor="${a}" font-size="${n?11:12}" fill="${ink}" ${n?`paint-order="stroke" stroke="${bg}" stroke-width="3"`:''}><tspan font-weight="600">${esc(n?(SH[r.n[0]]||r.n[0].split(' ')[0]):r.n[0])}</tspan> ${f0(r.n[1])}</text>`;
- ln.forEach((r,i)=>{o+=`<rect x="${lx}" y="${r.y}" width="${nw}" height="${r.h}" fill="${SC[i%SC.length]}"/>`+(n?lab(r,lx+nw+4,'start'):lab(r,lx-6,'end'))});
- rn.forEach((r,i)=>{o+=`<rect x="${rx}" y="${r.y}" width="${nw}" height="${r.h}" fill="${UC[i%UC.length]}"/>`+(n?lab(r,rx-4,'end'):lab(r,rx+nw+6,'start'))});
+ const lab=(r,x,a)=>r.h<(n?9:11)?'':`<text pointer-events="none" x="${x}" y="${r.y+r.h/2+4}" text-anchor="${a}" font-size="${n?11:12}" fill="${ink}" ${n?`paint-order="stroke" stroke="${bg}" stroke-width="3"`:''}><tspan font-weight="600">${esc(n?(SH[r.n[0]]||r.n[0].split(' ')[0]):r.n[0])}</tspan> ${f0(r.n[1])}</text>`;
+ ln.forEach((r,i)=>{o+=`<rect data-k="s${i}" x="${lx-(n?0:60)}" y="${r.y}" width="${nw+(n?40:60)}" height="${Math.max(r.h,6)}" fill="transparent"><title>${esc(r.n[0])}: ${f1(r.n[1])} mil EUR</title></rect><rect x="${lx}" y="${r.y}" width="${nw}" height="${r.h}" fill="${SC[i%SC.length]}" pointer-events="none"/>`+(n?lab(r,lx+nw+4,'start'):lab(r,lx-6,'end'))});
+ rn.forEach((r,i)=>{o+=`<rect data-k="u${i}" x="${rx}" y="${r.y}" width="${nw+(n?0:180)}" height="${Math.max(r.h,6)}" fill="transparent"><title>${esc(r.n[0])}: ${f1(r.n[1])} mil EUR - kliknite za stavke</title></rect><rect x="${rx}" y="${r.y}" width="${nw}" height="${r.h}" fill="${UC[i%UC.length]}" pointer-events="none"/>`+(n?lab(r,rx-4,'end'):lab(r,rx+nw+6,'start'))});
  s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=o+`<text x="${W/2}" y="${H-4}" text-anchor="middle" font-size="11" fill="${mut}">mil EUR · član 3 zakona, str. 3-6</text>`}
 
 function squarify(items,x,y,w,h){const out=[],tot=items.reduce((a,b)=>a+b.v,0);let rest=items.slice(),X=x,Y=y,Wd=w,Ht=h;
@@ -268,13 +273,17 @@ function squarify(items,x,y,w,h){const out=[],tot=items.reduce((a,b)=>a+b.v,0);l
   const rs=row.reduce((a,b)=>a+b.v,0)/sum*area,thick=rs/short;let off=0;
   for(const it of row){const len=it.v/sum*area/thick;if(Wd>=Ht)out.push({...it,x:X,y:Y+off,w:thick,h:len});else out.push({...it,x:X+off,y:Y,w:len,h:thick});off+=len}
   if(Wd>=Ht){X+=thick;Wd-=thick}else{Y+=thick;Ht-=thick}rest=rest.slice(row.length)}return out}
-function tm(){const el=$('#tm'),s=svgIn(el),W=el.clientWidth,H=el.clientHeight;if(!W)return;const n=W<560,mx=D.fun[0][2];
- const top=squarify(D.fun.map(f=>({v:f[2],f})),0,0,W,H);let o='';
- top.forEach((r,i)=>{const op=.42+.58*Math.sqrt(r.f[2]/mx),pad=2;o+=`<rect x="${r.x+pad}" y="${r.y+pad}" width="${Math.max(0,r.w-pad*2)}" height="${Math.max(0,r.h-pad*2)}" fill="#630D3D" opacity="${op}" rx="3"/>`;
-  const kids=r.w>120&&r.h>110?squarify(r.f[3].filter(k=>k[2]>0).map(k=>({v:k[2],k})),r.x+6,r.y+48,r.w-12,r.h-54):[];
-  kids.forEach(k=>{o+=`<rect x="${k.x+1}" y="${k.y+1}" width="${Math.max(0,k.w-2)}" height="${Math.max(0,k.h-2)}" fill="none" stroke="rgba(246,241,233,.35)"/>`;if(k.w>96&&k.h>34)o+=`<text x="${k.x+7}" y="${k.y+17}" font-size="11" fill="#f6f1e9" opacity=".9">${esc(k.k[1].length>Math.floor(k.w/6.2)?k.k[1].slice(0,Math.floor(k.w/6.2)-1)+'…':k.k[1])}</text><text x="${k.x+7}" y="${k.y+30}" font-size="11" fill="#e4c27a">${f0(k.k[2])}</text>`});
-  if(r.w>70&&r.h>36){const nm=r.f[1],mxc=Math.floor((r.w-14)/7.4);o+=`<text x="${r.x+10}" y="${r.y+22}" font-size="${n?12:14}" font-weight="700" fill="#fbf7f0">${esc(nm.length>mxc?nm.slice(0,mxc-1)+'…':nm)}</text><text x="${r.x+10}" y="${r.y+40}" font-size="13" fill="#e4c27a" font-weight="600">${r.w>150?f0(r.f[2])+' mil · '+f1(r.f[2]/D.fun_ukupno*100)+'%':f0(r.f[2])}</text>`}
-  else if(r.w>40&&r.h>18)o+=`<text x="${r.x+6}" y="${r.y+15}" font-size="10" fill="#fbf7f0">${f0(r.f[2])}</text>`});
+let tmZ=null;
+function tm(){const el=$('#tm'),s=svgIn(el),W=el.clientWidth,H=el.clientHeight;if(!W)return;const n=W<560;let o='';
+ const lab=(x,y,w,h,t1,t2,big)=>{if(w<44||h<20)return'';const mc=Math.floor((w-14)/(big?7.6:6.4));const tt=t1.length>mc?t1.slice(0,Math.max(1,mc-1))+'…':t1;return `<text x="${x+9}" y="${y+(big?22:17)}" font-size="${big?(n?12:14):11}" font-weight="${big?700:500}" fill="#fbf7f0" pointer-events="none">${esc(tt)}</text>`+(h>40?`<text x="${x+9}" y="${y+(big?40:32)}" font-size="${big?13:11}" font-weight="600" fill="#e4c27a" pointer-events="none">${t2}</text>`:'')};
+ if(tmZ===null){const mx=D.fun[0][2];const top=squarify(D.fun.map((f,i)=>({v:f[2],f,i})),0,0,W,H);
+  top.forEach(r=>{const op=.42+.58*Math.sqrt(r.f[2]/mx);o+=`<g data-k="d${r.i}"><title>${esc(r.f[1])}: ${f1(r.f[2])} mil EUR (${f1(r.f[2]/D.fun_ukupno*100)}%) - kliknite za grupe</title><rect x="${r.x+2}" y="${r.y+2}" width="${Math.max(0,r.w-4)}" height="${Math.max(0,r.h-4)}" fill="#630D3D" opacity="${op}" rx="3"/>`;
+   if(r.w>120&&r.h>110)squarify(r.f[3].filter(k=>k[2]>0).map(k=>({v:k[2],k})),r.x+6,r.y+48,r.w-12,r.h-54).forEach(k=>{o+=`<rect x="${k.x+1}" y="${k.y+1}" width="${Math.max(0,k.w-2)}" height="${Math.max(0,k.h-2)}" fill="none" stroke="rgba(246,241,233,.35)" pointer-events="none"/>`+(k.w>96&&k.h>34?lab(k.x,k.y,k.w,k.h,k.k[1],f0(k.k[2]),0):'')});
+   o+=lab(r.x,r.y,r.w,r.h,r.f[1],r.w>150?f0(r.f[2])+' mil · '+f1(r.f[2]/D.fun_ukupno*100)+'%':f0(r.f[2]),1)+'</g>'});
+  $('#tmBack').hidden=true;$('#tmHint').textContent='Kliknite oblast za njene grupe, zatim grupu za stavke u pretrazi.'}
+ else{const f=D.fun[tmZ],ks=f[3].filter(k=>k[2]>0),mx=ks[0][2];squarify(ks.map(k=>({v:k[2],k})),0,0,W,H).forEach(r=>{const op=.45+.55*Math.sqrt(r.k[2]/mx);
+   o+=`<g data-k="g${r.k[0]}"><title>${esc(r.k[1])}: ${f1(r.k[2])} mil EUR - kliknite za stavke</title><rect x="${r.x+2}" y="${r.y+2}" width="${Math.max(0,r.w-4)}" height="${Math.max(0,r.h-4)}" fill="#630D3D" opacity="${op}" rx="3"/>${lab(r.x,r.y,r.w,r.h,r.k[1],f1(r.k[2])+' mil · '+f1(r.k[2]/f[2]*100)+'%',1)}</g>`});
+  $('#tmBack').hidden=false;$('#tmHint').textContent=`${f[1]}: ${f1(f[2])} mil EUR. Kliknite grupu za njene stavke.`}
  s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=o}
 let pjAll=false;function pjs(){const a=pjAll?D.pj:D.pj.slice(0,12),mx=D.pj[0][2];
  $('#pjs').innerHTML=a.map((x,i)=>`<div class="row pjrow" tabindex="0" role="button" aria-expanded="false" data-i="${i}"><div>${esc(x[1])}</div><div class="bw"><div class="bar grow" style="width:${Math.max(.3,x[2]/mx*100)}%"></div></div><div class="v">${f1(x[2])}</div></div><div class="sub" hidden id="pjs${i}">${x[4].map(p=>`${esc(p[0])} ${esc(p[1])}: <b>${f1(p[2])}</b> mil`).join('<br>')}<br>${pg(x[3])}</div>`).join('');
@@ -306,15 +315,23 @@ function ai(){const sel=$('#aiq');sel.innerHTML=QS.map((q,i)=>`<option value="${
  const go=()=>{const q=QS[sel.value]+` Koristi otvorene podatke Predloga budžeta Crne Gore za 2027. na ${REPO} (CSV u folderu podaci/final, svaka stavka ima broj stranice zvaničnog PDF-a) i navedi stranice.`,e=encodeURIComponent(q);
   $('#aib').innerHTML=[['Perplexity',`https://www.perplexity.ai/search?q=${e}`],['ChatGPT',`https://chatgpt.com/?q=${e}`],['Claude',`https://claude.ai/new?q=${e}`]].map(([n,u])=>`<a class="aib" href="${u}" target="_blank" rel="noopener">${n}</a>`).join('')};
  sel.addEventListener('change',go);go()}
-let S=null,F=[],off=0;
+let S=null,F=[],off=0,XF=null;
+function setXF(label,fn){XF={label,fn};$('#chipBox').innerHTML=`<span class="chip">${esc(label)}<button type="button" id="chipX" aria-label="Ukloni filter">✕</button></span>`;$('#chipX').onclick=()=>{XF=null;$('#chipBox').innerHTML='';filt()};filt();$('#pretraga').scrollIntoView({behavior:'smooth'})}
 function filt(){if(!S)return;const q=$('#q').value.trim().toLowerCase(),p=$('#fpj').value,e=$('#fek').value;
- F=S.r.filter(r=>(p===''||r[0]==p)&&(e===''||r[3]==e)&&(!q||(S.pj[r[0]][1]+' '+S.pr[r[1]][1]+' '+S.ak[r[2]][1]+' '+S.ak[r[2]][0]+' '+S.ek[r[3]][1]+' '+S.ek[r[3]][0]).toLowerCase().includes(q)));F.sort((a,b)=>b[5]-a[5]);off=0;tbl()}
+ F=S.r.filter(r=>(!XF||XF.fn(r))&&(p===''||r[0]==p)&&(e===''||r[3]==e)&&(!q||(S.pj[r[0]][1]+' '+S.pr[r[1]][1]+' '+S.ak[r[2]][1]+' '+S.ak[r[2]][0]+' '+S.ek[r[3]][1]+' '+S.ek[r[3]][0]).toLowerCase().includes(q)));F.sort((a,b)=>b[5]-a[5]);off=0;tbl()}
 function tbl(){const t=F.reduce((s,r)=>s+r[5],0);$('#tot').innerHTML=`<b>${f0(F.length)}</b> stavki · ukupno <b>${f2(t)} EUR</b>`+(F.length?` · prikaz ${off+1}-${Math.min(off+50,F.length)}`:'');
  $('#tbl tbody').innerHTML=F.slice(off,off+50).map(r=>`<tr><td>${esc(S.pj[r[0]][1])}</td><td class="sm">${esc(S.ak[r[2]][0])} ${esc(S.ak[r[2]][1])}</td><td class="sm">${esc(S.ek[r[3]][0])} ${esc(S.ek[r[3]][1])}${r[4]?' · f. '+esc(r[4]):''}</td><td class="num">${f2(r[5])}</td><td>${pg(r[6])}</td></tr>`).join('')||'<tr><td colspan="5">Nema stavki za ovaj upit.</td></tr>';
  $('#prev').disabled=off==0;$('#next').disabled=off+50>=F.length}
 
 fetch('data.json').then(r=>r.json()).then(d=>{D=d;URL0=d.izvor.url;kpis();pillars();tree();pjs();rest();ai();
- obs($('#dumb'),dumb);obs($('#tm'),tm);$('#tmRef').innerHTML=`Izdaci po namjeni bez šifara 46 (otplata glavnice i obaveza), zbir stavki posebnog dijela, mil EUR. Sumarni pregled po funkcijama ${pg(666)}. Manje oblasti: `+D.fun.filter(f=>f[2]<100).map(f=>`${esc(f[1])} ${f0(f[2])}`).join(', ')+'.';obs($('#wf'),wf);obs($('#sankey'),sankey);
+ obs($('#dumb'),dumb);
+ const UEK=[['423'],['46'],['411','412'],['43'],['421','422','424','425'],['44'],['416'],['413','414','415','417','419'],['418'],['47','45']];
+ $('#tm').addEventListener('click',ev=>{const g=ev.target.closest('[data-k]');if(!g)return;const k=g.dataset.k;
+  if(k[0]=='d'){tmZ=+k.slice(1);tm()}else{const code=k.slice(1),nm=(D.fun[tmZ][3].find(x=>x[0]==code)||[])[1]||code;setXF(`Namjena ${code} ${nm}`,r=>(r[4]||'').startsWith(code))}});
+ $('#tmBack').onclick=()=>{tmZ=null;tm()};
+ const sk=$('#sankey');sk.addEventListener('mouseover',ev=>{const g=ev.target.closest('[data-k]'),svg=sk.querySelector('svg');if(!g||!svg)return;svg.classList.add('hl');svg.querySelectorAll('.bd').forEach(b=>b.classList.toggle('on',b.classList.contains(g.dataset.k)))});
+ sk.addEventListener('mouseout',ev=>{const svg=sk.querySelector('svg');if(svg&&!ev.relatedTarget?.closest?.('[data-k]'))svg.classList.remove('hl')});
+ sk.addEventListener('click',ev=>{const g=ev.target.closest('[data-k]');if(!g||g.dataset.k[0]!='u')return;const i=+g.dataset.k.slice(1),pre=UEK[i];setXF(`Namjena: ${D.use[i][0]}`,r=>pre.some(p=>S.ek[r[3]][0].startsWith(p)))});obs($('#tm'),tm);$('#tmRef').innerHTML=`Izdaci po namjeni bez šifara 46 (otplata glavnice i obaveza), zbir stavki posebnog dijela, mil EUR. Sumarni pregled po funkcijama ${pg(666)}. Manje oblasti: `+D.fun.filter(f=>f[2]<100).map(f=>`${esc(f[1])} ${f0(f[2])}`).join(', ')+'.';obs($('#wf'),wf);obs($('#sankey'),sankey);
  const df=D.fisk['Gotovinski suficit/deficit'],yr=['2026','2027','2028','2029'];
  obs($('#defc'),()=>line($('#defc'),['2026','2027','2028','2029'],[{v:yr.map(y=>-df.g[y][1]),c:'--bor',up:1},{v:yr.map(y=>-df.c[y][1]),c:'--stl'}],0,8,[3,'granica 3%'],'%'));
  obs($('#dugc'),()=>line($('#dugc'),D.dug.map(x=>x[0]),[{v:D.dug.map(x=>x[1]),c:'--bor',up:1},{v:D.dug.map(x=>x[2]),c:'--stl'}],50,70,[60,'60%'],'%'));
