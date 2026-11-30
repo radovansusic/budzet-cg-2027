@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 30 20%27%3E%3Crect width=%2730%27 height=%2720%27 fill=%27%23d4af37%27/%3E%3Crect x=%272%27 y=%272%27 width=%2726%27 height=%2716%27 fill=%27%23c40308%27/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="img/zastava.png">
 <title>Predlog budžeta Crne Gore 2027 - otvoreni podaci | Schule</title>
 <meta property="og:title" content="Budžet Crne Gore 2027 - otvoreni podaci">
 <meta property="og:description" content="Zarade, penzije, socijalna davanja, ulaganja i fiskalni okvir u Predlogu budžeta za 2027. Svaka brojka sa stranicom zvaničnog dokumenta. Schule, osnovano 2015.">
@@ -65,7 +65,7 @@ button{cursor:pointer;font-weight:600}button:focus-visible,select:focus-visible,
 .photo .pb{display:block;font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(44px,6.4vw,84px);line-height:1;color:#e4c27a}
 .photo .pt{display:block;font-size:clamp(16px,1.6vw,20px);margin-top:10px;max-width:46ch}.photo .pt a.pg{color:#e8d9df;border-color:#c9a9b6}
 .photo .cr{position:absolute;right:12px;bottom:8px;font-size:11px;color:rgba(255,255,255,.72);z-index:1}
-.flag{flex:none;width:22px;height:15px;background:#c40308;border:2px solid #d4af37;border-radius:1px;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.cgflag{position:absolute;right:max(1.5vw,10px);top:50%;transform:translateY(-50%);z-index:2;box-shadow:0 0 0 1px rgba(0,0,0,.12)}nav.top{padding-right:48px}
 .wft{position:relative;height:18px;background:linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/10% 100%}.brk{position:absolute;left:6px;top:-1px;font-size:15px;font-weight:700;color:var(--bg);z-index:1;line-height:1}.wfr .v{font-variant-numeric:tabular-nums}
 .pjrow{cursor:pointer}.pjrow>div:first-child:before{content:'▸';display:inline-block;width:1em;color:var(--gold);transition:transform .2s}.pjrow[aria-expanded=true]>div:first-child:before{transform:rotate(90deg)}
 details summary:before{content:'+';display:inline-block;width:1.2em;color:var(--gold);font-weight:700}details[open] summary:before{content:'−'}details>div{max-height:620px;overflow:auto}
@@ -86,7 +86,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 @media(prefers-reduced-motion:no-preference){.grow{transition:width .6s ease}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
 <body>
-<nav class="top" aria-label="Sekcije"><div class="scroll"><span class="flag" role="img" aria-label="Crna Gora"></span><a href="#poruka">Pregled</a><a href="#namjena">Namjena</a><a href="#plata">Zarade</a><a href="#penzija">Penzije i davanja</a><a href="#razvoj">Ulaganja</a><a href="#finansiranje">Finansiranje</a><a href="#tok">Kuda ide novac</a><a href="#okvir">Fiskalni okvir</a><a href="#ko">Ko troši</a><a href="#pretraga">Pretraga</a><a href="#provjere">Provjere</a><a href="#metod">Izvor</a></div></nav>
+<nav class="top" aria-label="Sekcije"><img class="cgflag" src="img/zastava.png" width="30" height="15" alt="Zastava Crne Gore"><div class="scroll"><a href="#poruka">Pregled</a><a href="#namjena">Namjena</a><a href="#plata">Zarade</a><a href="#penzija">Penzije i davanja</a><a href="#razvoj">Ulaganja</a><a href="#finansiranje">Finansiranje</a><a href="#tok">Kuda ide novac</a><a href="#okvir">Fiskalni okvir</a><a href="#ko">Ko troši</a><a href="#pretraga">Pretraga</a><a href="#provjere">Provjere</a><a href="#metod">Izvor</a></div></nav>
 
 <section class="band lux heroimg" id="poruka"><div class="wrap">
  <div class="hero">
@@ -208,7 +208,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
  <div><h2>Preuzimanje</h2><p>Otvoreni podaci u CSV formatu, licenca CC BY 4.0.</p><ul id="dl"></ul></div>
 </div></section>
 
-<footer class="band lux"><div class="wrap"><p class="mark"><span class="flag" style="display:inline-block;vertical-align:middle;margin:0 12px 4px 0" role="img" aria-label="Crna Gora"></span>Schule<span>osnovano 2015.</span></p><p>Konsultantska kuća iz Podgorice · <a href="https://schule.co.me">schule.co.me</a> · office@schule.co.me</p><p class="sm mut">Analiza je zasnovana na zvaničnom dokumentu; granica deficita iz Zakona o budžetu i fiskalnoj odgovornosti. Uočili ste grešku? Prijavite je na GitHub-u kroz Issues, uz broj stranice.</p></div></footer>
+<footer class="band lux"><div class="wrap"><p class="mark"><img src="img/zastava.png" width="36" height="18" alt="Zastava Crne Gore" style="vertical-align:middle;margin:0 12px 5px 0;box-shadow:0 0 0 1px rgba(0,0,0,.15)">Schule<span>osnovano 2015.</span></p><p>Konsultantska kuća iz Podgorice · <a href="https://schule.co.me">schule.co.me</a> · office@schule.co.me</p><p class="sm mut">Analiza je zasnovana na zvaničnom dokumentu; granica deficita iz Zakona o budžetu i fiskalnoj odgovornosti. Uočili ste grešku? Prijavite je na GitHub-u kroz Issues, uz broj stranice.</p></div></footer>
 
 <script>
 {
