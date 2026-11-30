@@ -2,7 +2,7 @@
 
 ![Budžet Crne Gore 2027 - Schule](docs/naslovna.png)
 
-Predlog zakona o budžetu Crne Gore za 2027. godinu, od ukupnih brojki do posljednje stavke: zarade, penzije, socijalna davanja, kapitalna ulaganja, finansiranje i fiskalni okvir 2026-2029. Svaka brojka nosi broj stranice zvaničnog PDF-a, a 65 automatskih provjera zaustavlja objavu ako se bilo koji zbir ili navod ne slaže.
+Predlog zakona o budžetu Crne Gore za 2027. godinu, od ukupnih brojki do posljednje stavke: zarade, penzije, socijalna davanja, kapitalna ulaganja, finansiranje i fiskalni okvir 2026-2029. Svaka brojka nosi broj stranice zvaničnog PDF-a, a 70 automatskih provjera zaustavlja objavu ako se bilo koji zbir ili navod ne slaže.
 
 - Izvor: PDF od 1.805 stranica sa portala Skupštine Crne Gore, preuzet 30.11.2026. ([link](https://zakoni.skupstina.me/download/364aeb45-f6c1-4586-a399-9a8e244baba8))
 - SHA-256: `84ef196f79f90390ef63d5ded7f6b6542efa2929fcbdf75e81207d0817779e1d`
@@ -15,6 +15,8 @@ Predlog zakona o budžetu Crne Gore za 2027. godinu, od ukupnih brojki do poslje
 | ![Tok novca](docs/tok-novca.png) | ![Vodopad prihoda](docs/finansiranje.png) |
 | Fiskalni okvir 2026-2029 | Kapitalna ulaganja |
 | ![Deficit, dug, otplate](docs/fiskalni-okvir.png) | ![Kapitalni projekti i okvir zaduženja](docs/ulaganja.png) |
+| Pretpostavke: rast, zaposlenost, investicije | |
+| ![Makroekonomske pretpostavke](docs/pretpostavke.png) | |
 
 Grafikoni na stranici su interaktivni: klik na oblast u prikazu po namjeni otvara njene grupe, klik na grupu ili na namjenu u toku novca filtrira pretragu svih stavki.
 
@@ -60,7 +62,7 @@ Opis kolona: [docs/DATA_CONTRACTS.md](docs/DATA_CONTRACTS.md). Šta nije pronađ
 
 ## Provjere
 
-`pipeline/check.py` pokreće 65 provjera, među njima:
+`pipeline/check.py` pokreće 70 provjera, među njima:
 - zbir 10.600 stavki posebnog dijela = ukupni izdaci iz člana 3 (razlika 0,20 EUR, zaokruživanje u izvoru);
 - svaka od 102 potrošačke jedinice: zbir stavki = "Ukupni izdaci" jedinice;
 - svih 97 ekonomskih šifara: posebni dio = opšti dio;
@@ -80,6 +82,9 @@ Postupak je ponovljiv; detalji su u [METODOLOGIJA.md](METODOLOGIJA.md). Ništa n
 
 ## Licence i citiranje
 
+Fotografije na stranici: Adobe Stock, licencirane za ovu upotrebu; nijesu dio CC BY licence.
+
+
 Kod: MIT ([LICENSE](LICENSE)). Podaci i tekstovi: CC BY 4.0 ([LICENSE-DATA.md](LICENSE-DATA.md)). Citiranje: [CITATION.cff](CITATION.cff).
 
 Greška? Otvorite prijavu (Issue) sa brojem stranice i ispravka ide u CHANGELOG, javno.
@@ -92,4 +97,4 @@ Analiza je nezavisna i zasnovana isključivo na zvaničnom dokumentu.
 
 ### English summary
 
-Open, verifiable data for Montenegro's 2027 draft state budget (1,805-page PDF). The "Euro model" raises minimum net wages to EUR 1,000-1,400 and the average to EUR 1,400, removes employee pension contributions and indexes pensions four times a year; pension spending rises by EUR 165m. Capital budget EUR 304m. Deficit 5.4% of GDP (central) / 5.9% (general government), declining to 4.0% by 2029; gross public debt 64.2% to 62.5% of GDP. Every figure carries its PDF page; 65 automated checks must pass before publication. Data CC BY 4.0, code MIT.
+Open, verifiable data for Montenegro's 2027 draft state budget (1,805-page PDF). The "Euro model" raises minimum net wages to EUR 1,000-1,400 and is projected to lift the average to EUR 1,400, removes employee pension contributions and indexes pensions four times a year; pension spending rises by EUR 165m. Capital budget EUR 304m. Deficit 5.4% of GDP (central) / 5.9% (general government), declining to 4.0% by 2029; gross public debt 64.2% to 62.5% of GDP. Every figure carries its PDF page; 70 automated checks must pass before publication. Data CC BY 4.0, code MIT.
