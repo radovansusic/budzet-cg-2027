@@ -1,0 +1,329 @@
+nivo_drzave,ekonomska_kod,naziv,godina,faza,iznos_mil_eur,pct_bdp,pdf_stranica,metod
+centralni,,BDP (mil. EUR),2026,rebalans 2026,8898.8,,660,transkripcija slike + provjera identiteta
+centralni,,BDP (mil. EUR),2027,predlog,9993.7,,660,transkripcija slike + provjera identiteta
+centralni,,BDP (mil. EUR),2028,projekcija,10665.8,,660,transkripcija slike + provjera identiteta
+centralni,,BDP (mil. EUR),2029,projekcija,11361.6,,660,transkripcija slike + provjera identiteta
+centralni,,Izvorni prihodi,2026,rebalans 2026,3105.2,34.9,660,transkripcija slike + provjera identiteta
+centralni,,Izvorni prihodi,2027,predlog,3272.3,32.7,660,transkripcija slike + provjera identiteta
+centralni,,Izvorni prihodi,2028,projekcija,3570.0,33.5,660,transkripcija slike + provjera identiteta
+centralni,,Izvorni prihodi,2029,projekcija,3722.1,32.8,660,transkripcija slike + provjera identiteta
+centralni,711,Porezi,2026,rebalans 2026,2392.6,26.9,660,transkripcija slike + provjera identiteta
+centralni,711,Porezi,2027,predlog,2932.9,29.3,660,transkripcija slike + provjera identiteta
+centralni,711,Porezi,2028,projekcija,3187.9,29.9,660,transkripcija slike + provjera identiteta
+centralni,711,Porezi,2029,projekcija,3298.7,29.0,660,transkripcija slike + provjera identiteta
+centralni,7111,Porez na dohodak fizičkih lica,2026,rebalans 2026,135.8,1.5,660,transkripcija slike + provjera identiteta
+centralni,7111,Porez na dohodak fizičkih lica,2027,predlog,192.1,1.9,660,transkripcija slike + provjera identiteta
+centralni,7111,Porez na dohodak fizičkih lica,2028,projekcija,260.4,2.4,660,transkripcija slike + provjera identiteta
+centralni,7111,Porez na dohodak fizičkih lica,2029,projekcija,265.3,2.3,660,transkripcija slike + provjera identiteta
+centralni,7112,Porez na dobit pravnih lica,2026,rebalans 2026,243.7,2.7,660,transkripcija slike + provjera identiteta
+centralni,7112,Porez na dobit pravnih lica,2027,predlog,279.7,2.8,660,transkripcija slike + provjera identiteta
+centralni,7112,Porez na dobit pravnih lica,2028,projekcija,301.0,2.8,660,transkripcija slike + provjera identiteta
+centralni,7112,Porez na dobit pravnih lica,2029,projekcija,310.2,2.7,660,transkripcija slike + provjera identiteta
+centralni,7113,Porez na promet nepokretnosti,2026,rebalans 2026,0.0,0.0,660,transkripcija slike + provjera identiteta
+centralni,7113,Porez na promet nepokretnosti,2027,predlog,0.0,0.0,660,transkripcija slike + provjera identiteta
+centralni,7113,Porez na promet nepokretnosti,2028,projekcija,0.0,0.0,660,transkripcija slike + provjera identiteta
+centralni,7113,Porez na promet nepokretnosti,2029,projekcija,0.0,0.0,660,transkripcija slike + provjera identiteta
+centralni,7114,Porez na dodatu vrijednost,2026,rebalans 2026,1496.3,16.8,660,transkripcija slike + provjera identiteta
+centralni,7114,Porez na dodatu vrijednost,2027,predlog,1887.2,18.9,660,transkripcija slike + provjera identiteta
+centralni,7114,Porez na dodatu vrijednost,2028,projekcija,1995.4,18.7,660,transkripcija slike + provjera identiteta
+centralni,7114,Porez na dodatu vrijednost,2029,projekcija,2065.4,18.2,660,transkripcija slike + provjera identiteta
+centralni,7115,Akcize,2026,rebalans 2026,429.3,4.8,660,transkripcija slike + provjera identiteta
+centralni,7115,Akcize,2027,predlog,470.9,4.7,660,transkripcija slike + provjera identiteta
+centralni,7115,Akcize,2028,projekcija,520.9,4.9,660,transkripcija slike + provjera identiteta
+centralni,7115,Akcize,2029,projekcija,538.4,4.7,660,transkripcija slike + provjera identiteta
+centralni,7116,Porez na međunarodnu trgovinu i transakcije,2026,rebalans 2026,70.4,0.8,660,transkripcija slike + provjera identiteta
+centralni,7116,Porez na međunarodnu trgovinu i transakcije,2027,predlog,85.1,0.9,660,transkripcija slike + provjera identiteta
+centralni,7116,Porez na međunarodnu trgovinu i transakcije,2028,projekcija,90.2,0.8,660,transkripcija slike + provjera identiteta
+centralni,7116,Porez na međunarodnu trgovinu i transakcije,2029,projekcija,97.9,0.9,660,transkripcija slike + provjera identiteta
+centralni,7118,Ostali državni prihodi,2026,rebalans 2026,17.1,0.2,660,transkripcija slike + provjera identiteta
+centralni,7118,Ostali državni prihodi,2027,predlog,17.9,0.2,660,transkripcija slike + provjera identiteta
+centralni,7118,Ostali državni prihodi,2028,projekcija,20.0,0.2,660,transkripcija slike + provjera identiteta
+centralni,7118,Ostali državni prihodi,2029,projekcija,21.5,0.2,660,transkripcija slike + provjera identiteta
+centralni,712,Doprinosi,2026,rebalans 2026,460.8,5.2,660,transkripcija slike + provjera identiteta
+centralni,712,Doprinosi,2027,predlog,62.7,0.6,660,transkripcija slike + provjera identiteta
+centralni,712,Doprinosi,2028,projekcija,44.5,0.4,660,transkripcija slike + provjera identiteta
+centralni,712,Doprinosi,2029,projekcija,46.7,0.4,660,transkripcija slike + provjera identiteta
+centralni,7121,Doprinosi za penzijsko i invalidsko osiguranje,2026,rebalans 2026,394.7,4.4,660,transkripcija slike + provjera identiteta
+centralni,7121,Doprinosi za penzijsko i invalidsko osiguranje,2027,predlog,25.0,0.3,660,transkripcija slike + provjera identiteta
+centralni,7121,Doprinosi za penzijsko i invalidsko osiguranje,2028,projekcija,7.0,0.1,660,transkripcija slike + provjera identiteta
+centralni,7121,Doprinosi za penzijsko i invalidsko osiguranje,2029,projekcija,7.0,0.1,660,transkripcija slike + provjera identiteta
+centralni,7122,Doprinosi za zdravstveno osiguranje,2026,rebalans 2026,5.0,0.1,660,transkripcija slike + provjera identiteta
+centralni,7122,Doprinosi za zdravstveno osiguranje,2027,predlog,7.5,0.1,660,transkripcija slike + provjera identiteta
+centralni,7122,Doprinosi za zdravstveno osiguranje,2028,projekcija,5.0,0.0,660,transkripcija slike + provjera identiteta
+centralni,7122,Doprinosi za zdravstveno osiguranje,2029,projekcija,5.0,0.0,660,transkripcija slike + provjera identiteta
+centralni,7123,Doprinosi za osiguranje od nezaposlenosti,2026,rebalans 2026,35.8,0.4,660,transkripcija slike + provjera identiteta
+centralni,7123,Doprinosi za osiguranje od nezaposlenosti,2027,predlog,0.2,0.0,660,transkripcija slike + provjera identiteta
+centralni,7123,Doprinosi za osiguranje od nezaposlenosti,2028,projekcija,0.2,0.0,660,transkripcija slike + provjera identiteta
+centralni,7123,Doprinosi za osiguranje od nezaposlenosti,2029,projekcija,0.2,0.0,660,transkripcija slike + provjera identiteta
+centralni,7124,Ostali doprinosi,2026,rebalans 2026,25.3,0.3,660,transkripcija slike + provjera identiteta
+centralni,7124,Ostali doprinosi,2027,predlog,30.0,0.3,660,transkripcija slike + provjera identiteta
+centralni,7124,Ostali doprinosi,2028,projekcija,32.3,0.3,660,transkripcija slike + provjera identiteta
+centralni,7124,Ostali doprinosi,2029,projekcija,34.5,0.3,660,transkripcija slike + provjera identiteta
+centralni,713,Takse,2026,rebalans 2026,20.0,0.2,660,transkripcija slike + provjera identiteta
+centralni,713,Takse,2027,predlog,21.2,0.2,660,transkripcija slike + provjera identiteta
+centralni,713,Takse,2028,projekcija,21.9,0.2,660,transkripcija slike + provjera identiteta
+centralni,713,Takse,2029,projekcija,22.6,0.2,660,transkripcija slike + provjera identiteta
+centralni,714,Naknade,2026,rebalans 2026,81.9,0.9,660,transkripcija slike + provjera identiteta
+centralni,714,Naknade,2027,predlog,80.5,0.8,660,transkripcija slike + provjera identiteta
+centralni,714,Naknade,2028,projekcija,83.0,0.8,660,transkripcija slike + provjera identiteta
+centralni,714,Naknade,2029,projekcija,86.6,0.8,660,transkripcija slike + provjera identiteta
+centralni,715,Ostali prihodi,2026,rebalans 2026,64.8,0.7,660,transkripcija slike + provjera identiteta
+centralni,715,Ostali prihodi,2027,predlog,75.0,0.8,660,transkripcija slike + provjera identiteta
+centralni,715,Ostali prihodi,2028,projekcija,62.7,0.6,660,transkripcija slike + provjera identiteta
+centralni,715,Ostali prihodi,2029,projekcija,61.6,0.5,660,transkripcija slike + provjera identiteta
+centralni,74,Donacije i transferi,2026,rebalans 2026,85.2,1.0,660,transkripcija slike + provjera identiteta
+centralni,74,Donacije i transferi,2027,predlog,100.0,1.0,660,transkripcija slike + provjera identiteta
+centralni,74,Donacije i transferi,2028,projekcija,170.0,1.6,660,transkripcija slike + provjera identiteta
+centralni,74,Donacije i transferi,2029,projekcija,205.9,1.8,660,transkripcija slike + provjera identiteta
+centralni,,Ukupni izdaci,2026,rebalans 2026,3453.6,38.8,660,transkripcija slike + provjera identiteta
+centralni,,Ukupni izdaci,2027,predlog,3811.7,38.1,660,transkripcija slike + provjera identiteta
+centralni,,Ukupni izdaci,2028,projekcija,3983.2,37.3,660,transkripcija slike + provjera identiteta
+centralni,,Ukupni izdaci,2029,projekcija,4124.1,36.3,660,transkripcija slike + provjera identiteta
+centralni,41,Tekući izdaci,2026,rebalans 2026,1386.9,15.6,660,transkripcija slike + provjera identiteta
+centralni,41,Tekući izdaci,2027,predlog,1574.1,15.8,660,transkripcija slike + provjera identiteta
+centralni,41,Tekući izdaci,2028,projekcija,1608.4,15.1,660,transkripcija slike + provjera identiteta
+centralni,41,Tekući izdaci,2029,projekcija,1670.7,14.7,660,transkripcija slike + provjera identiteta
+centralni,411,Bruto zarade i doprinosi na teret poslodavca,2026,rebalans 2026,740.2,8.3,660,transkripcija slike + provjera identiteta
+centralni,411,Bruto zarade i doprinosi na teret poslodavca,2027,predlog,876.8,8.8,660,transkripcija slike + provjera identiteta
+centralni,411,Bruto zarade i doprinosi na teret poslodavca,2028,projekcija,907.1,8.5,660,transkripcija slike + provjera identiteta
+centralni,411,Bruto zarade i doprinosi na teret poslodavca,2029,projekcija,928.3,8.2,660,transkripcija slike + provjera identiteta
+centralni,412,Ostala lična primanja,2026,rebalans 2026,28.5,0.3,660,transkripcija slike + provjera identiteta
+centralni,412,Ostala lična primanja,2027,predlog,32.6,0.3,660,transkripcija slike + provjera identiteta
+centralni,412,Ostala lična primanja,2028,projekcija,32.8,0.3,660,transkripcija slike + provjera identiteta
+centralni,412,Ostala lična primanja,2029,projekcija,32.8,0.3,660,transkripcija slike + provjera identiteta
+centralni,413,Rashodi za materijal,2026,rebalans 2026,46.7,0.5,660,transkripcija slike + provjera identiteta
+centralni,413,Rashodi za materijal,2027,predlog,45.0,0.4,660,transkripcija slike + provjera identiteta
+centralni,413,Rashodi za materijal,2028,projekcija,45.6,0.4,660,transkripcija slike + provjera identiteta
+centralni,413,Rashodi za materijal,2029,projekcija,45.9,0.4,660,transkripcija slike + provjera identiteta
+centralni,414,Rashodi za usluge,2026,rebalans 2026,110.3,1.2,660,transkripcija slike + provjera identiteta
+centralni,414,Rashodi za usluge,2027,predlog,121.3,1.2,660,transkripcija slike + provjera identiteta
+centralni,414,Rashodi za usluge,2028,projekcija,85.6,0.8,660,transkripcija slike + provjera identiteta
+centralni,414,Rashodi za usluge,2029,projekcija,86.1,0.8,660,transkripcija slike + provjera identiteta
+centralni,415,Tekuće održavanje,2026,rebalans 2026,60.7,0.7,660,transkripcija slike + provjera identiteta
+centralni,415,Tekuće održavanje,2027,predlog,43.1,0.4,660,transkripcija slike + provjera identiteta
+centralni,415,Tekuće održavanje,2028,projekcija,44.2,0.4,660,transkripcija slike + provjera identiteta
+centralni,415,Tekuće održavanje,2029,projekcija,45.2,0.4,660,transkripcija slike + provjera identiteta
+centralni,416,Kamate,2026,rebalans 2026,197.4,2.2,660,transkripcija slike + provjera identiteta
+centralni,416,Kamate,2027,predlog,228.8,2.3,660,transkripcija slike + provjera identiteta
+centralni,416,Kamate,2028,projekcija,266.1,2.5,660,transkripcija slike + provjera identiteta
+centralni,416,Kamate,2029,projekcija,300.7,2.6,660,transkripcija slike + provjera identiteta
+centralni,417,Renta,2026,rebalans 2026,14.7,0.2,660,transkripcija slike + provjera identiteta
+centralni,417,Renta,2027,predlog,17.2,0.2,660,transkripcija slike + provjera identiteta
+centralni,417,Renta,2028,projekcija,17.2,0.2,660,transkripcija slike + provjera identiteta
+centralni,417,Renta,2029,projekcija,17.2,0.2,660,transkripcija slike + provjera identiteta
+centralni,418,Subvencije,2026,rebalans 2026,97.4,1.1,660,transkripcija slike + provjera identiteta
+centralni,418,Subvencije,2027,predlog,108.9,1.1,660,transkripcija slike + provjera identiteta
+centralni,418,Subvencije,2028,projekcija,112.9,1.1,660,transkripcija slike + provjera identiteta
+centralni,418,Subvencije,2029,projekcija,116.9,1.0,660,transkripcija slike + provjera identiteta
+centralni,419,Ostali izdaci,2026,rebalans 2026,91.1,1.0,660,transkripcija slike + provjera identiteta
+centralni,419,Ostali izdaci,2027,predlog,100.5,1.0,660,transkripcija slike + provjera identiteta
+centralni,419,Ostali izdaci,2028,projekcija,97.1,0.9,660,transkripcija slike + provjera identiteta
+centralni,419,Ostali izdaci,2029,projekcija,97.6,0.9,660,transkripcija slike + provjera identiteta
+centralni,42,Transferi za socijalnu zaštitu,2026,rebalans 2026,1154.5,13.0,660,transkripcija slike + provjera identiteta
+centralni,42,Transferi za socijalnu zaštitu,2027,predlog,1327.6,13.3,660,transkripcija slike + provjera identiteta
+centralni,42,Transferi za socijalnu zaštitu,2028,projekcija,1437.9,13.5,660,transkripcija slike + provjera identiteta
+centralni,42,Transferi za socijalnu zaštitu,2029,projekcija,1491.7,13.1,660,transkripcija slike + provjera identiteta
+centralni,421,Prava iz oblasti socijalne zaštite,2026,rebalans 2026,249.2,2.8,660,transkripcija slike + provjera identiteta
+centralni,421,Prava iz oblasti socijalne zaštite,2027,predlog,252.8,2.5,660,transkripcija slike + provjera identiteta
+centralni,421,Prava iz oblasti socijalne zaštite,2028,projekcija,270.8,2.5,660,transkripcija slike + provjera identiteta
+centralni,421,Prava iz oblasti socijalne zaštite,2029,projekcija,276.1,2.4,660,transkripcija slike + provjera identiteta
+centralni,422,Sredstva za tehnološke viškove,2026,rebalans 2026,26.0,0.3,660,transkripcija slike + provjera identiteta
+centralni,422,Sredstva za tehnološke viškove,2027,predlog,35.3,0.4,660,transkripcija slike + provjera identiteta
+centralni,422,Sredstva za tehnološke viškove,2028,projekcija,37.4,0.4,660,transkripcija slike + provjera identiteta
+centralni,422,Sredstva za tehnološke viškove,2029,projekcija,39.4,0.3,660,transkripcija slike + provjera identiteta
+centralni,423,Prava iz oblasti penzijskog i invalidskog osiguranja,2026,rebalans 2026,831.2,9.3,660,transkripcija slike + provjera identiteta
+centralni,423,Prava iz oblasti penzijskog i invalidskog osiguranja,2027,predlog,996.2,10.0,660,transkripcija slike + provjera identiteta
+centralni,423,Prava iz oblasti penzijskog i invalidskog osiguranja,2028,projekcija,1085.2,10.2,660,transkripcija slike + provjera identiteta
+centralni,423,Prava iz oblasti penzijskog i invalidskog osiguranja,2029,projekcija,1131.0,10.0,660,transkripcija slike + provjera identiteta
+centralni,424,Ostala prava iz oblasti zdravstvene zaštite,2026,rebalans 2026,30.0,0.3,660,transkripcija slike + provjera identiteta
+centralni,424,Ostala prava iz oblasti zdravstvene zaštite,2027,predlog,26.5,0.3,660,transkripcija slike + provjera identiteta
+centralni,424,Ostala prava iz oblasti zdravstvene zaštite,2028,projekcija,27.5,0.3,660,transkripcija slike + provjera identiteta
+centralni,424,Ostala prava iz oblasti zdravstvene zaštite,2029,projekcija,28.0,0.2,660,transkripcija slike + provjera identiteta
+centralni,425,Ostala prava iz oblasti zdravstvenog osiguranja,2026,rebalans 2026,18.1,0.2,660,transkripcija slike + provjera identiteta
+centralni,425,Ostala prava iz oblasti zdravstvenog osiguranja,2027,predlog,16.7,0.2,660,transkripcija slike + provjera identiteta
+centralni,425,Ostala prava iz oblasti zdravstvenog osiguranja,2028,projekcija,17.0,0.2,660,transkripcija slike + provjera identiteta
+centralni,425,Ostala prava iz oblasti zdravstvenog osiguranja,2029,projekcija,17.2,0.2,660,transkripcija slike + provjera identiteta
+centralni,43,"Transferi institucijama, pojedincima, nevladinom i javnom sektoru",2026,rebalans 2026,523.1,5.9,660,transkripcija slike + provjera identiteta
+centralni,43,"Transferi institucijama, pojedincima, nevladinom i javnom sektoru",2027,predlog,497.3,5.0,660,transkripcija slike + provjera identiteta
+centralni,43,"Transferi institucijama, pojedincima, nevladinom i javnom sektoru",2028,projekcija,511.5,4.8,660,transkripcija slike + provjera identiteta
+centralni,43,"Transferi institucijama, pojedincima, nevladinom i javnom sektoru",2029,projekcija,517.7,4.6,660,transkripcija slike + provjera identiteta
+centralni,44,Kapitalni izdaci,2026,rebalans 2026,348.7,3.9,660,transkripcija slike + provjera identiteta
+centralni,44,Kapitalni izdaci,2027,predlog,347.6,3.5,660,transkripcija slike + provjera identiteta
+centralni,44,Kapitalni izdaci,2028,projekcija,369.5,3.5,660,transkripcija slike + provjera identiteta
+centralni,44,Kapitalni izdaci,2029,projekcija,388.2,3.4,660,transkripcija slike + provjera identiteta
+centralni,462,Otplata garancija,2026,rebalans 2026,0.0,0.0,660,transkripcija slike + provjera identiteta
+centralni,462,Otplata garancija,2027,predlog,0.0,0.0,660,transkripcija slike + provjera identiteta
+centralni,462,Otplata garancija,2028,projekcija,0.0,0.0,660,transkripcija slike + provjera identiteta
+centralni,462,Otplata garancija,2029,projekcija,0.0,0.0,660,transkripcija slike + provjera identiteta
+centralni,463,Otplata obaveza iz prethodnog perioda,2026,rebalans 2026,5.6,0.1,660,transkripcija slike + provjera identiteta
+centralni,463,Otplata obaveza iz prethodnog perioda,2027,predlog,10.6,0.1,660,transkripcija slike + provjera identiteta
+centralni,463,Otplata obaveza iz prethodnog perioda,2028,projekcija,10.8,0.1,660,transkripcija slike + provjera identiteta
+centralni,463,Otplata obaveza iz prethodnog perioda,2029,projekcija,10.9,0.1,660,transkripcija slike + provjera identiteta
+centralni,47,Rezerve,2026,rebalans 2026,34.7,0.4,660,transkripcija slike + provjera identiteta
+centralni,47,Rezerve,2027,predlog,54.5,0.5,660,transkripcija slike + provjera identiteta
+centralni,47,Rezerve,2028,projekcija,45.0,0.4,660,transkripcija slike + provjera identiteta
+centralni,47,Rezerve,2029,projekcija,45.0,0.4,660,transkripcija slike + provjera identiteta
+centralni,,Gotovinski suficit/deficit,2026,rebalans 2026,-348.4,-3.9,660,transkripcija slike + provjera identiteta
+centralni,,Gotovinski suficit/deficit,2027,predlog,-539.4,-5.4,660,transkripcija slike + provjera identiteta
+centralni,,Gotovinski suficit/deficit,2028,projekcija,-413.1,-3.9,660,transkripcija slike + provjera identiteta
+centralni,,Gotovinski suficit/deficit,2029,projekcija,-401.9,-3.5,660,transkripcija slike + provjera identiteta
+centralni,,Primarni suficit/deficit,2026,rebalans 2026,-150.9,-1.7,660,transkripcija slike + provjera identiteta
+centralni,,Primarni suficit/deficit,2027,predlog,-310.7,-3.1,660,transkripcija slike + provjera identiteta
+centralni,,Primarni suficit/deficit,2028,projekcija,-147.1,-1.4,660,transkripcija slike + provjera identiteta
+centralni,,Primarni suficit/deficit,2029,projekcija,-101.3,-0.9,660,transkripcija slike + provjera identiteta
+centralni,,Gotovinski suficit/deficit tekuće potrošnje,2026,rebalans 2026,0.3,0.0,660,transkripcija slike + provjera identiteta
+centralni,,Gotovinski suficit/deficit tekuće potrošnje,2027,predlog,-191.8,-1.9,660,transkripcija slike + provjera identiteta
+centralni,,Gotovinski suficit/deficit tekuće potrošnje,2028,projekcija,-43.7,-0.4,660,transkripcija slike + provjera identiteta
+centralni,,Gotovinski suficit/deficit tekuće potrošnje,2029,projekcija,-13.8,-0.1,660,transkripcija slike + provjera identiteta
+centralni,,Otplata duga,2026,rebalans 2026,393.4,4.4,660,transkripcija slike + provjera identiteta
+centralni,,Otplata duga,2027,predlog,1193.4,11.9,660,transkripcija slike + provjera identiteta
+centralni,,Otplata duga,2028,projekcija,444.0,4.2,660,transkripcija slike + provjera identiteta
+centralni,,Otplata duga,2029,projekcija,965.3,8.5,660,transkripcija slike + provjera identiteta
+centralni,4611,Otplata hartija od vrijednosti i kredita rezidentima,2026,rebalans 2026,98.2,1.1,660,transkripcija slike + provjera identiteta
+centralni,4611,Otplata hartija od vrijednosti i kredita rezidentima,2027,predlog,96.0,1.0,660,transkripcija slike + provjera identiteta
+centralni,4611,Otplata hartija od vrijednosti i kredita rezidentima,2028,projekcija,27.6,0.3,660,transkripcija slike + provjera identiteta
+centralni,4611,Otplata hartija od vrijednosti i kredita rezidentima,2029,projekcija,56.9,0.5,660,transkripcija slike + provjera identiteta
+centralni,4612,Otplata hartija od vrijednosti i kredita nerezidentima,2026,rebalans 2026,295.2,3.3,660,transkripcija slike + provjera identiteta
+centralni,4612,Otplata hartija od vrijednosti i kredita nerezidentima,2027,predlog,1097.4,11.0,660,transkripcija slike + provjera identiteta
+centralni,4612,Otplata hartija od vrijednosti i kredita nerezidentima,2028,projekcija,416.4,3.9,660,transkripcija slike + provjera identiteta
+centralni,4612,Otplata hartija od vrijednosti i kredita nerezidentima,2029,projekcija,908.4,8.0,660,transkripcija slike + provjera identiteta
+centralni,4418,Izdaci za kupovinu hartija od vrijednosti,2026,rebalans 2026,34.2,0.4,660,transkripcija slike + provjera identiteta
+centralni,4418,Izdaci za kupovinu hartija od vrijednosti,2027,predlog,18.1,0.2,660,transkripcija slike + provjera identiteta
+centralni,4418,Izdaci za kupovinu hartija od vrijednosti,2028,projekcija,18.1,0.2,660,transkripcija slike + provjera identiteta
+centralni,4418,Izdaci za kupovinu hartija od vrijednosti,2029,projekcija,18.1,0.2,660,transkripcija slike + provjera identiteta
+centralni,45,Pozajmice i krediti,2026,rebalans 2026,8.0,0.1,660,transkripcija slike + provjera identiteta
+centralni,45,Pozajmice i krediti,2027,predlog,8.5,0.1,660,transkripcija slike + provjera identiteta
+centralni,45,Pozajmice i krediti,2028,projekcija,9.0,0.1,660,transkripcija slike + provjera identiteta
+centralni,45,Pozajmice i krediti,2029,projekcija,9.0,0.1,660,transkripcija slike + provjera identiteta
+centralni,,Nedostajuća sredstva,2026,rebalans 2026,-783.9,-8.8,660,transkripcija slike + provjera identiteta
+centralni,,Nedostajuća sredstva,2027,predlog,-1759.5,-17.6,660,transkripcija slike + provjera identiteta
+centralni,,Nedostajuća sredstva,2028,projekcija,-884.3,-8.3,660,transkripcija slike + provjera identiteta
+centralni,,Nedostajuća sredstva,2029,projekcija,-1394.4,-12.3,660,transkripcija slike + provjera identiteta
+centralni,,Finansiranje,2026,rebalans 2026,783.9,8.8,660,transkripcija slike + provjera identiteta
+centralni,,Finansiranje,2027,predlog,1759.5,17.6,660,transkripcija slike + provjera identiteta
+centralni,,Finansiranje,2028,projekcija,884.3,8.3,660,transkripcija slike + provjera identiteta
+centralni,,Finansiranje,2029,projekcija,1394.4,12.3,660,transkripcija slike + provjera identiteta
+centralni,751,Pozajmice i krediti,2026,rebalans 2026,568.2,6.4,660,transkripcija slike + provjera identiteta
+centralni,751,Pozajmice i krediti,2027,predlog,1343.7,13.4,660,transkripcija slike + provjera identiteta
+centralni,751,Pozajmice i krediti,2028,projekcija,668.6,6.3,660,transkripcija slike + provjera identiteta
+centralni,751,Pozajmice i krediti,2029,projekcija,1178.7,10.4,660,transkripcija slike + provjera identiteta
+centralni,7511,Pozajmice i krediti iz domaćih izvora,2026,rebalans 2026,100.0,1.1,660,transkripcija slike + provjera identiteta
+centralni,7511,Pozajmice i krediti iz domaćih izvora,2027,predlog,100.0,1.0,660,transkripcija slike + provjera identiteta
+centralni,7511,Pozajmice i krediti iz domaćih izvora,2028,projekcija,100.0,0.9,660,transkripcija slike + provjera identiteta
+centralni,7511,Pozajmice i krediti iz domaćih izvora,2029,projekcija,100.0,0.9,660,transkripcija slike + provjera identiteta
+centralni,7512,Pozajmice i krediti iz inostranih izvora,2026,rebalans 2026,468.2,5.3,660,transkripcija slike + provjera identiteta
+centralni,7512,Pozajmice i krediti iz inostranih izvora,2027,predlog,1243.7,12.4,660,transkripcija slike + provjera identiteta
+centralni,7512,Pozajmice i krediti iz inostranih izvora,2028,projekcija,568.6,5.3,660,transkripcija slike + provjera identiteta
+centralni,7512,Pozajmice i krediti iz inostranih izvora,2029,projekcija,1078.7,9.5,660,transkripcija slike + provjera identiteta
+centralni,72,Primici od prodaje imovine,2026,rebalans 2026,6.0,0.1,660,transkripcija slike + provjera identiteta
+centralni,72,Primici od prodaje imovine,2027,predlog,6.0,0.1,660,transkripcija slike + provjera identiteta
+centralni,72,Primici od prodaje imovine,2028,projekcija,6.0,0.1,660,transkripcija slike + provjera identiteta
+centralni,72,Primici od prodaje imovine,2029,projekcija,6.0,0.1,660,transkripcija slike + provjera identiteta
+centralni,73,Primici od otplate kredita,2026,rebalans 2026,9.7,0.1,660,transkripcija slike + provjera identiteta
+centralni,73,Primici od otplate kredita,2027,predlog,9.7,0.1,660,transkripcija slike + provjera identiteta
+centralni,73,Primici od otplate kredita,2028,projekcija,9.7,0.1,660,transkripcija slike + provjera identiteta
+centralni,73,Primici od otplate kredita,2029,projekcija,9.7,0.1,660,transkripcija slike + provjera identiteta
+centralni,,Povećanje/smanjenje depozita,2026,rebalans 2026,200.0,2.2,660,transkripcija slike + provjera identiteta
+centralni,,Povećanje/smanjenje depozita,2027,predlog,400.0,4.0,660,transkripcija slike + provjera identiteta
+centralni,,Povećanje/smanjenje depozita,2028,projekcija,200.0,1.9,660,transkripcija slike + provjera identiteta
+centralni,,Povećanje/smanjenje depozita,2029,projekcija,200.0,1.8,660,transkripcija slike + provjera identiteta
+opsti,,Izvorni prihodi,2026,rebalans 2026,3625.6,40.7,662,transkripcija slike + provjera identiteta
+opsti,,Izvorni prihodi,2027,predlog,3802.3,38.0,662,transkripcija slike + provjera identiteta
+opsti,,Izvorni prihodi,2028,projekcija,4122.2,38.6,662,transkripcija slike + provjera identiteta
+opsti,,Izvorni prihodi,2029,projekcija,4290.6,37.8,662,transkripcija slike + provjera identiteta
+opsti,711,Porezi,2026,rebalans 2026,2699.6,30.3,662,transkripcija slike + provjera identiteta
+opsti,711,Porezi,2027,predlog,3254.0,32.6,662,transkripcija slike + provjera identiteta
+opsti,711,Porezi,2028,projekcija,3521.9,33.0,662,transkripcija slike + provjera identiteta
+opsti,711,Porezi,2029,projekcija,3642.7,32.1,662,transkripcija slike + provjera identiteta
+opsti,7111,Porez na dohodak fizičkih lica,2026,rebalans 2026,265.8,3.0,662,transkripcija slike + provjera identiteta
+opsti,7111,Porez na dohodak fizičkih lica,2027,predlog,319.0,3.2,662,transkripcija slike + provjera identiteta
+opsti,7111,Porez na dohodak fizičkih lica,2028,projekcija,392.4,3.7,662,transkripcija slike + provjera identiteta
+opsti,7111,Porez na dohodak fizičkih lica,2029,projekcija,401.2,3.5,662,transkripcija slike + provjera identiteta
+opsti,71131,Porez na nepokretnosti,2026,rebalans 2026,112.0,1.3,662,transkripcija slike + provjera identiteta
+opsti,71131,Porez na nepokretnosti,2027,predlog,119.8,1.2,662,transkripcija slike + provjera identiteta
+opsti,71131,Porez na nepokretnosti,2028,projekcija,124.6,1.2,662,transkripcija slike + provjera identiteta
+opsti,71131,Porez na nepokretnosti,2029,projekcija,128.4,1.1,662,transkripcija slike + provjera identiteta
+opsti,7114,Porez na dodatu vrijednost,2026,rebalans 2026,1496.3,16.8,662,transkripcija slike + provjera identiteta
+opsti,7114,Porez na dodatu vrijednost,2027,predlog,1887.2,18.9,662,transkripcija slike + provjera identiteta
+opsti,7114,Porez na dodatu vrijednost,2028,projekcija,1995.4,18.7,662,transkripcija slike + provjera identiteta
+opsti,7114,Porez na dodatu vrijednost,2029,projekcija,2065.4,18.2,662,transkripcija slike + provjera identiteta
+opsti,712,Doprinosi,2026,rebalans 2026,460.8,5.2,662,transkripcija slike + provjera identiteta
+opsti,712,Doprinosi,2027,predlog,62.7,0.6,662,transkripcija slike + provjera identiteta
+opsti,712,Doprinosi,2028,projekcija,44.5,0.4,662,transkripcija slike + provjera identiteta
+opsti,712,Doprinosi,2029,projekcija,46.7,0.4,662,transkripcija slike + provjera identiteta
+opsti,74,Donacije i transferi,2026,rebalans 2026,156.7,1.8,662,transkripcija slike + provjera identiteta
+opsti,74,Donacije i transferi,2027,predlog,161.0,1.6,662,transkripcija slike + provjera identiteta
+opsti,74,Donacije i transferi,2028,projekcija,234.7,2.2,662,transkripcija slike + provjera identiteta
+opsti,74,Donacije i transferi,2029,projekcija,272.4,2.4,662,transkripcija slike + provjera identiteta
+opsti,,Ukupni izdaci,2026,rebalans 2026,3981.6,44.7,662,transkripcija slike + provjera identiteta
+opsti,,Ukupni izdaci,2027,predlog,4392.5,44.0,662,transkripcija slike + provjera identiteta
+opsti,,Ukupni izdaci,2028,projekcija,4582.3,43.0,662,transkripcija slike + provjera identiteta
+opsti,,Ukupni izdaci,2029,projekcija,4742.2,41.7,662,transkripcija slike + provjera identiteta
+opsti,41,Tekući izdaci,2026,rebalans 2026,1542.4,17.3,662,transkripcija slike + provjera identiteta
+opsti,41,Tekući izdaci,2027,predlog,1752.6,17.5,662,transkripcija slike + provjera identiteta
+opsti,41,Tekući izdaci,2028,projekcija,1793.4,16.8,662,transkripcija slike + provjera identiteta
+opsti,41,Tekući izdaci,2029,projekcija,1862.5,16.4,662,transkripcija slike + provjera identiteta
+opsti,411,Bruto zarade i doprinosi na teret poslodavca,2026,rebalans 2026,824.3,9.3,662,transkripcija slike + provjera identiteta
+opsti,411,Bruto zarade i doprinosi na teret poslodavca,2027,predlog,981.6,9.8,662,transkripcija slike + provjera identiteta
+opsti,411,Bruto zarade i doprinosi na teret poslodavca,2028,projekcija,1016.1,9.5,662,transkripcija slike + provjera identiteta
+opsti,411,Bruto zarade i doprinosi na teret poslodavca,2029,projekcija,1041.6,9.2,662,transkripcija slike + provjera identiteta
+opsti,416,Kamate,2026,rebalans 2026,199.6,2.2,662,transkripcija slike + provjera identiteta
+opsti,416,Kamate,2027,predlog,231.0,2.3,662,transkripcija slike + provjera identiteta
+opsti,416,Kamate,2028,projekcija,268.4,2.5,662,transkripcija slike + provjera identiteta
+opsti,416,Kamate,2029,projekcija,303.1,2.7,662,transkripcija slike + provjera identiteta
+opsti,42,Transferi za socijalnu zaštitu,2026,rebalans 2026,1159.1,13.0,662,transkripcija slike + provjera identiteta
+opsti,42,Transferi za socijalnu zaštitu,2027,predlog,1332.2,13.3,662,transkripcija slike + provjera identiteta
+opsti,42,Transferi za socijalnu zaštitu,2028,projekcija,1442.6,13.5,662,transkripcija slike + provjera identiteta
+opsti,42,Transferi za socijalnu zaštitu,2029,projekcija,1496.4,13.2,662,transkripcija slike + provjera identiteta
+opsti,43,"Transferi institucijama, pojedincima, nevladinom i javnom sektoru",2026,rebalans 2026,671.1,7.5,662,transkripcija slike + provjera identiteta
+opsti,43,"Transferi institucijama, pojedincima, nevladinom i javnom sektoru",2027,predlog,667.1,6.7,662,transkripcija slike + provjera identiteta
+opsti,43,"Transferi institucijama, pojedincima, nevladinom i javnom sektoru",2028,projekcija,684.8,6.4,662,transkripcija slike + provjera identiteta
+opsti,43,"Transferi institucijama, pojedincima, nevladinom i javnom sektoru",2029,projekcija,694.3,6.1,662,transkripcija slike + provjera identiteta
+opsti,44,Kapitalni izdaci,2026,rebalans 2026,530.7,6.0,662,transkripcija slike + provjera identiteta
+opsti,44,Kapitalni izdaci,2027,predlog,537.0,5.4,662,transkripcija slike + provjera identiteta
+opsti,44,Kapitalni izdaci,2028,projekcija,566.4,5.3,662,transkripcija slike + provjera identiteta
+opsti,44,Kapitalni izdaci,2029,projekcija,592.9,5.2,662,transkripcija slike + provjera identiteta
+opsti,47,Rezerve,2026,rebalans 2026,39.7,0.4,662,transkripcija slike + provjera identiteta
+opsti,47,Rezerve,2027,predlog,59.7,0.6,662,transkripcija slike + provjera identiteta
+opsti,47,Rezerve,2028,projekcija,50.3,0.5,662,transkripcija slike + provjera identiteta
+opsti,47,Rezerve,2029,projekcija,50.5,0.4,662,transkripcija slike + provjera identiteta
+opsti,,Gotovinski suficit/deficit,2026,rebalans 2026,-356.0,-4.0,662,transkripcija slike + provjera identiteta
+opsti,,Gotovinski suficit/deficit,2027,predlog,-590.2,-5.9,662,transkripcija slike + provjera identiteta
+opsti,,Gotovinski suficit/deficit,2028,projekcija,-460.1,-4.3,662,transkripcija slike + provjera identiteta
+opsti,,Gotovinski suficit/deficit,2029,projekcija,-451.6,-4.0,662,transkripcija slike + provjera identiteta
+opsti,,Primarni suficit/deficit,2026,rebalans 2026,-156.3,-1.8,662,transkripcija slike + provjera identiteta
+opsti,,Primarni suficit/deficit,2027,predlog,-359.2,-3.6,662,transkripcija slike + provjera identiteta
+opsti,,Primarni suficit/deficit,2028,projekcija,-191.7,-1.8,662,transkripcija slike + provjera identiteta
+opsti,,Primarni suficit/deficit,2029,projekcija,-148.5,-1.3,662,transkripcija slike + provjera identiteta
+opsti,,Gotovinski suficit/deficit tekuće potrošnje,2026,rebalans 2026,174.7,2.0,662,transkripcija slike + provjera identiteta
+opsti,,Gotovinski suficit/deficit tekuće potrošnje,2027,predlog,-53.2,-0.5,662,transkripcija slike + provjera identiteta
+opsti,,Gotovinski suficit/deficit tekuće potrošnje,2028,projekcija,106.3,1.0,662,transkripcija slike + provjera identiteta
+opsti,,Gotovinski suficit/deficit tekuće potrošnje,2029,projekcija,141.3,1.2,662,transkripcija slike + provjera identiteta
+opsti,,Otplata duga,2026,rebalans 2026,412.6,4.6,662,transkripcija slike + provjera identiteta
+opsti,,Otplata duga,2027,predlog,1213.5,12.1,662,transkripcija slike + provjera identiteta
+opsti,,Otplata duga,2028,projekcija,465.1,4.4,662,transkripcija slike + provjera identiteta
+opsti,,Otplata duga,2029,projekcija,987.9,8.7,662,transkripcija slike + provjera identiteta
+opsti,,Nedostajuća sredstva,2026,rebalans 2026,-810.9,-9.1,662,transkripcija slike + provjera identiteta
+opsti,,Nedostajuća sredstva,2027,predlog,-1830.5,-18.3,662,transkripcija slike + provjera identiteta
+opsti,,Nedostajuća sredstva,2028,projekcija,-952.6,-8.9,662,transkripcija slike + provjera identiteta
+opsti,,Nedostajuća sredstva,2029,projekcija,-1466.9,-12.9,662,transkripcija slike + provjera identiteta
+opsti,751,Pozajmice i krediti,2026,rebalans 2026,571.3,6.4,662,transkripcija slike + provjera identiteta
+opsti,751,Pozajmice i krediti,2027,predlog,1346.9,13.5,662,transkripcija slike + provjera identiteta
+opsti,751,Pozajmice i krediti,2028,projekcija,671.7,6.3,662,transkripcija slike + provjera identiteta
+opsti,751,Pozajmice i krediti,2029,projekcija,1182.4,10.4,662,transkripcija slike + provjera identiteta
+opsti,,Povećanje/smanjenje depozita,2026,rebalans 2026,215.0,2.4,662,transkripcija slike + provjera identiteta
+opsti,,Povećanje/smanjenje depozita,2027,predlog,458.7,4.6,662,transkripcija slike + provjera identiteta
+opsti,,Povećanje/smanjenje depozita,2028,projekcija,255.4,2.4,662,transkripcija slike + provjera identiteta
+opsti,,Povećanje/smanjenje depozita,2029,projekcija,258.1,2.3,662,transkripcija slike + provjera identiteta
+lokalni,,Gotovinski suficit/deficit,2026,rebalans 2026,-7.6,-0.1,661,transkripcija slike + provjera identiteta
+lokalni,,Gotovinski suficit/deficit,2027,predlog,-50.8,-0.5,661,transkripcija slike + provjera identiteta
+lokalni,,Gotovinski suficit/deficit,2028,projekcija,-46.9,-0.4,661,transkripcija slike + provjera identiteta
+lokalni,,Gotovinski suficit/deficit,2029,projekcija,-49.6,-0.4,661,transkripcija slike + provjera identiteta
+lokalni,,Izvorni prihodi,2026,rebalans 2026,520.4,5.8,661,transkripcija slike + provjera identiteta
+lokalni,,Izvorni prihodi,2027,predlog,530.0,5.3,661,transkripcija slike + provjera identiteta
+lokalni,,Izvorni prihodi,2028,projekcija,552.2,5.2,661,transkripcija slike + provjera identiteta
+lokalni,,Izvorni prihodi,2029,projekcija,568.5,5.0,661,transkripcija slike + provjera identiteta
+lokalni,,Ukupni izdaci,2026,rebalans 2026,528.0,5.9,661,transkripcija slike + provjera identiteta
+lokalni,,Ukupni izdaci,2027,predlog,580.7,5.8,661,transkripcija slike + provjera identiteta
+lokalni,,Ukupni izdaci,2028,projekcija,599.1,5.6,661,transkripcija slike + provjera identiteta
+lokalni,,Ukupni izdaci,2029,projekcija,618.1,5.4,661,transkripcija slike + provjera identiteta

@@ -1,0 +1,262 @@
+[
+ {
+  "provjera": "SHA-256 izvornog PDF-a odgovara SHA256SUMS",
+  "rezultat": "PROLAZI",
+  "detalj": "84ef196f79f90390..."
+ },
+ {
+  "provjera": "Opšti dio (primici): zbir podstavki = nadstavka",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Opšti dio (izdaci): zbir podstavki = nadstavka",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Primici + depoziti = 5.031.783.662,05",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Ukupni primici = ukupni izdaci",
+  "rezultat": "PROLAZI",
+  "detalj": "5,031,783,662.05"
+ },
+ {
+  "provjera": "Posebni dio: zbir 10.600+ stavki = ukupni izdaci (tolerancija 1 EUR zbog zaokruživanja u izvoru)",
+  "rezultat": "PROLAZI",
+  "detalj": "5,031,783,662.25 vs 5,031,783,662.05"
+ },
+ {
+  "provjera": "Posebni dio po ekonomskoj klasifikaciji = opšti dio (svih 97 kodova, tolerancija 0,50 EUR)",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Svaka potrošačka jedinica: zbir stavki = \"Ukupni izdaci\" (tolerancija 5 centi)",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Funkcionalna klasifikacija: jedina razlika prema sumarnom pregledu = stavke kojima izvor ne daje šifru funkcije",
+  "rezultat": "PROLAZI",
+  "detalj": "razlike: 01: 2.89; 04: 21,833.25; 05: 440,600.00; 08: 1,999.96 | stavki bez šifre: 7, 464,436.20 EUR (str. 248, 345, 350, 351, 370)"
+ },
+ {
+  "provjera": "2026 centralni: izvorni prihodi = 711+712+713+714+715+74",
+  "rezultat": "PROLAZI",
+  "detalj": "3105.3 vs 3105.2"
+ },
+ {
+  "provjera": "2026 centralni: ukupni izdaci = 41+42+43+44+462+463+47",
+  "rezultat": "PROLAZI",
+  "detalj": "3453.5"
+ },
+ {
+  "provjera": "2026 centralni: deficit = prihodi - izdaci",
+  "rezultat": "PROLAZI",
+  "detalj": "-348.4"
+ },
+ {
+  "provjera": "2026 centralni: primarni deficit = deficit + kamate",
+  "rezultat": "PROLAZI",
+  "detalj": "-151.0"
+ },
+ {
+  "provjera": "2026 centralni: nedostajuća = deficit - otplata duga - 4418 - 45",
+  "rezultat": "PROLAZI",
+  "detalj": "-784.0"
+ },
+ {
+  "provjera": "2026 centralni: finansiranje = 751+72+73+depoziti",
+  "rezultat": "PROLAZI",
+  "detalj": "783.9"
+ },
+ {
+  "provjera": "2026 centralni: deficit % BDP iz tabele = izračunat",
+  "rezultat": "PROLAZI",
+  "detalj": "-3.92%"
+ },
+ {
+  "provjera": "2026 opšti nivo: deficit = prihodi - izdaci",
+  "rezultat": "PROLAZI",
+  "detalj": "-356.0"
+ },
+ {
+  "provjera": "2027 centralni: izvorni prihodi = 711+712+713+714+715+74",
+  "rezultat": "PROLAZI",
+  "detalj": "3272.3 vs 3272.3"
+ },
+ {
+  "provjera": "2027 centralni: ukupni izdaci = 41+42+43+44+462+463+47",
+  "rezultat": "PROLAZI",
+  "detalj": "3811.7"
+ },
+ {
+  "provjera": "2027 centralni: deficit = prihodi - izdaci",
+  "rezultat": "PROLAZI",
+  "detalj": "-539.4"
+ },
+ {
+  "provjera": "2027 centralni: primarni deficit = deficit + kamate",
+  "rezultat": "PROLAZI",
+  "detalj": "-310.6"
+ },
+ {
+  "provjera": "2027 centralni: nedostajuća = deficit - otplata duga - 4418 - 45",
+  "rezultat": "PROLAZI",
+  "detalj": "-1759.4"
+ },
+ {
+  "provjera": "2027 centralni: finansiranje = 751+72+73+depoziti",
+  "rezultat": "PROLAZI",
+  "detalj": "1759.4"
+ },
+ {
+  "provjera": "2027 centralni: deficit % BDP iz tabele = izračunat",
+  "rezultat": "PROLAZI",
+  "detalj": "-5.40%"
+ },
+ {
+  "provjera": "2027 opšti nivo: deficit = prihodi - izdaci",
+  "rezultat": "PROLAZI",
+  "detalj": "-590.2"
+ },
+ {
+  "provjera": "2028 centralni: izvorni prihodi = 711+712+713+714+715+74",
+  "rezultat": "PROLAZI",
+  "detalj": "3570.0 vs 3570.0"
+ },
+ {
+  "provjera": "2028 centralni: ukupni izdaci = 41+42+43+44+462+463+47",
+  "rezultat": "PROLAZI",
+  "detalj": "3983.1"
+ },
+ {
+  "provjera": "2028 centralni: deficit = prihodi - izdaci",
+  "rezultat": "PROLAZI",
+  "detalj": "-413.2"
+ },
+ {
+  "provjera": "2028 centralni: primarni deficit = deficit + kamate",
+  "rezultat": "PROLAZI",
+  "detalj": "-147.0"
+ },
+ {
+  "provjera": "2028 centralni: nedostajuća = deficit - otplata duga - 4418 - 45",
+  "rezultat": "PROLAZI",
+  "detalj": "-884.2"
+ },
+ {
+  "provjera": "2028 centralni: finansiranje = 751+72+73+depoziti",
+  "rezultat": "PROLAZI",
+  "detalj": "884.3"
+ },
+ {
+  "provjera": "2028 centralni: deficit % BDP iz tabele = izračunat",
+  "rezultat": "PROLAZI",
+  "detalj": "-3.87%"
+ },
+ {
+  "provjera": "2028 opšti nivo: deficit = prihodi - izdaci",
+  "rezultat": "PROLAZI",
+  "detalj": "-460.1"
+ },
+ {
+  "provjera": "2029 centralni: izvorni prihodi = 711+712+713+714+715+74",
+  "rezultat": "PROLAZI",
+  "detalj": "3722.1 vs 3722.1"
+ },
+ {
+  "provjera": "2029 centralni: ukupni izdaci = 41+42+43+44+462+463+47",
+  "rezultat": "PROLAZI",
+  "detalj": "4124.2"
+ },
+ {
+  "provjera": "2029 centralni: deficit = prihodi - izdaci",
+  "rezultat": "PROLAZI",
+  "detalj": "-402.0"
+ },
+ {
+  "provjera": "2029 centralni: primarni deficit = deficit + kamate",
+  "rezultat": "PROLAZI",
+  "detalj": "-101.2"
+ },
+ {
+  "provjera": "2029 centralni: nedostajuća = deficit - otplata duga - 4418 - 45",
+  "rezultat": "PROLAZI",
+  "detalj": "-1394.3"
+ },
+ {
+  "provjera": "2029 centralni: finansiranje = 751+72+73+depoziti",
+  "rezultat": "PROLAZI",
+  "detalj": "1394.4"
+ },
+ {
+  "provjera": "2029 centralni: deficit % BDP iz tabele = izračunat",
+  "rezultat": "PROLAZI",
+  "detalj": "-3.54%"
+ },
+ {
+  "provjera": "2029 opšti nivo: deficit = prihodi - izdaci",
+  "rezultat": "PROLAZI",
+  "detalj": "-451.6"
+ },
+ {
+  "provjera": "2027 tabela (str. 660) = član 3 zakona, šifra 411",
+  "rezultat": "PROLAZI",
+  "detalj": "876.8 vs 876.81"
+ },
+ {
+  "provjera": "2027 tabela (str. 660) = član 3 zakona, šifra 416",
+  "rezultat": "PROLAZI",
+  "detalj": "228.8 vs 228.77"
+ },
+ {
+  "provjera": "2027 tabela (str. 660) = član 3 zakona, šifra 42",
+  "rezultat": "PROLAZI",
+  "detalj": "1327.6 vs 1327.58"
+ },
+ {
+  "provjera": "2027 tabela (str. 660) = član 3 zakona, šifra 43",
+  "rezultat": "PROLAZI",
+  "detalj": "497.3 vs 497.32"
+ },
+ {
+  "provjera": "2027 tabela (str. 660) = član 3 zakona, šifra 47",
+  "rezultat": "PROLAZI",
+  "detalj": "54.5 vs 54.50"
+ },
+ {
+  "provjera": "2027 tabela: 44 kapitalni (bez 4418) = član 3 (44 - 4418)",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "2027 tabela: otplata duga = član 3 šifra 461",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "2027 tabela: porezi = član 3 šifra 711",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Član 11: zbir 37 projektnih kredita = limit 4.230.070.000",
+  "rezultat": "PROLAZI",
+  "detalj": "4,230,070,000"
+ },
+ {
+  "provjera": "Član 11: zbir 10 garancija = limit 164.650.000",
+  "rezultat": "PROLAZI",
+  "detalj": "164,650,000"
+ },
+ {
+  "provjera": "NAPOMENA (ne ruši build): član 12 navodi 1.800,0 mil, tabela str. 660 1.759,5 mil",
+  "rezultat": "PROLAZI",
+  "detalj": "razlika 40.5 mil EUR"
+ }
+]

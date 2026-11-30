@@ -1,0 +1,1739 @@
+nivo,pj_kod,kod,naziv,iznos_eur,pdf_stranica
+PJ,10101,10101,Služba Predsjednika Crne Gore,1585325.45,18
+GP,10101,11,POLITIČKI SISTEM I UPRAVLJANJE,1585325.45,18
+P,10101,11 047,Ostvarivanje funkcije Predsjednika Crne Gore,1585325.45,18
+PP,10101,11 047 001,Djelovanje Predsjednika Crne Gore,1585325.45,18
+A,10101,11 047 001 001,(SAP A0013)Obavljanje stručnih i administrativnih poslova u cilju ostvarivanja funkcije Predsjednika Crne Gore,1585322.73,18
+A,10101,11 047 001 002,(SAP A0845)Organizacija međunarodnih događaja pod pokroviteljstvom Predsjednika Crne Gore,2.72,19
+PJ,20101,20101,Skupština Crne Gore,19188736.31,20
+GP,20101,11,POLITIČKI SISTEM I UPRAVLJANJE,19188736.31,20
+P,20101,11 009,Organizacija i sprovođenje izbora,2440000.0,20
+PP,20101,11 009 005,Izborni proces,2440000.0,20
+A,20101,11 009 005 002,(SAP A0916)Sprovođenje izbora,2440000.0,20
+P,20101,11 048,Vršenje zakonodavne vlasti,16748736.31,20
+PP,20101,11 048 001,"Zakonodavna, kontrolna i predstavnička funkcija Skupštine Crne Gore",8507414.13,20
+A,20101,11 048 001 001,(SAP A0014)Ostvarivanje poslaničke funkcije,4793021.5,20
+A,20101,11 048 001 002,(SAP A0015)Aktivnosti poslaničkih klubova,900000.0,21
+A,20101,11 048 001 003,(SAP A0016)Razvoj parlamentarnog informacionog sistema,722308.19,21
+A,20101,11 048 001 004,(SAP A0017)Obezbjeđivanje multimedijalne i produkcijske podrške,876003.9,21
+A,20101,11 048 001 005,(SAP A0018)Finansiranje nedeljnika Koha Javore,127500.0,22
+A,20101,11 048 001 006,(SAP A0856)Aktivnosti organizacije događaja,469580.54,22
+A,20101,11 048 001 007,(SAP A0881)Unapređenje sajber bezbjednosti Skupštine Crne Gore,619000.0,22
+PP,20101,11 048 002,Stručni i operativni poslovi Skupštine Crne Gore,8241322.18,22
+A,20101,11 048 002 001,(SAP A0019)Upravljanje i administracija Skupštine,8241322.18,22
+PJ,20103,20103,Centralna izborna komisija,1606514.0,24
+GP,20103,11,POLITIČKI SISTEM I UPRAVLJANJE,1606514.0,24
+P,20103,11 009,Organizacija i sprovođenje izbora,1606514.0,24
+PP,20103,11 009 004,Djelovanje Centralne izborne komisije,1606514.0,24
+A,20103,11 009 004 001,(SAP A0911)Upravljanje i administracija Centralne izborne komisije,1606514.0,24
+PJ,20105,20105,Savjet za građansku kontrolu rada policije,46421.9,25
+GP,20105,11,POLITIČKI SISTEM I UPRAVLJANJE,46421.9,25
+P,20105,11 011,Građanska kontrola rada policije,46421.9,25
+PP,20105,11 011 001,Stručni i operativni poslovi Savjeta za građansku kontrolu rada policije,46421.9,25
+A,20105,11 011 001 001,(SAP A0003)Obavljanje stručnih i administrativnih poslova u cilju ostvarivanja funkcije građanske kontrola rada policije,46421.9,25
+PJ,30101,30101,Ustavni sud Crne Gore,1763306.96,26
+GP,30101,12,PRAVOSUĐE I ZAŠTITA PRAVA,1763306.96,26
+P,30101,12 001,Zaštita ustavnosti i zakonitosti,1763306.96,26
+PP,30101,12 001 002,Djelovanje Ustavnog suda,1763306.96,26
+A,30101,12 001 002 001,(SAP A0049)Ostvarivanje ustavnih nadležnosti i ovlašćenja,1763306.96,26
+PJ,30201,30201,Sudski savjet,43436752.85,28
+GP,30201,12,PRAVOSUĐE I ZAŠTITA PRAVA,43436752.85,28
+P,30201,12 003,Rad sudova,40536748.86,28
+PP,30201,12 003 004,Nadležnost Vrhovnog i Apelacionog suda,3727844.2,28
+A,30201,12 003 004 001,(SAP A0412)Vođenje sudskih postupaka u Vrhovnom sudu,2404391.4,28
+A,30201,12 003 004 002,(SAP A0413)Vođenje sudskih postupaka u Apelacionom sudu,1323452.8,29
+PP,30201,12 003 005,Nadležnost Upravnog i Privrednog suda,3832717.55,30
+A,30201,12 003 005 001,(SAP A0414)Vođenje sudskih postupaka u Upravnom sudu,1551026.4,30
+A,30201,12 003 005 002,(SAP A0415)Vođenje sudskih postupaka u Privrednom sudu,2281691.15,31
+PP,30201,12 003 006,Nadležnost viših sudova,6716448.09,32
+A,30201,12 003 006 001,(SAP A0416)Vođenje sudskih postupaka u Višem sudu u Podgorici,4906282.1,32
+A,30201,12 003 006 002,(SAP A0417)Vođenje sudskih postupaka u Višem sudu u Bijelom Polju,1810165.99,33
+PP,30201,12 003 007,Nadležnost osnovnih sudova,18401008.03,35
+A,30201,12 003 007 001,(SAP A0418)Vođenje sudskih postupaka u Osnovnom sudu u Podgorici,4853509.61,35
+A,30201,12 003 007 002,(SAP A0419)Vođenje sudskih postupaka u Osnovnom sudu u Bijelom Polju,1421051.2,36
+A,30201,12 003 007 003,(SAP A0420)Vođenje sudskih postupaka u Osnovnom sudu u Kolašinu,557976.01,37
+A,30201,12 003 007 005,(SAP A0422)Vođenje sudskih postupaka u Osnovnom sudu u Plavu,482459.63,38
+A,30201,12 003 007 006,(SAP A0423)Vođenje sudskih postupaka u Osnovnom sudu u Baru,1564735.71,39
+A,30201,12 003 007 007,(SAP A0424)Vođenje sudskih postupaka u Osnovnom sudu u Cetinju,809090.18,40
+A,30201,12 003 007 008,(SAP A0425)Vođenje sudskih postupaka u Osnovnom sudu u Pljevljima,976561.53,42
+A,30201,12 003 007 009,(SAP A0426)Vođenje sudskih postupaka u Osnovnom sudu u Danilovgradu,561526.92,43
+A,30201,12 003 007 010,(SAP A0427)Vođenje sudskih postupaka u Osnovnom sudu u Ulcinju,763680.71,44
+A,30201,12 003 007 011,(SAP A0428)Vođenje sudskih postupaka u Osnovnom sudu u Kotoru,1781097.22,45
+A,30201,12 003 007 012,(SAP A0429)Vođenje sudskih postupaka u Osnovnom sudu u Herceg Novom,777989.88,46
+A,30201,12 003 007 013,(SAP A0430)Vođenje sudskih postupaka u Osnovnom sudu u Nikšiću,2083327.95,47
+A,30201,12 003 007 014,(SAP A0431)Vođenje sudskih postupaka u Osnovnom sudu u Beranama,1111577.47,48
+A,30201,12 003 007 015,(SAP A0432)Vođenje sudskih postupaka u Osnovnom sudu u Rožajama,656424.01,49
+PP,30201,12 003 008,Nadležnost sudova za prekršaje,7858730.99,51
+A,30201,12 003 008 001,(SAP A0433)Vođenje sudskih postupaka u Višem sudu za prekršaje,813077.73,51
+A,30201,12 003 008 002,(SAP A0434)Vođenje sudskih postupaka u Sudu za prekršaje u Podgorici,3641645.0,52
+A,30201,12 003 008 003,(SAP A0435)Vođenje sudskih postupaka u Sudu za prekršaje u Bijelom Polju,1626941.58,53
+A,30201,12 003 008 004,(SAP A0436)Vođenje sudskih postupaka u Sudu za prekršaje u Budvi,1777066.68,54
+P,30201,12 024,Uređenje i upravljanje u sistemu pravosuđa,2900003.99,55
+PP,30201,12 024 002,Stručni i operativni poslovi Sudskog savjeta,2900003.99,55
+A,30201,12 024 002 001,(SAP A0064)Upravljanje i administracija Sudski savjet,2900003.99,55
+PJ,30301,30301,Tužilački savjet,18128205.81,57
+GP,30301,12,PRAVOSUĐE I ZAŠTITA PRAVA,18128205.81,57
+P,30301,12 005,Rad tužilaštva,16870665.86,57
+PP,30301,12 005 004,Nadležnost osnovnih državnih tužilaštava,9070638.97,57
+A,30301,12 005 004 001,(SAP A0437)Obavljanje tužilačke djelatnosti u ODT u Podgorici,2226944.62,57
+A,30301,12 005 004 002,(SAP A0438)Obavljanje tužilačke djelatnosti u ODT u Bijelom Polju,828341.28,58
+A,30301,12 005 004 003,(SAP A0439)Obavljanje tužilačke djelatnosti u ODT u Baru,847067.0,59
+A,30301,12 005 004 004,(SAP A0440)Obavljanje tužilačke djelatnosti u ODT u Ulcinju,433791.64,60
+A,30301,12 005 004 005,(SAP A0441)Obavljanje tužilačke djelatnosti u ODT u Kotoru,874206.25,61
+A,30301,12 005 004 006,(SAP A0442)Obavljanje tužilačke djelatnosti u ODT u Herceg Novom,381776.97,61
+A,30301,12 005 004 007,(SAP A0443)Obavljanje tužilačke djelatnosti u ODT u Cetinju,545188.03,62
+A,30301,12 005 004 008,(SAP A0444)Obavljanje tužilačke djelatnosti u ODT u Nikšiću,855416.25,63
+A,30301,12 005 004 009,(SAP A0445)Obavljanje tužilačke djelatnosti u ODT u Pljevljima,541554.79,64
+A,30301,12 005 004 010,(SAP A0446)Obavljanje tužilačke djelatnosti u ODT u Plavu,285179.69,65
+A,30301,12 005 004 011,(SAP A0447)Obavljanje tužilačke djelatnosti u ODT u Beranama,597650.79,66
+A,30301,12 005 004 012,(SAP A0448)Obavljanje tužilačke djelatnosti u ODT u Kolašinu,319755.91,67
+A,30301,12 005 004 013,(SAP A0449)Obavljanje tužilačke djelatnosti u ODT u Rožajama,333765.75,68
+PP,30301,12 005 005,Nadležnost viših državnih tužilaštava,2693615.13,69
+A,30301,12 005 005 001,(SAP A0450)Obavljanje tužilačke djelatnosti u Višem DT u Podgorici,1867095.04,69
+A,30301,12 005 005 002,(SAP A0451)Obavljanje tužilačke djelatnosti u Višem DT u Bijelom Polju,826520.09,70
+PP,30301,12 005 006,Nadležnost Specijalnog državnog tužilaštva,3207880.41,71
+A,30301,12 005 006 001,(SAP A0452)Obavljanje tužilačke djelatnosti u Specijalnom državnom tužilaštvu,3207880.41,71
+PP,30301,12 005 007,Nadležnost Vrhovnog državnog tužilaštva,1898531.35,72
+A,30301,12 005 007 001,(SAP A0453)Obavljanje tužilačke djelatnosti u Vrhovnom državnom tužilaštvu,1898531.35,72
+P,30301,12 024,Uređenje i upravljanje u sistemu pravosuđa,1257539.95,73
+PP,30301,12 024 003,Stručni i operativni poslovi Tužilačkog savjeta,816372.04,73
+A,30301,12 024 003 001,(SAP A0065)Upravljanje i administracija Tužilački savjet,816372.04,73
+PP,30301,12 024 006,Obezbjeđivanje samostalnosti u radu državnih tužilaca,441167.91,74
+A,30301,12 024 006 001,(SAP A0069)Primjena sistema za izbor i napredovanje državnih tužilaca,441167.91,74
+PJ,30401,30401,Centar za obuku u sudstvu i državnom tužilaštvu,1269053.18,76
+GP,30401,12,PRAVOSUĐE I ZAŠTITA PRAVA,1269053.18,76
+P,30401,12 024,Uređenje i upravljanje u sistemu pravosuđa,1269053.18,76
+PP,30401,12 024 004,Djelovanje Centra za obuku u sudstvu i državnom tužilaštvu,1269053.18,76
+A,30401,12 024 004 001,(SAP A0066)Obuke u sudstvu i državnom tužilaštvu,1269053.18,76
+PJ,40101,40101,Generalni sekretarijat Vlade Crne Gore,5806633.37,77
+GP,40101,11,POLITIČKI SISTEM I UPRAVLJANJE,5806633.37,77
+P,40101,11 049,Podrška radu Vlade,5806633.37,77
+PP,40101,11 049 001,Stručni i operativni poslovi Generalnog sekretarijata Vlade,5542355.02,77
+A,40101,11 049 001 001,(SAP A0020)Državni protokol,396842.64,77
+A,40101,11 049 001 002,(SAP A0021)Pružanje stručne i administrativne podrške na realizaciji ustavnih nadležnosti Vlade,2970325.19,77
+A,40101,11 049 001 003,(SAP A0022)Odnosi s javnošću Vlade Crne Gore,585413.77,78
+A,40101,11 049 001 004,(SAP A0544)Sprovođenje politke održivog razvoja,66607.43,79
+A,40101,11 049 001 005,(SAP A0698)Upravljanje i koordinacija Avio servisom Vlade Crne Gore,1523165.99,79
+PP,40101,11 049 002,Djelatnost Kancelarije zastupnika Crne Gore pred Evropskim sudom za ljudska prava,194234.32,80
+A,40101,11 049 002 001,(SAP A0023)Zastupanje Crne Gore pred Evropskim sudom za ljudska prava,194234.32,80
+PP,40101,11 049 003,Djelatnost Kabineta Potpredsjednika Vlade,70044.03,80
+A,40101,11 049 003 001,(SAP A0024)Borba protiv korupcije,30714.03,80
+A,40101,11 049 003 002,(SAP A0409)Unaprjeđenje i zaštita prava djeteta,39330.0,81
+PJ,40102,40102,Kabinet Predsjednika Vlade,1359261.91,82
+GP,40102,11,POLITIČKI SISTEM I UPRAVLJANJE,1359261.91,82
+P,40102,11 049,Podrška radu Vlade,1359261.91,82
+PP,40102,11 049 004,Stručni i operativni poslovi Kabineta Predsjednika Vlade,1359261.91,82
+A,40102,11 049 004 001,(SAP A0025)Upravljanje i administracija Kabineta Predsjednika Vlade,1359261.91,82
+PJ,40103,40103,Savjet za privatizaciju i kapitalne projekte,473766.35,83
+GP,40103,11,POLITIČKI SISTEM I UPRAVLJANJE,473766.35,83
+P,40103,11 049,Podrška radu Vlade,473766.35,83
+PP,40103,11 049 005,Djelovanje Savjeta za privatizaciju i kapitalne projekte,473766.35,83
+A,40103,11 049 005 001,(SAP A0027)Sprovođenje procesa privatizacije i koordinacija realizacije kapitalnih projekata,473766.35,83
+PJ,40105,40105,Sekretarijat za zakonodavstvo,565860.92,84
+GP,40105,11,POLITIČKI SISTEM I UPRAVLJANJE,565860.92,84
+P,40105,11 049,Podrška radu Vlade,565860.92,84
+PP,40105,11 049 006,Stručni i operativni poslovi Sekretarijata za zakonodavstvo,565860.92,84
+A,40105,11 049 006 001,(SAP A0028)Unapređenje pravnog sistema,564160.92,84
+A,40105,11 049 006 002,(SAP A0029)Objedinjene javne nabavke - Sekretarijat za zakonodavstvo,1700.0,84
+PJ,40116,40116,Komisija za koncesije,38237.04,85
+GP,40116,11,POLITIČKI SISTEM I UPRAVLJANJE,38237.04,85
+P,40116,11 049,Podrška radu Vlade,38237.04,85
+PP,40116,11 049 007,Stručni i operativni poslovi Komisije za koncesije,38237.04,85
+A,40116,11 049 007 001,(SAP A0030)Sprovođenje poslova iz nadležnosti Komisije za koncesije,38237.04,85
+PJ,40122,40122,Savjet za NATO,10206.0,86
+GP,40122,11,POLITIČKI SISTEM I UPRAVLJANJE,10206.0,86
+P,40122,11 049,Podrška radu Vlade,10206.0,86
+PP,40122,11 049 008,Stručni i operativni poslovi Savjeta za NATO,10206.0,86
+A,40122,11 049 008 001,(SAP A0031)Koordinacija aktivnosti vezanih za članstvo u NATO-u,10206.0,86
+PJ,40201,40201,Ministarstvo pravde,4760372.46,87
+GP,40201,12,PRAVOSUĐE I ZAŠTITA PRAVA,4760371.46,87
+P,40201,12 024,Uređenje i upravljanje u sistemu pravosuđa,3092015.09,87
+PP,40201,12 024 001,Sprovođenje politika iz nadležnosti Ministarstva pravde,3092015.09,87
+A,40201,12 024 001 001,(SAP A0060)Pravosuđe i izvršenje krivičnih sankcija,1766552.76,87
+A,40201,12 024 001 002,(SAP A0061)Razvoj informaciono-komunikacionih tehnologija,1325462.33,87
+P,40201,12 026,Upravljanje ljudskim i materijalnim resursima Ministarstva pravde,1077162.81,88
+PP,40201,12 026 001,Stručni i operativni poslovi Ministarstva pravde,1077162.81,88
+A,40201,12 026 001 001,(SAP A0558)Upravljanje i administracija Ministarstva pravde,951411.81,88
+A,40201,12 026 001 002,(SAP A0559)Objedinjene javne nabavke - Ministarstvo pravde,125751.0,89
+P,40201,12 028,Unapređenje saradnje između države i vjerskih zajednica,591193.56,89
+PP,40201,12 028 001,Saradnja sa vjerskim zajednicama,591193.56,89
+A,40201,12 028 001 001,(SAP A0834)Promovisanje međuvjerskog i međureligijskog dijaloga,591193.56,89
+GP,40201,19,"OBRAZOVANJE, NAUKA I SPORT",1.0,90
+P,40201,19 032,"Uređenje, nadzor i razvoj svih nivoa obrazovnog sistema",1.0,90
+PP,40201,19 032 001,Nadzor nad obrazovnim sistemom,1.0,90
+A,40201,19 032 001 005,(SAP A0486)Podrška vjerskim obrazovnim ustanovama,1.0,90
+PJ,40202,40202,Uprava za izvršenje krivičnih sankcija,14473230.5,91
+GP,40202,12,PRAVOSUĐE I ZAŠTITA PRAVA,14473230.5,91
+P,40202,12 012,Izvršenje krivičnih sankcija,14473230.5,91
+PP,40202,12 012 001,Upravljanje sistemnom izvršenja krivičnih sankcija,14473230.5,91
+A,40202,12 012 001 001,(SAP A0054)Upravljanje sistemom izvršenja krivičnih sankcija Spuž,11822575.58,91
+A,40202,12 012 001 002,(SAP A0055)Upravljanje sistemom izvršenja krivičnih sankcija Bijelo Polje,1599858.0,91
+A,40202,12 012 001 003,(SAP A0056)Upravljanje i administracija,859146.92,91
+A,40202,12 012 001 004,(SAP A0057)Objedinjene javne nabavke - Uprava za izvršenje krivičnih sankcija,191650.0,92
+PJ,40204,40204,Centar za alternativno rješavanje sporova,552471.1,94
+GP,40204,12,PRAVOSUĐE I ZAŠTITA PRAVA,552471.1,94
+P,40204,12 024,Uređenje i upravljanje u sistemu pravosuđa,552471.1,94
+PP,40204,12 024 005,Stručni i operativni poslovi Centra za alternativno rješavanje sporova,552471.1,94
+A,40204,12 024 005 001,(SAP A0067)Sprovođenje postupaka medijacije,494893.33,94
+A,40204,12 024 005 002,(SAP A0068)Edukacija i informisanje o alternativnim načinima rešavanja sporova,57577.77,95
+PJ,40301,40301,Ministarstvo unutrašnjih poslova,141530595.79,96
+GP,40301,13,JAVNA BEZBJEDNOST I ODBRANA,140018305.73,96
+P,40301,13 002,Zaštita i spašavanje,6647254.13,96
+PP,40301,13 002 001,Ublažavanje efekata elementarnih nepogoda i tehničko-tehnoloških nesreća,6647254.13,96
+A,40301,13 002 001 001,(SAP A0077)Aktivnosti zaštite i spašavanja,4348244.24,96
+A,40301,13 002 001 003,(SAP A0561)Aviohelikopterska jedinica,2299009.89,97
+P,40301,13 023,Upravljanje ljudskim i materijalnim resursima Ministarstva unutrašnjih poslova,17066627.54,98
+PP,40301,13 023 001,Stručni i operativni poslovi Ministarstva unutrašnjih poslova,17066627.54,98
+A,40301,13 023 001 001,(SAP A0085)Upravljanje i administracija Ministarstva unutrašnjih poslova,9959630.76,98
+A,40301,13 023 001 002,(SAP A0086)Borba protiv trgovine ljudima,108083.88,99
+A,40301,13 023 001 003,(SAP A0087)Razvoj i unapređenje informacionih sistema,1501611.29,100
+A,40301,13 023 001 004,(SAP A0088)Objedinjene javne nabavke - Ministarstvo unutrašnjih poslova,1446883.0,100
+A,40301,13 023 001 005,(SAP A0089)Objedinjene javne nabavke - Policija,4050418.61,100
+P,40301,13 024,Javna bezbjednost,103158889.77,101
+PP,40301,13 024 001,Poslovi iz oblasti rada policije,103158889.77,101
+A,40301,13 024 001 004,(SAP A0563)Podrška radu policije,12631033.23,101
+A,40301,13 024 001 005,(SAP A0564)Rad policije - opšte nadležnosti,27594787.64,102
+A,40301,13 024 001 006,(SAP A0565)Borba protiv kriminala,21543680.69,102
+A,40301,13 024 001 007,(SAP A0566)Rad granične policije,24895612.4,103
+A,40301,13 024 001 009,(SAP A0568)Rad forenzičkog centra,2042988.33,104
+A,40301,13 024 001 011,(SAP A0887)Rad policije za obezbjeđivanje ličnosti i objekata,9678617.51,104
+A,40301,13 024 001 012,(SAP A0888)Rad Specijalne jedinice policije,1819215.56,105
+A,40301,13 024 001 013,(SAP A0889)Rad Posebne jedinice policije,2952954.41,105
+P,40301,13 026,Izdavanje dokumenata,10174174.89,106
+PP,40301,13 026 001,"Izgradnja kapaciteta - izdavanje dokumenata u oblastima upravnih poslova, državljanstva i stranaca",10174174.89,106
+A,40301,13 026 001 001,(SAP A0570)Aktivnosti na izdavanju ličnih isprava,6937604.83,106
+A,40301,13 026 001 002,(SAP A0571)Projekat - Unapređenje i nabavka sistema za personalizaciju ID dokumenata,3236570.06,107
+P,40301,13 027,Upravljanje granicom,1389843.64,107
+PP,40301,13 027 001,Integrisano upravljanje granicom,1389843.64,107
+A,40301,13 027 001 001,(SAP A0572)Razvoj sistema integrisanog upravljanja granicom,1002633.74,107
+A,40301,13 027 001 002,(SAP A0798)Realizacija obaveza iz Šengenskog akcionog plana,387209.9,107
+P,40301,13 040,Međunarodna zaštita,1581515.76,108
+PP,40301,13 040 001,Vršenje poslova u oblasti međunarodne zaštite,1581515.76,108
+A,40301,13 040 001 001,(SAP A0591)Zbrinjavanje lica sa odobrenom međunarodnom zaštitom,95701.67,108
+A,40301,13 040 001 002,(SAP A0592)Centar za prihvat,1485814.09,108
+GP,40301,14,JAVNE FINANSIJE,1512290.06,109
+P,40301,14 040,Upravljanje i nadzor nad fiskalnim i finansijskim sistemom,1512290.06,109
+PP,40301,14 040 011,Sprječavanje pranja novca i finansiranja terorizma,1512290.06,109
+A,40301,14 040 011 001,(SAP A0139)Finansijsko-obavještajni poslovi,1512290.06,109
+PJ,40401,40401,Ministarstvo odbrane,85124883.74,111
+GP,40401,13,JAVNA BEZBJEDNOST I ODBRANA,85124883.74,111
+P,40401,13 028,Upravljanje ljudskim i materijalnim resursima Ministarstva odbrane,16673527.93,111
+PP,40401,13 028 001,Stručni i operativni poslovi Ministarstva odbrane,10734443.94,111
+A,40401,13 028 001 001,(SAP A0573)Upravljanje i administracija Ministarstva odbrane,10734443.94,111
+PP,40401,13 028 002,Međunarodna saradnja,5939083.99,112
+A,40401,13 028 002 003,(SAP A0576)Predstavljanje Crne Gore u diplomatsko-konzularnim predstavništvima i međunarodnim organizacijama u oblasti Odbrane,2976482.99,112
+A,40401,13 028 002 004,(SAP A0833)Bilateralna i multilateralna saradnja,2962601.0,113
+P,40401,13 029,Vojska Crne Gore,55963065.95,113
+PP,40401,13 029 001,Operacije,3150775.22,113
+A,40401,13 029 001 001,(SAP A0577)NATO operacije,2913359.59,113
+A,40401,13 029 001 002,(SAP A0578)EU Misije,180155.63,113
+A,40401,13 029 001 003,(SAP A0579)UN Misije,57260.0,114
+PP,40401,13 029 002,Funkcionisanje Vojske,48806553.51,114
+A,40401,13 029 002 001,(SAP A0580)Upravljanje i podrška pripadnicima Vojske Crne Gore,48763453.51,114
+A,40401,13 029 002 002,(SAP A0581)Podrška civilnim institucijama i stanovništvu,43100.0,115
+PP,40401,13 029 003,Međunarodna vojna saradnja,2687046.66,115
+A,40401,13 029 003 001,(SAP A0582)Vojno-vojna saradnja,407512.0,115
+A,40401,13 029 003 002,(SAP A0583)Komande NATO,1597952.66,115
+A,40401,13 029 003 003,(SAP A0883)Međunarodne konferencije u Crnoj Gori,681582.0,116
+PP,40401,13 029 004,Obuke i vježbe,1318690.55,117
+A,40401,13 029 004 002,(SAP A0584)Vježbe,295273.46,117
+A,40401,13 029 004 003,(SAP A0585)Obuke,1023417.09,117
+P,40401,13 030,"Opremanje, modernizacija i infrastruktura Ministarstva odbrane i Vojske Crne Gore",8976973.2,117
+PP,40401,13 030 001,Opremanje i infrastruktura Vojske Crne Gore,8435673.2,117
+A,40401,13 030 001 002,(SAP A0586)Unapređenje infrastrukture Vojske Crne Gore,1973875.5,117
+A,40401,13 030 001 003,(SAP A0587)Nabavka opreme za Vojsku Crne Gore,6461797.7,117
+PP,40401,13 030 002,Opremanje Ministarstva Odbrane,541300.0,118
+A,40401,13 030 002 001,(SAP A0588)Nabavka opreme za Ministarstvo odbrane,541300.0,118
+P,40401,13 031,Obavještajno bezbijednosni poslovi,3511316.65,118
+PP,40401,13 031 001,Rukovođenje i koordinacija rada Obavještajno bezbjednosnog direktorata,2906754.3,118
+A,40401,13 031 001 001,(SAP A0589)Upravljanje i administriranje rada Obavještajno bezbjednosnog direktorata,2906754.3,118
+PP,40401,13 031 002,Međunarodna saradnja Obavještajno bezbjednosnog direktorata,604562.36,119
+A,40401,13 031 002 001,(SAP A0590)Bilateralna i multilateralna saradnja Obavještajno bezbjednosnog direktorata,604562.36,119
+PJ,40402,40402,Direkcija za zaštitu tajnih podatka,590641.85,121
+GP,40402,13,JAVNA BEZBJEDNOST I ODBRANA,590641.85,121
+P,40402,13 013,Zaštita tajnih podataka,590641.85,121
+PP,40402,13 013 002,Djelatnost Direkcije za zaštitu tajnih podataka,590641.85,121
+A,40402,13 013 002 002,(SAP A0078)Redovne aktivnosti iz djelokruga zaštite tajnih podataka,572241.85,121
+A,40402,13 013 002 003,(SAP A0079)Objedinjene javne nabavke - Direkcija za zaštitu tajnih podataka,18400.0,121
+PJ,40501,40501,Ministarstvo finansija,1588670865.63,123
+GP,40501,11,POLITIČKI SISTEM I UPRAVLJANJE,17420000.0,123
+P,40501,11 009,Organizacija i sprovođenje izbora,4000000.0,123
+PP,40501,11 009 005,Izborni proces,4000000.0,123
+A,40501,11 009 005 001,(SAP A0914)Finansiranje troškova izborne kampanje,4000000.0,123
+P,40501,11 050,Parlamentarna demokratija,13420000.0,123
+PP,40501,11 050 001,Finansiranje rada parlamentarnih subjekata,13420000.0,123
+A,40501,11 050 001 001,(SAP A0032)Finansiranje redovnog rada parlamentarnih subjekata,12620000.0,123
+A,40501,11 050 001 002,(SAP A0033)Finansiranje rada ženskih organizacija u političkim subjektima,800000.0,123
+GP,40501,12,PRAVOSUĐE I ZAŠTITA PRAVA,2.79,123
+P,40501,12 027,Vladavina prava,2.79,123
+PP,40501,12 027 001,Pravda i fundamentalna prava,2.79,123
+A,40501,12 027 001 001,"(SAP A0560)Realizacija projekata, kofinansiranih iz EU sredstava, u okviru Akcionog dokumenta za 2018 godinu",2.79,123
+GP,40501,14,JAVNE FINANSIJE,1569550850.84,123
+P,40501,14 002,Upravljanje budžetom,105004899.85,123
+PP,40501,14 002 003,Upravljanje i izvršenje budžeta,49610721.3,123
+A,40501,14 002 003 001,(SAP A0593)Planiranje i upravljanje državnim budžetom,1250256.42,123
+A,40501,14 002 003 002,(SAP A0594)Poslovanje državnog trezora,18670103.26,124
+A,40501,14 002 003 003,(SAP A0595)Obračun zarada,466964.92,125
+A,40501,14 002 003 004,(SAP A0820)Aktivnosti usmjerene na inspekcijski nadzor i kontrolu prevara,723396.7,125
+A,40501,14 002 003 005,(SAP A0827)Podrška opštinama,28500000.0,126
+PP,40501,14 002 004,Upravljanje sredstvima EU,894178.55,126
+A,40501,14 002 004 001,(SAP A0596)Uređenje sistema finansijskog upravljanja i kontrola korišćenja pristupne podrške EU,682495.5,126
+A,40501,14 002 004 002,(SAP A0597)Finansiranje i ugovaranje sredstava EU-pomoći,211681.05,127
+A,40501,14 002 004 003,"(SAP A0598)Realizacija projekata, kofinansiranih iz EU sredstava, u okviru programa prekogranične saradnje - Crna Gora - Albanija i Crna Gora - Kosovo",1.0,127
+A,40501,14 002 004 005,"(SAP A0819)Realizacija projekata kofinansiranih iz EU sredstava, u okviru programa prekogranične saradnje Crna Gora - Kosovo 2022 i Crna Gora -Albanija 2022 (IPA III)",1.0,127
+PP,40501,14 002 005,Rezerve,54500000.0,127
+A,40501,14 002 005 001,(SAP A0600)Upravljanje sredstvima rezerve,54500000.0,128
+P,40501,14 005,Upravljanje javnim dugom,1458466182.33,128
+PP,40501,14 005 002,Stručni i operativni poslovi u vezi sa javnim dugom,1458466182.33,128
+A,40501,14 005 002 001,(SAP A0103)Servisiranje javnog duga,1458466182.33,128
+P,40501,14 040,Upravljanje i nadzor nad fiskalnim i finansijskim sistemom,3054976.43,129
+PP,40501,14 040 003,Sprovođenje politika iz nadležnosti Ministarstva finansija,3054976.43,129
+A,40501,14 040 003 001,(SAP A0119)Regulisanje sistema interne kontrole i revizije,419897.2,129
+A,40501,14 040 003 004,(SAP A0122)Ekonomska politika i regulisanje finansijskog sistema,1972271.64,129
+A,40501,14 040 003 009,(SAP A0126)Regulisanje poreskog i carinskog sistema,662807.59,130
+P,40501,14 050,Upravljanje ljudskim i materijalnim resursima Ministarstva finansija,2148529.93,131
+PP,40501,14 050 001,Stručni i operativni poslovi Ministarstva finansija,2148529.93,131
+A,40501,14 050 001 001,(SAP A0614)Upravljanje i administracija Ministarstva finansija,2045985.93,131
+A,40501,14 050 001 002,(SAP A0615)Objedinjene javne nabavke Ministarstva finansija,102544.0,132
+P,40501,14 051,Javne nabavke,876262.3,132
+PP,40501,14 051 001,Politika javnih nabavki,876262.3,132
+A,40501,14 051 001 001,"(SAP A0616)Unapređenje sistema javnih nabavki, nadzor i stručno osposobljavanje",876262.3,132
+GP,40501,15,EKONOMIJA I TURIZAM,700010.0,132
+P,40501,15 004,"Trgovina, zaštita konkurencije, potrošača i intelektualne svojine i unaprijeđenje poslovnog ambijenta",700004.0,132
+PP,40501,15 004 005,Jačanje konkurentnosti i sektora inovacija,700004.0,133
+A,40501,15 004 005 004,"(SAP A0836)Realizacija projekata kofinansiranih iz EU sredstava, u okviru Akcionog dokumenta za 2024. godinu",700000.0,133
+A,40501,15 004 005 005,"(SAP A0882)Realizacija projekata kofinansiranih iz EU sredstava, u okviru Višegodišnjeg akcionog programa za Crnu Goru za period 2025-2027. godine",4.0,133
+P,40501,15 021,Politika tržišta rada,6.0,133
+PP,40501,15 021 001,"Radni odnosi, zaštita i zdravlje na radu i pristup tržištu rada",6.0,133
+A,40501,15 021 001 010,"(SAP A0837)Realizacija projekata kofinansiranih iz EU sredstava, u okviru Višegodišnjeg operativnog programa za zapošljavanje i socijalnu inkluziju u korist Crne Gore za period 6,00 2024-2027",,133
+GP,40501,16,"POLJOPRIVREDA, ŠUMARSTVO I VODOPRIVREDA",2.0,133
+P,40501,16 002,Poljoprivreda,2.0,133
+PP,40501,16 002 001,Podrška poljoprivredi,2.0,133
+A,40501,16 002 001 005,(SAP A0702)Realizacija projekata kofinansiranih iz EU sredstava u okviru Akcionog programa za 2021. godinu,2.0,133
+GP,40501,22,SOCIJALNO STARANJE,1000000.0,133
+P,40501,22 013,Pravo na privremeno izdržavanje,1000000.0,133
+PP,40501,22 013 001,Finansiranje prava na privremeno izdržavanje djece,1000000.0,133
+A,40501,22 013 001 001,(SAP A0672)Alimentacioni fond,1000000.0,133
+PJ,40503,40503,Poreska uprava,13129793.51,134
+GP,40503,14,JAVNE FINANSIJE,13129793.51,134
+P,40503,14 048,Naplata javnih prihoda,11316798.52,134
+PP,40503,14 048 001,Stručni i operativni poslovi iz oblasti poreza,6795684.38,134
+A,40503,14 048 001 001,"(SAP A0604)Registracija, kontrola i naplata poreza i ostalih javnih prihoda",4095032.48,134
+A,40503,14 048 001 002,(SAP A0605)Informatička podrška poreskom sistemu,2700651.9,134
+PP,40503,14 048 002,Poslovanje područnih jedinica - upravljanje javnim prihodima,4521114.14,135
+A,40503,14 048 002 001,(SAP A0606)Pružanje usluga poreskim obveznicima i druge aktivnosti iz domena rada područnih jedinica,4521114.14,135
+P,40503,14 052,Upravljanje ljudskim i materijalnim resursima Poreske uprave,1812994.99,136
+PP,40503,14 052 001,Stručni i operativni poslovi Poreske uprave,1812994.99,136
+A,40503,14 052 001 001,(SAP A0729)Upravljanje i administracija Poreske uprave,1532993.99,136
+A,40503,14 052 001 002,(SAP A0730)Objedinjene javne nabavke Poreske uprave,280001.0,137
+PJ,40504,40504,Uprava carina,15268125.1,139
+GP,40504,14,JAVNE FINANSIJE,15268125.1,139
+P,40504,14 053,Upravljanje ljudskim i materijalnim resursima Uprave carina,5864690.26,139
+PP,40504,14 053 001,Stručni i operativni poslovi Uprave carina,5864690.26,139
+A,40504,14 053 001 001,(SAP A0727)Upravljanje i administracija Uprave carina,1627602.83,139
+A,40504,14 053 001 002,(SAP A0728)Objedinjene javne nabavke Uprave carina,175000.0,139
+A,40504,14 053 001 003,(SAP A0843)Podrška informacionom sistemu iz oblasti carina,4062087.43,140
+P,40504,14 056,Naplata carinskih prihoda,9403434.84,140
+PP,40504,14 056 001,Stručni i operativni poslovi iz oblasti naplate prihoda,2765769.27,140
+A,40504,14 056 001 001,"(SAP A0840)Akcize, porezi i naplata prihoda",1668993.59,140
+A,40504,14 056 001 002,(SAP A0841)Carinska bezbjednost i kontrola,1096775.68,141
+PP,40504,14 056 002,Carinski postupci i carinarnice,6637665.57,141
+A,40504,14 056 002 001,"(SAP A0842)Utvrđivanje, kontrola i naplata javnih prihoda iz nadležnosti carinske službe",6637665.57,141
+PJ,40510,40510,Uprava za statistiku,3916338.24,143
+GP,40510,14,JAVNE FINANSIJE,3916338.24,143
+P,40510,14 021,Nacionalna statistika,3916338.24,143
+PP,40510,14 021 003,Izrada rezultata zvanične statistike,3916338.24,143
+A,40510,14 021 003 001,"(SAP A0105)Statistička istraživanja, analize i informisanje",3583986.31,143
+A,40510,14 021 003 003,(SAP A0107)Upravljanje i administracija Uprave za statistiku,301414.93,143
+A,40510,14 021 003 004,(SAP A0108)Objedinjene javne nabavke - Uprava za statistiku,30937.0,144
+PJ,40514,40514,Uprava za igre na sreću,1656241.96,145
+GP,40514,14,JAVNE FINANSIJE,1656241.96,145
+P,40514,14 048,Naplata javnih prihoda,1656241.96,145
+PP,40514,14 048 003,Obavljanje poslova iz oblasti igara na sreću,1656241.96,145
+A,40514,14 048 003 001,(SAP A0607)Nadzor nad priređivačima igara na sreću,1626736.96,145
+A,40514,14 048 003 002,(SAP A0608)Objedinjene javne nabavke Uprave za igre na sreću,29505.0,146
+PJ,40516,40516,Agencija za investicije,850658.86,147
+GP,40516,15,EKONOMIJA I TURIZAM,850658.86,147
+P,40516,15 030,Industrijski i regionalni razvoj,850658.86,147
+PP,40516,15 030 006,Realizacija i promocija investicionih potencijala,850658.86,147
+A,40516,15 030 006 001,(SAP A0200)Upravljanje i administracija,770678.86,147
+A,40516,15 030 006 002,(SAP A0201)Ulaganja od posebnog značaja za privredni i ekonomski interes Crne Gore,79980.0,147
+PJ,40521,40521,Centralna agencija za finansiranje i ugovaranje EU fondova,5314346.0,149
+GP,40521,12,PRAVOSUĐE I ZAŠTITA PRAVA,7.0,149
+P,40521,12 027,Vladavina prava,2.0,149
+PP,40521,12 027 001,Pravda i fundamentalna prava,2.0,149
+A,40521,12 027 001 001,"(SAP A0560)Realizacija projekata, kofinansiranih iz EU sredstava, u okviru Akcionog dokumenta za 2018 godinu",2.0,149
+P,40521,12 024,Uređenje i upravljanje u sistemu pravosuđa,5.0,149
+PP,40521,12 024 K02,Projekti koji se finansiraju iz IPA fondova - sektor Pravosuđe,5.0,149
+A,40521,12 024 K02 002,(SAP K0175)Kompleks UIKS-a u Danilovgradu,5.0,149
+GP,40521,14,JAVNE FINANSIJE,2355274.0,149
+P,40521,14 002,Upravljanje budžetom,3.0,149
+PP,40521,14 002 004,Upravljanje sredstvima EU,3.0,149
+A,40521,14 002 004 003,"(SAP A0598)Realizacija projekata, kofinansiranih iz EU sredstava, u okviru programa prekogranične saradnje - Crna Gora - Albanija i Crna Gora - Kosovo",1.0,149
+A,40521,14 002 004 005,"(SAP A0819)Realizacija projekata kofinansiranih iz EU sredstava, u okviru programa prekogranične saradnje Crna Gora - Kosovo 2022 i Crna Gora -Albanija 2022 (IPA III)",2.0,149
+P,40521,14 057,Upravljanje ljudskim i materijalnim resursima Centralne agencije za finansiranje i ugovaranje EU fondova,2355271.0,149
+PP,40521,14 057 001,Stručni i operativni poslovi Centralne agencije,2355271.0,149
+A,40521,14 057 001 001,Upravljanje i administracija Centralne agencije,2284271.0,149
+A,40521,14 057 001 002,Objedinjene javne nabavke Centralne agencije,71000.0,150
+GP,40521,15,EKONOMIJA I TURIZAM,1259007.0,150
+P,40521,15 004,"Trgovina, zaštita konkurencije, potrošača i intelektualne svojine i unaprijeđenje poslovnog ambijenta",829005.0,150
+PP,40521,15 004 005,Jačanje konkurentnosti i sektora inovacija,829005.0,150
+A,40521,15 004 005 004,"(SAP A0836)Realizacija projekata kofinansiranih iz EU sredstava, u okviru Akcionog dokumenta za 2024. godinu",399003.0,150
+A,40521,15 004 005 005,"(SAP A0882)Realizacija projekata kofinansiranih iz EU sredstava, u okviru Višegodišnjeg akcionog programa za Crnu Goru za period 2025-2027. godine",430002.0,150
+P,40521,15 021,Politika tržišta rada,430002.0,151
+PP,40521,15 021 001,"Radni odnosi, zaštita i zdravlje na radu i pristup tržištu rada",430002.0,151
+A,40521,15 021 001 010,"(SAP A0837)Realizacija projekata kofinansiranih iz EU sredstava, u okviru Višegodišnjeg operativnog programa za zapošljavanje i socijalnu inkluziju u korist Crne Gore za period 2024-2027",430002.0,151
+GP,40521,16,"POLJOPRIVREDA, ŠUMARSTVO I VODOPRIVREDA",1100007.0,151
+P,40521,16 002,Poljoprivreda,1100007.0,151
+PP,40521,16 002 001,Podrška poljoprivredi,1100001.0,151
+A,40521,16 002 001 005,(SAP A0702)Realizacija projekata kofinansiranih iz EU sredstava u okviru Akcionog programa za 2021. godinu,1100001.0,151
+PP,40521,16 002 K01,"Projekti koji se finansiraju iz IPA fondova - IPA2021, oblast poljoprivrede",6.0,151
+A,40521,16 002 K01 001,"(SAP K0410)Projektovanje, nadzor i izgradnja tri granična kontrolna mjesta i izgradnja i opremanje karantinske jedinice za zdravlje bilja",6.0,151
+GP,40521,18,PROSTORNO PLANIRANJE I ZAŠTITA ŽIVOTNE SREDINE,600051.0,151
+P,40521,18 003,Ekologija i priroda,600051.0,151
+PP,40521,18 003 005,Očuvanje životne sredine,600002.0,151
+A,40521,18 003 005 001,"Realizacija projekata kofinansiranih iz EU sredstava, u okviru Višegodišnjeg operativnog programa za za životnu sredinu 2024-2027",600002.0,151
+PP,40521,18 003 K02,Projekti koji se finansiraju iz IPA fondova - sektor Održivi razvoj,49.0,151
+A,40521,18 003 K02 017,(SAP K0698)Nadogradnja kanalizacine mreze I sistema vodosnadbijevanja u Bijelom Polju,7.0,151
+A,40521,18 003 K02 018,(SAP K0699)Nadogradnja kanalizacine mreze I sistema vodosnadbijevanja u Pljevljima,6.0,152
+A,40521,18 003 K02 019,(SAP K0767)Nadogradnja kanalizacine mreze I sistema vodosnadbijevanja u Kolasinu,6.0,152
+A,40521,18 003 K02 020,(SAP K0768)Nabavka opreme za komunalna preduzeca,5.0,152
+A,40521,18 003 K02 022,(SAP K0770)Reciklazni centri sa opremom,6.0,152
+A,40521,18 003 K02 023,(SAP K0771)Izgradnja nasipa na rijeci Bojani,7.0,152
+A,40521,18 003 K02 025,(SAP K0773)Rehabilitacija Ulcinjske solane,6.0,153
+A,40521,18 003 K02 028,"(SAP K0776)Nabavka opreme za vanredne situacije, mehanizam civilne zaštite",3.0,153
+A,40521,18 003 K02 035,(SAP K0934)Nabavka protivpožarne opreme,3.0,153
+PJ,40601,40601,Ministarstvo vanjskih poslova,26030100.51,154
+GP,40601,11,POLITIČKI SISTEM I UPRAVLJANJE,26030100.51,154
+P,40601,11 051,Koordinacija i sprovođenje politike u oblasti vanjskih poslova,24538108.15,154
+PP,40601,11 051 001,Rad diplomatskih i konzularnih predstavništava,18655719.39,154
+A,40601,11 051 001 001,(SAP A0545)Aktivnosti diplomatskih i konzularnih predstavništava i misija,18655719.39,154
+PP,40601,11 051 002,Bilateralni i multilateralni poslovi,5882388.76,154
+A,40601,11 051 002 001,(SAP A0546)Bilateralni poslovi i ekonomska i kulturna diplomatija,614995.66,154
+A,40601,11 051 002 002,(SAP A0547)Multilateralni poslovi i međunarodna saradnja,589057.81,155
+A,40601,11 051 002 003,(SAP A0548)Članstvo u međunarodnim organizacijama,1893852.56,155
+A,40601,11 051 002 004,(SAP A0549)Diplomatska akademija,212370.8,155
+A,40601,11 051 002 005,(SAP A0677)Predsjedavanje Crne Gore Savjetom Evrope,837087.5,156
+A,40601,11 051 002 007,"(SAP A0861)Ekonomska i kulturna diplomatija, razvojna saradnja i humanitarna pomoć",221812.73,156
+A,40601,11 051 002 008,(SAP A0862)Međunarodno pravni poslovi,243552.7,157
+A,40601,11 051 002 009,(SAP A0863)EU integracije i saradnja,294695.36,157
+A,40601,11 051 002 010,(SAP A0864)NATO Integracije i bezbjedonosna politika,234572.85,158
+A,40601,11 051 002 011,(SAP A0865)Konzularni poslovi i saradnja sa iseljeništvom,740390.79,158
+P,40601,11 055,Upravljanje ljudskim i materijalnim resursima Ministarstva vanjskih poslova,1491992.36,159
+PP,40601,11 055 001,Stručni i operativni poslovi Ministarstva vanjskih poslova,1491992.36,159
+A,40601,11 055 001 001,(SAP A0550)Upravljanje i administracija Ministarstva vanjskih poslova,1273941.84,159
+A,40601,11 055 001 002,(SAP A0551)Objedinjene javne nabavke Ministarstva vanjskih poslova,218050.52,160
+PJ,40701,40701,"Ministarstvo prosvjete, nauke i inovacija",372305926.79,161
+GP,40701,15,EKONOMIJA I TURIZAM,6683235.52,161
+P,40701,15 037,Inovacije i tehnološki razvoj,6683235.52,161
+PP,40701,15 037 002,Podrška razvoju inovacione djelatnosti,803235.52,161
+A,40701,15 037 002 001,(SAP A0631)Podrška razvoju inovacione djelatnosti kroz nove konkurse,400806.12,161
+A,40701,15 037 002 002,(SAP A0632)Podrška realizaciji inovativnih projekata po osnovu ranijih konkursa,246000.0,161
+A,40701,15 037 002 005,(SAP A0699)Evaluacija i monitoring inovativnih programa i projekata i realizacija podsticajnih mjera,73604.4,161
+A,40701,15 037 002 006,(SAP A0692)Funkcionisanje okvira za implementaciju pametne specijalizacije,82825.0,161
+PP,40701,15 037 003,Podrška razvoju inovacione infrastrukture i inovacioni programi Fonda za inovacije,5880000.0,161
+A,40701,15 037 003 001,(SAP A0634)Podrška razvoju inovacione infrastrukture,2680000.0,161
+A,40701,15 037 003 002,(SAP A0635)Podrška Fonda za inovacije,3200000.0,162
+GP,40701,19,"OBRAZOVANJE, NAUKA I SPORT",365622691.27,162
+P,40701,19 032,"Uređenje, nadzor i razvoj svih nivoa obrazovnog sistema",14218478.03,162
+PP,40701,19 032 001,Nadzor nad obrazovnim sistemom,8381269.49,162
+A,40701,19 032 001 004,(SAP A0485)Digitalizacija obrazovnog sistema,945475.65,162
+A,40701,19 032 001 006,(SAP A0656)Inkluzivno obrazovanje,4030240.81,162
+A,40701,19 032 001 008,(SAP A0657)Podrška realizaciji projekata koji se finansiraju iz sredstava Evropske investicione banke,2750000.0,163
+A,40701,19 032 001 010,(SAP A0846)Sprovođenje politika iz oblasti obrazovanja odraslih,655553.03,163
+PP,40701,19 032 002,Unapređenje kvaliteta obrazovanja,5837208.54,163
+A,40701,19 032 002 001,(SAP A0308)Fond za kvalitet i talente,300000.0,163
+A,40701,19 032 002 002,(SAP A0309)Priprema i izdavanje udžbenika i drugih publikacija,5399208.54,163
+A,40701,19 032 002 004,(SAP A0903)Uspostavljanje i razvoj sistema karijernog vođenja i savjetovanja i strateškog planiranja,138000.0,164
+P,40701,19 033,Osnovno i predškolsko obrazovanje,202539525.45,164
+PP,40701,19 033 001,Predškolsko vaspitanje i obrazovanje,57745375.25,164
+A,40701,19 033 001 001,(SAP A0317)Podrška relizaciji predškolskog programa,57745375.25,164
+PP,40701,19 033 002,Osnovno obrazovanje,144794150.2,165
+A,40701,19 033 002 001,(SAP A0318)Realizacija delatnosti osnovnog obrazovanja,133037738.31,165
+A,40701,19 033 002 003,(SAP A0319)Realizacija delatnosti osnovnog obrazovanja u muzičkim školama,11756411.89,166
+P,40701,19 034,Srednje obrazovanje,57445074.89,166
+PP,40701,19 034 001,Podrška radu i unapređenju kvaliteta srednjeg obrazovanja,57445074.89,166
+A,40701,19 034 001 001,(SAP A0320)Srednje opšte obrazovanje - gimnazija,10517477.47,166
+A,40701,19 034 001 002,(SAP A0321)Srednje stručno obrazovanje - stručne škole,33291865.95,167
+A,40701,19 034 001 003,(SAP A0322)Srednje opšte i stručno obrazovanje - mješovite škole,12995731.47,167
+A,40701,19 034 001 005,(SAP A0658)Podrška Fondu za dualno obrazovanje,640000.0,168
+P,40701,19 035,Visoko obrazovanje,57157470.65,168
+PP,40701,19 035 001,Politike visokog obrazovanja,14024076.0,168
+A,40701,19 035 001 001,(SAP A0324)Donošenje politika u oblasti visokog obrazovanja,993197.0,168
+A,40701,19 035 001 002,(SAP A0325)Stručno osposobljavanje lica sa stečenim visokim obrazovanjem,12530879.0,169
+A,40701,19 035 001 004,(SAP A0795)Izvrsnost u visokom obrazovanju,500000.0,169
+PP,40701,19 035 002,Podrška radu visokoškolskih ustanova,43133394.65,169
+A,40701,19 035 002 001,(SAP A0326)Podrška Univerzitetu Crne Gore,40000000.0,169
+A,40701,19 035 002 002,(SAP A0327)Podrška Fakultetu za crnogorski jezik i književnost,916259.3,169
+A,40701,19 035 002 003,"(SAP A0328)Obrazovanje i usavršavanje policijskih, carinskih i drugih lica koja se bave zaštitom lica i imovine",2217135.35,169
+P,40701,19 036,Podrška u obrazovanju učenika i studenata,19274120.69,170
+PP,40701,19 036 001,Učenički standard,5868172.97,170
+A,40701,19 036 001 001,(SAP A0329)Sistem ustanova učeničkog standarda,5608172.97,170
+A,40701,19 036 001 002,(SAP A0330)Učeničke stipendije,260000.0,170
+PP,40701,19 036 002,Studentski standard,13405947.72,170
+A,40701,19 036 002 001,(SAP A0331)Sistem ustanova studentskog standarda,4405947.72,170
+A,40701,19 036 002 002,(SAP A0332)Studentske stipendije i krediti,9000000.0,171
+P,40701,19 040,Razvoj nauke i tehnologije,7489826.52,171
+PP,40701,19 040 001,Naučnoistraživačka djelatnost,7489826.52,171
+A,40701,19 040 001 001,(SAP A0340)Nacionalni i međunarodni programi i projekti,2322526.52,171
+A,40701,19 040 001 002,(SAP A0341)Članstvo u naučnim organizacijama,1610000.0,171
+A,40701,19 040 001 003,(SAP A0793)Novi programi i konkursi za nauku i istraživanje,3557300.0,172
+P,40701,19 044,"Upravljanje ljudskim i materijalnim resursima Ministarstva prosvjete, nauke i inovacija",7498195.04,172
+PP,40701,19 044 001,"Stručni i operativni poslovi Ministarstva prosvjete, nauke i inovacija",7498195.04,172
+A,40701,19 044 001 001,"(SAP A0722)Upravljanje i administracija Ministarstva prosvjete, nauke i inovacija",3494204.79,172
+A,40701,19 044 001 002,"(SAP A0723)Objedinjene javne nabavke Ministarstva prosvjete, nauke i inovacija",4003990.25,173
+PJ,40704,40704,Zavod za školstvo,1970754.41,174
+GP,40704,19,"OBRAZOVANJE, NAUKA I SPORT",1970754.41,174
+P,40704,19 032,"Uređenje, nadzor i razvoj svih nivoa obrazovnog sistema",1970754.41,174
+PP,40704,19 032 003,Djelatnosti Zavoda za školstvo,1970754.41,174
+A,40704,19 032 003 001,(SAP A0310)Upravljanje u adminstracija,340193.83,174
+A,40704,19 032 003 002,(SAP A0311)Utvrđivanje i obezbjeđivanje kvaliteta školstva,630103.28,174
+A,40704,19 032 003 003,(SAP A0312)Unapređivanje obrazovanja,874495.45,175
+A,40704,19 032 003 004,(SAP A0313)Objedinjene javne nabavke - Zavod za školstvo,30527.0,175
+A,40704,19 032 003 005,(SAP A0701)Stručno usavršavanje nastavnika,95434.85,176
+PJ,40705,40705,Ispitni centar,2050127.37,177
+GP,40705,19,"OBRAZOVANJE, NAUKA I SPORT",2050127.37,177
+P,40705,19 032,"Uređenje, nadzor i razvoj svih nivoa obrazovnog sistema",2050127.37,177
+PP,40705,19 032 004,Djelovanje Ispitnog centra,2050127.37,177
+A,40705,19 032 004 001,(SAP A0314)Eksterna provjera znanja,1867779.91,177
+A,40705,19 032 004 002,(SAP A0703)Međunarodna i državna takmičenja,182347.46,178
+PJ,40709,40709,Centar za stručno obrazovanje,934813.47,179
+GP,40709,19,"OBRAZOVANJE, NAUKA I SPORT",934813.47,179
+P,40709,19 032,"Uređenje, nadzor i razvoj svih nivoa obrazovnog sistema",934813.47,179
+PP,40709,19 032 005,Djelovanje Centra za stručno obrazovanje,934813.47,179
+A,40709,19 032 005 001,(SAP A0315)Razvoj stručnog obrazovanja,780552.84,179
+A,40709,19 032 005 002,(SAP A0780)Razvoj međunarodne saradnje u stručnom obrazovanju,154260.62,180
+PJ,40710,40710,Agencija za obezbjeđivanje kvaliteta visokog obrazovanja,541855.85,181
+GP,40710,19,"OBRAZOVANJE, NAUKA I SPORT",541855.85,181
+P,40710,19 032,"Uređenje, nadzor i razvoj svih nivoa obrazovnog sistema",541855.85,181
+PP,40710,19 032 006,Djelovanje Agencije za kontrolu i obezbjeđenje kvaliteta visokog obrazovanja,541855.85,181
+A,40710,19 032 006 001,(SAP A0316)Kontrola i obezbjeđenje kvaliteta visokog obrazovanja,541855.85,181
+PJ,40801,40801,Ministarstvo kulture i medija,34470887.85,182
+GP,40801,11,POLITIČKI SISTEM I UPRAVLJANJE,5270180.74,182
+P,40801,11 054,Mediji,5270180.74,182
+PP,40801,11 054 001,Medijski pluralizam,5270180.74,182
+A,40801,11 054 001 001,(SAP A0528)Podrška razvoju medijskog pluralizma,3550178.82,182
+A,40801,11 054 001 002,(SAP A0529)Prenos radio difuznog signala na teritoriji Crne Gore preko radio difuznog predajnika,806149.92,182
+A,40801,11 054 001 003,(SAP A0796)Medijska strategija 2023-2027,107150.0,182
+A,40801,11 054 001 004,"(SAP A0913)Priprema institucionalnih, kadrovskih i tehničkih kapaciteta Agencije za audiovizuelne medijske usluge za sprovođenje regulative (EU) 2022/2065 o digitalnim uslugama",806702.0,182
+GP,40801,20,KULTURA,29200707.11,182
+P,40801,20 020,Produkcija i umjetničko stvaralaštvo,15961822.58,182
+PP,40801,20 020 001,Kulturno umjetničko stvaralaštvo,4119093.8,183
+A,40801,20 020 001 001,(SAP A0342)Podrška kulturno umjetničkom stvaralaštvu,2138091.8,183
+A,40801,20 020 001 002,(SAP A0343)Razvoj kulture na sjeveru,336000.0,183
+A,40801,20 020 001 005,(SAP A0664)Podrška za razvoj kulture djece i mladih,145002.0,183
+A,40801,20 020 001 006,(SAP A0797)Manifestacije i festivali,1500000.0,183
+PP,40801,20 020 002,"Pozorišna, filmska i muzička djelatnost",11196203.25,184
+A,40801,20 020 002 002,(SAP A0489)Djelatnost Crnogorskog narodnog pozorišta,3895858.37,184
+A,40801,20 020 002 003,"(SAP A0490)Djelatnost Kraljevskog pozorišta ""Zetski dom""",1226399.08,185
+A,40801,20 020 002 007,(SAP A0491)Djelatnost Crnogorske kinoteke,879004.49,186
+A,40801,20 020 002 008,(SAP A0492)Djelatnost Muzičkog centra,2859284.29,187
+A,40801,20 020 002 009,(SAP A0493)Djelatnost Filmskog centra,2335657.01,188
+PP,40801,20 020 003,Kreativna Crna Gora i projekti,646525.53,189
+A,40801,20 020 003 001,(SAP A0348)Projekti od kapitalnog značaja za kulturu,43607.53,189
+A,40801,20 020 003 002,(SAP A0349)Kreativne industrije,602916.0,189
+A,40801,20 020 003 003,(SAP A0849)Nikšić 2030: Evropska prijestonica kulture,1.0,190
+A,40801,20 020 003 004,(SAP A0904)Kotor - Mediteranska prijestionica kulture i dijaloga 2028,1.0,190
+P,40801,20 021,"Zaštita, očuvanje i razvoj kulturne baštine",11288553.5,190
+PP,40801,20 021 001,Kulturna baština,1514749.71,190
+A,40801,20 021 001 001,(SAP A0350)Podrška istraživanju i zaštiti kulturnog nasleđa,1297077.13,190
+A,40801,20 021 001 002,(SAP A0351)Crnogorska nacionalna komisija za UNESCO,62002.79,191
+A,40801,20 021 001 003,(SAP A0844)Podrška nosiocima/čuvarima nematerijalnih kulturnih dobara upisanih na UNESCO reprezentativnu listu nematerijalne kulturne baštine čovječanstva,155669.79,191
+PP,40801,20 021 002,Muzejska djelatnost,6036250.62,191
+A,40801,20 021 002 002,(SAP A0494)Djelatnost Narodnog muzeja,2951913.31,191
+A,40801,20 021 002 004,(SAP A0496)Djelatnost Pomorskog muzeja,621566.39,192
+A,40801,20 021 002 005,(SAP A0497)Djelatnost Prirodnjačkog muzeja,867424.07,193
+A,40801,20 021 002 006,(SAP A0685)Djelatnost Muzeja savremene umjetnosti,1595346.85,194
+PP,40801,20 021 003,Bibliotekarska delatnost,2310589.26,195
+A,40801,20 021 003 002,(SAP A0498)Djelatnost Nacionalne biblioteke Đurđe Crnojević,1774966.15,195
+A,40801,20 021 003 004,(SAP A0894)Biblioteka po mjeri čitalaca,535623.11,196
+PP,40801,20 021 004,Konzervatorska djelatnost i arheologija,1426963.92,197
+A,40801,20 021 004 001,(SAP A0354)Sprovođenje konzervacija i arheoloških istraživanja,1426963.92,197
+P,40801,20 023,Upravljanje ljudskim i materijalnim resursima Ministarstva kulture i medija,1950331.03,199
+PP,40801,20 023 001,Stručni i operativni poslovi Ministarstva kulture i medija,1950331.03,199
+A,40801,20 023 001 001,(SAP A0665)Upravljanje i administracija Ministarstva kulture i medija,1809331.03,199
+A,40801,20 023 001 002,(SAP A0666)Objedinjene javne nabavke Ministarstva kulture i medija,141000.0,200
+PJ,40802,40802,Državni arhiv,2633109.55,201
+GP,40802,20,KULTURA,2633109.55,201
+P,40802,20 021,"Zaštita, očuvanje i razvoj kulturne baštine",2633109.55,201
+PP,40802,20 021 005,Djelovanje Državnog arhiva,2633109.55,201
+A,40802,20 021 005 001,"(SAP A0355)Prikupljanje, zaštita i korišćenje arhivske građe",2309339.01,201
+A,40802,20 021 005 002,(SAP A0356)Upravljanje i administracija,263955.54,201
+A,40802,20 021 005 003,(SAP A0357)Objedinjene javne nabavke - Državni arhiv,59815.0,202
+PJ,40817,40817,Uprava za zaštitu kulturnih dobara,1112174.79,203
+GP,40817,20,KULTURA,1112174.79,203
+P,40817,20 021,"Zaštita, očuvanje i razvoj kulturne baštine",1112174.79,203
+PP,40817,20 021 006,Djelovanje Uprave za zaštitu kulturnih dobara,1112174.79,203
+A,40817,20 021 006 001,(SAP A0358)Zaštita kulturnih dobara,137935.23,203
+A,40817,20 021 006 002,(SAP A0359)Upravljanje i administracija,903123.56,203
+A,40817,20 021 006 003,(SAP A0360)Objedinjene javne nabavke - Uprava za zaštitu kulturnih dobara,42026.45,204
+A,40817,20 021 006 004,(SAP A0500)Revalorizacija kulturnih dobara,29089.55,204
+PJ,40901,40901,Ministarstvo ekonomskog razvoja,11219502.1,206
+GP,40901,15,EKONOMIJA I TURIZAM,11219502.1,206
+P,40901,15 004,"Trgovina, zaštita konkurencije, potrošača i intelektualne svojine i unaprijeđenje poslovnog ambijenta",3228020.13,206
+PP,40901,15 004 001,Spoljna trgovina i ekonomski odnosi sa inostranstvom,965618.63,206
+A,40901,15 004 001 001,"(SAP A0150)Pregovaranje, zaključivanje i implementacija međunarodnih sporazuma",541981.21,206
+A,40901,15 004 001 002,(SAP A0151)Sprovođenje upravnih postupaka u oblasti spoljnotrgovinskog prometa,220244.29,206
+A,40901,15 004 001 003,(SAP A0152)Upravljanje i nadzor nad obavljenim poslovima spoljne trgovine kontrolisanom robom,3400.0,207
+A,40901,15 004 001 004,(SAP A0153)Praćenje sprovođenja aktivnosti u djelu slobode prekograničnog pružanja usluga,6108.0,207
+A,40901,15 004 001 006,(SAP A0617)Međunarodne promocije i predstavljanje države na sajmovima i izložbama u inostranstvu,20.0,207
+A,40901,15 004 001 007,"(SAP A0802)Koordinacija rada pregovaračke strukture iz nadležnosti ministarstva, ispuvanjavanje obaveza iz Sporazima o stabilizaciji i pridruživanju i planiranje IPA projekata",193865.13,207
+PP,40901,15 004 003,Unutrašnja trgovina i zaštita intelektualne svojine,2262401.5,208
+A,40901,15 004 003 001,"(SAP A0154)Izrada normative u oblasti intelektualne svojine, zaštite potrošača, konkurencije i infrastrukture kvaliteta",1740290.9,208
+A,40901,15 004 003 002,"(SAP A0155)Upravni postupci u oblasti intelektualne svojine, zaštite potrošača i infrastrukture kvaliteta",24479.0,208
+A,40901,15 004 003 003,(SAP A0156)Međunarodna saradnja u oblasti intelektualne svojine,920.0,209
+A,40901,15 004 003 004,(SAP A0157)Razvoj zaštite potrošača,53811.6,209
+A,40901,15 004 003 005,(SAP A0763)Akreditacija,442900.0,209
+P,40901,15 011,Industrijski razvoj i zanatstvo,1585512.52,209
+PP,40901,15 011 001,Unapređenje i implementacija strateškog okvira za efikasniji industrijski razvoj,842916.52,209
+A,40901,15 011 001 001,(SAP A0765)Monitoring i implementacija Industrijske politike Crne Gore 2024-2028,767016.52,209
+A,40901,15 011 001 002,(SAP A0764)Implementacija projekta Unapređenje konkurentnosti privrede u Crnoj Gori,53330.0,210
+A,40901,15 011 001 003,(SAP A0766)Implementacija UNIDO Programskog okvira za Crnu Goru,22570.0,210
+PP,40901,15 011 002,Unapređenje i implementacija programskog i zakonodavnog okvira za efikasniji razvoj industrije i zanatstva,742596.0,210
+A,40901,15 011 002 001,(SAP A0767)Unapređenje zanatske djelatnosti,512165.0,210
+A,40901,15 011 002 002,(SAP A0803)Normativni poslovi u oblastima razvoja industrije i zanatstva,27731.0,210
+A,40901,15 011 002 003,(SAP A0768)Praćenje/monitoring upravnih i arbitražnih postupaka,202700.0,210
+P,40901,15 034,Podsticanje investicija i unapređenje konkurentnost,4379291.97,210
+PP,40901,15 034 001,Unaprjeđenje poslovnog okruženja za razvoj preduzetništva,210065.3,210
+A,40901,15 034 001 001,(SAP A0217)Razvojne politike u funkciji jačanja privrede,210065.3,210
+PP,40901,15 034 002,Unapređenje konkurentnosti privrede,4137483.38,211
+A,40901,15 034 002 002,(SAP A0218)Unapređenje konkurentnosti privrede kroz mjere finansijske podrške,4085980.0,211
+A,40901,15 034 002 003,(SAP A0219)Unapređenje konkurentnosti privrede kroz mjere nefinansijske podrške,51503.38,211
+PP,40901,15 034 003,"Upravljanje reputacijom države, komuniciranje nacionalnog brenda i marketing aktivnosti",31743.29,211
+A,40901,15 034 003 001,(SAP A0220)Proaktivna i koordinisana komunikacija vrijednosti nacionalnog brenda,18920.0,212
+A,40901,15 034 003 002,"(SAP A0221)Priprema i sprovođenje, edukacija za relevantne subjekte u cilju unapređenja njihovog znanja i informisanosti o značaju nacionalnog brenda",12823.29,212
+P,40901,15 038,Elektronske komunikacije i poštanska djelatnost,1026838.96,212
+PP,40901,15 038 001,Elektronske komunikacije,302737.59,212
+A,40901,15 038 001 001,(SAP A0636)Uređenje i nadzor elektronskih komunikacija,302737.59,212
+PP,40901,15 038 002,Poštanska djelatnost,724101.37,212
+A,40901,15 038 002 001,(SAP A0637)Uređenje i nadzor poštanske djelatnosti,724101.37,212
+P,40901,15 040,Upravljanje ljudskim i materijalnim resursima Ministarstva ekonomskog razvoja,999838.51,213
+PP,40901,15 040 001,Stručni i operativni poslovi Ministarstva ekonomskog razvoja,999838.51,213
+A,40901,15 040 001 001,(SAP A0724)Objedinjene javne nabavke - Ministarstva ekonomskog razvoja,106775.25,213
+A,40901,15 040 001 002,(SAP A0721)Upravljanje i administracija Ministarstva ekonomskog razvoja,839895.26,213
+A,40901,15 040 001 003,(SAP A0731)Razvoj i unaprijeđenje informacionog sistema i povećanje stepena informacione sigurnosti,53168.0,214
+PJ,40904,40904,Zavod za metrologiju,1454323.41,215
+GP,40904,15,EKONOMIJA I TURIZAM,1454323.41,215
+P,40904,15 032,"Državni etaloni, ovjeravanje mjerila i kontrola predmeta od dragocjenih metala",1454323.41,215
+PP,40904,15 032 001,Djelovanje Zavoda za metrologiju,1454323.41,215
+A,40904,15 032 001 001,"(SAP A0209)Metrološka sljedivost, kalibracije, ocjene usaglašenosti sa propisanim zahtjevima i stručna mišljenja",1328834.87,215
+A,40904,15 032 001 002,"(SAP A0210)Održavanje statusa članstva u regionalnim, međunarodnim i domaćim organizacijama",89300.0,216
+A,40904,15 032 001 003,(SAP A0211)Objedinjene javne nabavke - Zavod za metrologiju,36188.54,216
+PJ,40911,40911,Agencija za zaštitu konkurencije,1193538.23,217
+GP,40911,15,EKONOMIJA I TURIZAM,1193538.23,217
+P,40911,15 004,"Trgovina, zaštita konkurencije, potrošača i intelektualne svojine i unaprijeđenje poslovnog ambijenta",1193538.23,217
+PP,40911,15 004 004,Sprječavanje narušavanja slobodne konkurencije i kontrola državne pomoći,1193538.23,217
+A,40911,15 004 004 001,(SAP A0158)Sprječavanje narušavanja slobodne konkurencije,983150.22,217
+A,40911,15 004 004 002,(SAP A0159)Kontrola državne pomoći,210388.01,218
+PJ,40913,40913,Institut za standardizaciju,774191.86,219
+GP,40913,15,EKONOMIJA I TURIZAM,774191.86,219
+P,40913,15 030,Industrijski i regionalni razvoj,774191.86,219
+PP,40913,15 030 002,Standardizacija i akreditacija,774191.86,219
+A,40913,15 030 002 002,(SAP A0196)Razvoj i usvajanje standarda,774191.86,219
+PJ,41101,41101,"Ministarstvo poljoprivrede, šumarstva i vodoprivrede",42829418.24,221
+GP,41101,16,"POLJOPRIVREDA, ŠUMARSTVO I VODOPRIVREDA",42829418.24,221
+P,41101,16 002,Poljoprivreda,37642076.01,221
+PP,41101,16 002 001,Podrška poljoprivredi,28734313.15,221
+A,41101,16 002 001 001,(SAP A0226)Administrativna podrška poljoprivredi,1142671.33,221
+A,41101,16 002 001 002,(SAP A0227)Mjere tržišno cjenovne politike,9000000.0,221
+A,41101,16 002 001 003,(SAP A0228)Podrška opštim uslugama u poljoprivredi,2468641.82,221
+A,41101,16 002 001 004,(SAP A0229)Socijalni transferi seoskom stanovništvu,16123000.0,222
+PP,41101,16 002 006,Podrška ruralnom razvoju,8907762.87,222
+A,41101,16 002 006 001,(SAP A0235)Administrativna podrška ruralnom razvoju,198225.33,222
+A,41101,16 002 006 002,(SAP A0236)Mjere jačanja konkurentnosti proizvođača hrane,2600000.0,222
+A,41101,16 002 006 003,(SAP A0237)Mjere za održivo gazdovanje prirodnim resursima,700000.0,223
+A,41101,16 002 006 004,(SAP A0238)Mjere za poboljšanje kvaliteta života i širenje ekonomskih aktivnosti u ruralnim područjima,3000000.0,223
+A,41101,16 002 006 006,(SAP A0704)GORA projekat,2188010.77,223
+A,41101,16 002 006 007,(SAP A0850)GORA+ projekat,8.77,223
+A,41101,16 002 006 008,(SAP A0866)Tehnička pomoć IPARD program,221518.0,224
+P,41101,16 004,Ribarstvo,1782487.51,224
+PP,41101,16 004 001,Podrška ribarstvu,1782487.51,224
+A,41101,16 004 001 001,(SAP A0246)Administrativna podrška ribarstvu,365694.09,224
+A,41101,16 004 001 002,(SAP A0247)Morsko ribarstvo,853954.4,224
+A,41101,16 004 001 003,(SAP A0248)Slatkovodno ribarstvo,562830.4,224
+A,41101,16 004 001 004,(SAP A0851)Projekat razvoja sektora ribarstva i poljoprivredno-prehrambenog sektora otpornih na klimatske promjene (CRFASD),8.62,225
+P,41101,16 005,Šumarstvo i lov,401798.17,225
+PP,41101,16 005 002,"Šumarstvo, lovstvo i drvna industrija",401798.17,225
+A,41101,16 005 002 001,"(SAP A0249)Administrativna podrška šumarstvu, lovstvu i drvnoj industriji",216423.07,225
+A,41101,16 005 002 002,(SAP A0250)Šumarstvo,132643.37,226
+A,41101,16 005 002 003,(SAP A0251)Drvna industrija,6530.12,226
+A,41101,16 005 002 004,(SAP A0252)Lovstvo,46200.0,226
+A,41101,16 005 002 005,Projekat „Šume Crne Gore za zajednički prosperitet“ – Montenegro Forests for Shared Prosperity Project (MFSPP),1.6,226
+P,41101,16 006,Vodoprivreda,1677759.6,227
+PP,41101,16 006 003,Podrška vodopirvredi,1677759.6,227
+A,41101,16 006 003 001,(SAP A0256)Administrativna podrška vodoprivredi,369940.58,227
+A,41101,16 006 003 002,(SAP A0257)Investicije u oblasti vodoprivrede,1307798.5,228
+A,41101,16 006 003 004,(SAP A0259)Integrisani razvojni program koridora rijeke Save i Drine,20.52,228
+P,41101,16 011,"Upravljanje ljudskim i materijalnim resursima Ministarstva poljoprivrede, šumarstva i vodoprivrede",1325296.96,228
+PP,41101,16 011 001,"Stručni i operativni poslovi Ministarstva poljoprivrede, šumarstva i vodoprivrede",1325296.96,228
+A,41101,16 011 001 001,"(SAP A0641)Upravljanje i administracija Ministarstva poljoprivrede, šumarstva i vodoprivrede",1231530.77,228
+A,41101,16 011 001 002,"(SAP A0642)Objedinjene javne nabavke - Ministarstvo poljoprivrede, šumarstva i vodoprivrede",93766.19,229
+PJ,41103,41103,Uprava za gazdovanje šumama i lovištima,8578907.9,231
+GP,41103,16,"POLJOPRIVREDA, ŠUMARSTVO I VODOPRIVREDA",8578907.9,231
+P,41103,16 005,Šumarstvo i lov,8578907.9,231
+PP,41103,16 005 003,Djelovanje Uprave za gazdovanje šumama i lovištima,8578907.9,231
+A,41103,16 005 003 001,(SAP A0253)Upravljanje i administracija Uprave za gazdovanje šumama i lovištima,7141656.9,231
+A,41103,16 005 003 002,"(SAP A0254)Uređenje, zaštita i korišćenje šuma",1120001.0,232
+A,41103,16 005 003 003,(SAP A0255)Objedinjene javne nabavke - Uprava za gazdovanje šumama i lovištima,317250.0,232
+PJ,41104,41104,Uprava za vode,1030219.77,233
+GP,41104,16,"POLJOPRIVREDA, ŠUMARSTVO I VODOPRIVREDA",1030219.77,233
+P,41104,16 006,Vodoprivreda,1030219.77,233
+PP,41104,16 006 004,Djelovanje Uprave za vode,1030219.77,233
+A,41104,16 006 004 001,(SAP A0260)Upravljanje i administracija Uprave za vode,516398.57,233
+A,41104,16 006 004 002,(SAP A0261)Upravljanje vodnim resursima,379760.0,234
+A,41104,16 006 004 003,(SAP A0262)Objedinjene javne nabavke - Uprava za vode,40061.2,234
+A,41104,16 006 004 004,(SAP A0640)Upravljanje vodnim informacionim sistemom,94000.0,234
+PJ,41106,41106,"Agencija za plaćanja u poljoprivredi, ruralnom razvoju i ribarstvu",24957269.56,235
+GP,41106,16,"POLJOPRIVREDA, ŠUMARSTVO I VODOPRIVREDA",24957269.56,235
+P,41106,16 002,Poljoprivreda,21641852.17,235
+PP,41106,16 002 007,Podrška Agenciji za plaćanje,21641852.17,235
+A,41106,16 002 007 005,(SAP A0697)IACS mjere,14911851.17,235
+A,41106,16 002 007 006,(SAP A0696)Mjere u oblasti zajedničke organizacije tržišta poljoprivrednih proizvoda,840000.0,235
+A,41106,16 002 007 007,(SAP A0695)Mjere u oblasti ruralnog razvoja,2390000.0,235
+A,41106,16 002 007 008,(SAP A0694)IPARD III Program,3500001.0,235
+P,41106,16 016,Upravljanje ljudskim i materijalnim resursima Agencije za plaćanja,3315417.39,235
+PP,41106,16 016 001,Stručni i operativni poslovi Agencije za plaćanja,3315417.39,235
+A,41106,16 016 001 001,(SAP A0831)Upravljanje i administracija Agencije za plaćanja,3238217.39,235
+A,41106,16 016 001 002,(SAP A0832)Objedinjene javne nabavke - Agencija za plaćanja,77200.0,236
+PJ,41107,41107,"Uprava za bezbjednost hrane, veterinu i fitosanitarne poslove",6854139.78,237
+GP,41107,16,"POLJOPRIVREDA, ŠUMARSTVO I VODOPRIVREDA",6854139.78,237
+P,41107,16 002,Poljoprivreda,6854139.78,237
+PP,41107,16 002 005,"Bezbjednost hrane, veterina i fitosanitarni poslovi",6854139.78,237
+A,41107,16 002 005 001,"(SAP A0230)Upravljanje i administracija Uprave za bezbjednost hrane, veterinu i fitosanitarne poslove",2653526.47,237
+A,41107,16 002 005 002,(SAP A0231)Monitoring bezbjednosti hrane,400000.0,238
+A,41107,16 002 005 003,(SAP A0232)Zdravstvena zaštita životinja,3495000.0,238
+A,41107,16 002 005 004,(SAP A0233)Program fitosanitarnih mjera,200000.0,238
+A,41107,16 002 005 005,"(SAP A0234)Objedinjene javne nabavke - Uprava za bezbjednost hrane, veterinu i fitosanitarne poslove",105613.31,238
+PJ,41301,41301,Ministarstvo zdravlja,5793514.68,239
+GP,41301,21,ZDRAVSTVO,5793514.68,239
+P,41301,21 011,"Zaštita, očuvanje i unapređenje zdravlja",1952389.55,239
+PP,41301,21 011 001,Razvoj i podrška sistemu zdravstva,1952389.55,239
+A,41301,21 011 001 001,"(SAP A0365)Razvoj, ekonomska održivost i poboljšanje kvaliteta zdravstvene zaštite",684230.32,239
+A,41301,21 011 001 002,(SAP A0366)Podrška NVO organizacijama za realizaciju projekata za lica koja žive sa HIV/AIDS-om,269405.94,239
+A,41301,21 011 001 006,(SAP A0667)Digitalizacija zdravstvenog sistema,30000.0,239
+A,41301,21 011 001 008,(SAP A0679)Strategija ranog razvoja djeteta,210000.01,239
+A,41301,21 011 001 009,(SAP A0743)Razvoj zdravstvenog turizma,114500.0,239
+A,41301,21 011 001 014,(SAP A0899)Zdravstvena zaštita i regulisane profesije,117250.0,240
+A,41301,21 011 001 015,"(SAP A0895)Javno zdravlje, biomedicina i transplantacija",373000.0,240
+A,41301,21 011 001 016,"(SAP A0896)Farmakologija, prekursori i kozmetički proizvodi",28800.0,240
+A,41301,21 011 001 017,(SAP A0897)Kontrola kvaliteta i nadzor zdravstvene zaštite,99000.0,240
+A,41301,21 011 001 018,(SAP A0898)IPA i drugi projekti i infrastruktura u zdravstvu,26203.29,240
+P,41301,21 012,Upravljanje ljudskim i materijalnim resursima Ministarstva zdravlja,3841125.13,240
+PP,41301,21 012 001,Stručni i operativni poslovi Ministarstva zdravlja,3841125.13,240
+A,41301,21 012 001 001,(SAP A0669)Upravljanje i administracija Ministarstva zdravlja,3560624.13,240
+A,41301,21 012 001 002,(SAP A0670)Objedinjene javne nabavke - Ministarstva zdravlja,280501.0,242
+PJ,41302,41302,Agencija za digitalno zdravlje,471825.0,243
+GP,41302,21,ZDRAVSTVO,471825.0,243
+P,41302,21 013,Kreiranje i implementacija procesa digitalne transformacije zdravstva,471825.0,243
+PP,41302,21 013 001,Stručni i operativni poslovi agencije za digitalno zdravlje,471825.0,243
+A,41302,21 013 001 001,(SAP A0901)Upravljanje i administracija Agencije za digitalno zdravlje,471825.0,243
+PJ,41401,41401,Ministarstvo ljudskih i manjinskih prava,3029710.19,244
+GP,41401,12,PRAVOSUĐE I ZAŠTITA PRAVA,2554315.42,244
+P,41401,12 013,Upravljanje ljudskim i materijalnim resursima Ministarstva ljudskih i manjinskih prava,574252.82,244
+PP,41401,12 013 002,Stručni i operativni poslovi Ministarstva ljudskih i manjinskih prava,574252.82,244
+A,41401,12 013 002 001,(SAP A0554)Upravljanje i administracija Ministarstva ljudskih i manjinskih prava,558887.57,244
+A,41401,12 013 002 002,(SAP A0555)Objedinjene javne nabavke Ministarstva ljudskih i manjinskih prava,15365.25,245
+P,41401,12 025,Unapređenje i zaštita ljudskih i manjinskih prava i promocija rodne ravnopravnosti,1980062.6,245
+PP,41401,12 025 001,Zaštita ljudskih i manjinskih prava,1980062.6,245
+A,41401,12 025 001 005,(SAP A0074)Nacionalni savjeti,1200000.0,245
+A,41401,12 025 001 009,"(SAP A0556)Zaštita ljudskih prava i sloboda, promocija rodne ravnopravnosti i upravljanje sredstvima EU",485452.9,245
+A,41401,12 025 001 010,(SAP A0557)Zaštita prava manjina i interkulutralni dijalog,294593.7,245
+A,41401,12 025 001 011,(SAP A0902)Agencija za rodnu ravnopravnost,16.0,246
+GP,41401,20,KULTURA,475394.77,246
+P,41401,20 021,"Zaštita, očuvanje i razvoj kulturne baštine",475394.77,246
+PP,41401,20 021 009,Unapređenja manjinskih prava u oblasti kulture,475394.77,246
+A,41401,20 021 009 001,(SAP A0362)Razvoj i očuvanje kulture manjina Crne Gore,475394.77,247
+PJ,41402,41402,Agencija za rodnu ravnopravnost,222421.36,248
+GP,41402,12,PRAVOSUĐE I ZAŠTITA PRAVA,222421.36,248
+P,41402,12 029,Upravljanje ljudskim i materijalnim resursima Agencije za rodnu ravnopravnost,222421.36,248
+PP,41402,12 029 001,Stručni i operativni poslovi Agencije za rodnu ravnopravnost,222421.36,248
+A,41402,12 029 001 001,(SAP A0917)Upravljanje i administracija Agencije za rodnu ravnopravnost,222421.36,248
+PJ,41501,41501,"Ministarstvo prostornog planiranja, urbanizma i državne imovine",10720263.04,249
+GP,41501,14,JAVNE FINANSIJE,3505578.91,249
+P,41501,14 043,Upravljanje državnom imovinom,3505578.91,249
+PP,41501,14 043 002,Sprovođenje politika iz nadležnosti ministarstva u okviru oblasti upravljanja državnom imovinom,3505578.91,249
+A,41501,14 043 002 001,(SAP A0707)Imovinsko-pravni poslovi,3505578.91,249
+GP,41501,18,PROSTORNO PLANIRANJE I ZAŠTITA ŽIVOTNE SREDINE,7214684.13,249
+P,41501,18 004,"Uređenje prostora, građevinarstvo i stambeni razvoj",5960239.1,249
+PP,41501,18 004 001,"Uređenje prostora, građevinarstvo i stambeni razvoj",4638619.83,249
+A,41501,18 004 001 001,(SAP A0292)Implementacija i unaprijeđenje u oblasti planiranja i građevinarstva,2019461.0,249
+A,41501,18 004 001 002,(SAP A0293)Razvoj arhitekture,844499.95,250
+A,41501,18 004 001 003,(SAP A0294)Nacionalna stambena strategija,38778.35,250
+A,41501,18 004 001 004,"(SAP A0295)Administratvina podrška za oblast uređenja prostora, građevinarstva i stambenog razvoja",1622179.53,250
+A,41501,18 004 001 005,(SAP A0961)Legalizacija bespravnih objekata,113701.0,251
+PP,41501,18 004 002,Inspekcijski poslovi u oblasti izgradnje objekata,1321619.27,251
+A,41501,18 004 002 001,(SAP A0296)Zaštita u oblasti izgradnje objekata,623062.95,251
+A,41501,18 004 002 002,(SAP A0297)Administrativna podrška za oblast inspekcijskih poslova,698556.32,251
+P,41501,18 010,"Upravljanje ljudskim i materijalnim resursima Ministarstva prostornog planiranja, urbanizma i državne imovine",1254445.03,251
+PP,41501,18 010 001,"Stručni i operativni poslovi Ministarstva prostornog planiranja, urbanizma i državne imovine",1254445.03,251
+A,41501,18 010 001 001,"(SAP A0715)Upravljanje i administracija Ministarstva prostornog planiranja, urbanizma i državne imovine",1179893.03,252
+A,41501,18 010 001 002,"(SAP A0714)Objedinjene javne nabavke Ministarstva prostornog planiranja, urbanizma i državne imovine",74552.0,253
+PJ,41503,41503,Uprava za nekretnine,7927620.35,254
+GP,41503,18,PROSTORNO PLANIRANJE I ZAŠTITA ŽIVOTNE SREDINE,7927620.35,254
+P,41503,18 016,Upravljanje ljudskim i materijalnim resursima Uprave za nekretnine,1709080.46,254
+PP,41503,18 016 001,Stručni i operativni poslovi Uprave za nekretnine,1709080.46,254
+A,41503,18 016 001 001,(SAP A0736)Upravljanje i administracija Uprave za nekretnine,484213.82,254
+A,41503,18 016 001 002,(SAP A0737)Objedinjene javne nabavke Uprave za nekretnine,271950.0,254
+A,41503,18 016 001 003,(SAP A0740)Informatička podrška,952916.64,255
+P,41503,18 017,Upravljanje katastrom,6218539.89,255
+PP,41503,18 017 001,Premjer i kartografija,1192189.04,255
+A,41503,18 017 001 001,(SAP A0733)Osnivanje katastra nepokretnosti na nepremjerenim djelovima Crne Gore,1181188.04,255
+A,41503,18 017 001 002,(SAP A0734)Označavanje i održavanje državne granice,11001.0,256
+PP,41503,18 017 002,Poslovanje područnih jedinica Uprave za katastar,5026350.85,256
+A,41503,18 017 002 001,(SAP A0735)Pružanje usluga građanima i druge aktivnosti iz domena rada podružnih jedinica,5026350.85,256
+PJ,41505,41505,Uprava za državnu imovinu,46174387.87,258
+GP,41505,14,JAVNE FINANSIJE,46174387.87,258
+P,41505,14 043,Upravljanje državnom imovinom,41973492.0,258
+PP,41505,14 043 001,Zajednički poslovi,41973492.0,258
+A,41505,14 043 001 001,(SAP A0143)Tekuće i investiciono održavanja i ostale aktivnosti za potrebe državnih organa,41973492.0,258
+P,41505,14 054,Upravljanje ljudskim i materijalnim resursima Uprave za državnu imovinu,4200895.87,258
+PP,41505,14 054 001,Stručni i operativni poslovi Uprave za državnu imovinu,4200895.87,258
+A,41505,14 054 001 001,(SAP A0738)Upravljanje i administracija Uprave za državnu imovinu,4200895.87,258
+PJ,41507,41507,Uprava za legalizaciju bespravnih objekata,331401.94,260
+GP,41507,18,PROSTORNO PLANIRANJE I ZAŠTITA ŽIVOTNE SREDINE,331401.94,260
+P,41507,18 021,Legalizacija bespravnih objekata,193432.54,260
+PP,41507,18 021 001,Sprovođenje postupka legalizacije za bespravne objekte,193432.54,260
+A,41507,18 021 001 001,(SAP A0860)Kontrola dostavljene dokumentacije,193432.54,260
+P,41507,18 022,Upravljanje ljudskim i materijalnim resursima Uprave za legalizaciju bespravnih objekata,137969.4,260
+PP,41507,18 022 001,Stručni i operativni poslovi Uprave za legalizaciju bespravnih objekata,137969.4,260
+A,41507,18 022 001 001,(SAP A0858)Upravljanje i administracija Uprave za legalizaciju bespravnih objekata,121969.4,260
+A,41507,18 022 001 002,(SAP A0859)Objedinjene javne nabavke Uprave za legalizaciju bespravnih objekata,16000.0,261
+PJ,41511,41511,Agencija za izgradnju nacionalnog stambenog fonda,300000.0,262
+GP,41511,18,PROSTORNO PLANIRANJE I ZAŠTITA ŽIVOTNE SREDINE,300000.0,262
+P,41511,18 023,Upravljanje ljudskim i materijalnim resursima Agencije za izgradnju nacionalnog stambenog fonda,272498.0,262
+PP,41511,18 023 001,Stručni i operativni poslovi Agencije za izgradnju nacionalnog stambenog fonda,272498.0,262
+A,41511,18 023 001 001,(SAP A0918)Upravljanje i administracija Agencije za izgradnju nacionalnog stambenog fonda,234997.0,262
+A,41511,18 023 001 002,(SAP A0920)Objedinjene javne nabavke Agencije za izgradnju nacionalnog stambenog fonda,37501.0,263
+P,41511,18 024,Izgradnja i upravljanje nacionalnim stambenim fondom,27502.0,263
+PP,41511,18 024 001,Priprema i realizacija projekata izgradnje stanova za socijalno stanovanje,27502.0,263
+A,41511,18 024 001 001,(SAP A0919)Priprema projekata izgradnje i dodjele stanova,27502.0,263
+PJ,41512,41512,Zaštitnik imovinsko-pravnih interesa Crne Gore,1373228.18,264
+GP,41512,14,JAVNE FINANSIJE,1373228.18,264
+P,41512,14 017,Zaštita imovinsko-pravnih interesa Crne Gore,1373228.18,264
+PP,41512,14 017 002,Stručni i operativni poslovi Zaštitnika imovinsko-interesa Crne Gore,1373228.18,264
+A,41512,14 017 002 001,(SAP A0104)Sprovođenje poslova u domenu zaštite imovinsko-pravnih interesa,1373228.18,264
+PJ,41801,41801,Ministarstvo evropskih poslova,2839558.26,266
+GP,41801,11,POLITIČKI SISTEM I UPRAVLJANJE,2839558.26,266
+P,41801,11 018,Pridruživanje EU,2239825.06,266
+PP,41801,11 018 001,Stabilizacija i pridruživanje i pristupanje Crne Gore Evropskoj uniji,2239825.06,266
+A,41801,11 018 001 001,(SAP A0526)Upravljanje i koordinacija procesom stabilizacije i pridruživanja i pristupanja Crne Gore Evropskoj uniji,1012850.57,266
+A,41801,11 018 001 003,(SAP A0541)Upravljanje i koordinacija evropskim fondovima,370093.25,267
+A,41801,11 018 001 004,(SAP A0680)Priprema crnogorske verzije EU zakonodavstva,291759.24,268
+A,41801,11 018 001 009,(SAP A0806)Upravljanje i koordinacija programima evropske teritorijalne saradnje,565122.0,268
+P,41801,11 019,Upravljanje ljudskim i materijalnim resursima Ministarstva evropskih poslova,599733.2,269
+PP,41801,11 019 001,Stručni i operativni poslovi Ministarstva evropskih poslova,599733.2,269
+A,41801,11 019 001 001,(SAP A0542)Upravljanje i administracija Ministarstva evropskih poslova,543445.09,269
+A,41801,11 019 001 002,(SAP A0540)Objedinjene javne nabavke - Ministarstva evropskih poslova,56288.11,270
+PJ,42001,42001,Ministarstvo javne uprave,11545626.4,272
+GP,42001,11,POLITIČKI SISTEM I UPRAVLJANJE,11545626.4,272
+P,42001,11 053,Unapređenje i razvoj javne uprave,8917718.52,272
+PP,42001,11 053 001,Informaciono društvo,7405206.02,272
+A,42001,11 053 001 001,(SAP A0041)E-uprava,1477134.56,272
+A,42001,11 053 001 002,(SAP A0042)Razvoj i održavanje informaciono-komunikacionih tehnologija,4659371.46,273
+A,42001,11 053 001 003,(SAP A0686)Sajber bezbjednost,1268700.0,273
+PP,42001,11 053 002,Reforma javne uprave,1512512.5,274
+A,42001,11 053 002 001,(SAP A0043)Upravljanje procesom reforme javne uprave,521750.0,274
+A,42001,11 053 002 002,(SAP A0410)Upravljanje procesom digitalne transformacije,88100.0,274
+A,42001,11 053 002 003,(SAP A0411)Digitalna akademija,178237.5,274
+A,42001,11 053 002 004,(SAP A0847)Otvoreni podaci,274425.0,275
+A,42001,11 053 002 005,(SAP A0910)DigitAll - Unapređenje procesa digitalizacije u Crnoj Gori,450000.0,275
+P,42001,11 056,Upravljanje ljudskim i materijalnim resursima Ministarstva javne uprave,2627907.88,275
+PP,42001,11 056 001,Stručni i operativni poslovi Ministarstva javne uprave,2627907.88,275
+A,42001,11 056 001 001,(SAP A0552)Upravljanje i administracija Ministarstva javne uprave,2034082.58,275
+A,42001,11 056 001 002,(SAP A0553)Objedinjene javne nabavke - Ministarstva javne uprave,65001.0,276
+A,42001,11 056 001 003,(SAP A0848)Upravljanje i administracija Državne komisije za žalbe i Državne disciplinske komisije,528824.3,277
+PJ,42002,42002,Uprava za ljudske resurse,2086191.88,279
+GP,42002,11,POLITIČKI SISTEM I UPRAVLJANJE,2086191.88,279
+P,42002,11 023,"Evidencija, izbor, obuka i usavršavanje kadrova",2086191.88,279
+PP,42002,11 023 003,Djelovanje Uprave za ljudske resurse,2086191.88,279
+A,42002,11 023 003 001,(SAP A0004)Aktivnosti usmjerene na obuku i usavršavanje kadrova,897229.47,279
+A,42002,11 023 003 002,(SAP A0005)Upravljanje i administracija Uprave za ljudske resurse,340508.5,279
+A,42002,11 023 003 003,(SAP A0006)Zaposljavanje i centralna kadrovska evidencija,738453.91,280
+A,42002,11 023 003 005,(SAP A0007)Objedinjene javne nabavke - Uprava za ljudske resurse,110000.0,281
+PJ,42005,42005,Agencija za sajber bezbjednost,2275196.08,282
+GP,42005,11,POLITIČKI SISTEM I UPRAVLJANJE,2275196.08,282
+P,42005,11 058,Sajber bezbjednost,2275196.08,282
+PP,42005,11 058 001,Stručni i operativni poslovi Agencije za sajber bezbjednost,1218162.08,282
+A,42005,11 058 001 001,(SAP A0813)Upravljanje i administracija Agencije za sajber bezbjednost,1218162.08,282
+PP,42005,11 058 002,Zaštita i regulacija nacionalne kritične informatičke infrastrukture,1057034.0,283
+A,42005,11 058 002 001,(SAP A0814)Stručni nadzor implementacije tehničkih mjera za zaštitu kritične informatičke infrastrukture,1057034.0,283
+PJ,42101,42101,Ministarstvo sporta i mladih,12558927.18,284
+GP,42101,19,"OBRAZOVANJE, NAUKA I SPORT",12558927.18,284
+P,42101,19 038,Sport,10351182.4,284
+PP,42101,19 038 001,Vrhunski sport,10351182.4,284
+A,42101,19 038 001 001,(SAP A0335)Razvoj sporta,8637001.0,284
+A,42101,19 038 001 002,"(SAP A0336)Izgradnja, rekonstrukcija, adaptacija i opremanje sportskih objekata",414180.4,284
+A,42101,19 038 001 005,(SAP A0807)Podrška Zavodu za sportsku medicinu,250000.0,284
+A,42101,19 038 001 006,(SAP A0808)Podrška Komisiji za antidoping,300000.0,284
+A,42101,19 038 001 007,(SAP A0809)Podrška sportskim klubovima iz prve kategorije olimpijskih sportova,200000.0,284
+A,42101,19 038 001 009,(SAP A0868)Fond za razvoj sporta,250000.0,284
+A,42101,19 038 001 010,(SAP A0869)Podrška međunarodnih takmičenja,300000.0,284
+A,42101,19 038 001 011,(SAP A0915)Podrška organizaciji Evropskog prvenstva za seniore - CEV EuroVolley,1.0,284
+P,42101,19 039,Mladi,727667.88,285
+PP,42101,19 039 001,Razvoj i sprovođenje politike mladih,727667.88,285
+A,42101,19 039 001 001,(SAP A0339)Stvaranje i unapređenje uslova za rad omladinskih servisa i podsticanje učešća mladih u kreiranju i sprovođenju omladinskih politika,279196.48,285
+A,42101,19 039 001 002,(SAP A0870)Finansiranje rada omladinskih servisa,48470.4,285
+A,42101,19 039 001 003,(SAP A0871)Unapređenje omladinskih politika na lokalnom nivou,1.0,285
+A,42101,19 039 001 004,(SAP A0989)Evropska prijestonica mladih,400000.0,285
+P,42101,19 042,Upravljanje ljudskim i materijalnim resursima Ministarstva sporta i mladih,1480076.9,285
+PP,42101,19 042 001,Stručni i operativni poslovi Ministarstva sporta i mladih,1480076.9,285
+A,42101,19 042 001 001,(SAP A0815)Upravljanje i administracija Ministarstva sporta i mladih,1431975.9,285
+A,42101,19 042 001 002,(SAP A0662)Objedinjene javne nabavke - Ministarstva sporta i mladih,48101.0,286
+PJ,42501,42501,Ministarstvo energetike i rudarstva,4557676.42,287
+GP,42501,15,EKONOMIJA I TURIZAM,4557676.42,287
+P,42501,15 033,"Upravljanje mineralnim resursima, energetika i energetska efikasnost",1.0,287
+PP,42501,15 033 001,Energetika i energetska efikasnost,1.0,287
+A,42501,15 033 001 002,(SAP A0213)Implementacija politika i praćenje projekata u oblasti energetske efikasnosti,1.0,287
+P,42501,15 045,Upravljanje ljudskim i materijalnim resursima Ministarstva energetike i rudarstva,1043463.51,287
+PP,42501,15 045 001,Stručni i operativni poslovi Ministarstva energetike i rudarstva,1043463.51,287
+A,42501,15 045 001 001,(SAP A0717)Upravljanje i administracija Ministarstva energetike i rudarstva,974713.51,287
+A,42501,15 045 001 002,(SAP A0716)Objedinjene javne nabavke Ministarstva energetike i rudarstva,68750.0,288
+P,42501,15 046,Upravljanje i razvoj energetike i energetske efikasnosti,739379.9,288
+PP,42501,15 046 001,Energetika,484837.67,288
+A,42501,15 046 001 001,(SAP A0769)Razvoj i praćenje projekata u oblasti energetike,484837.67,288
+PP,42501,15 046 002,Energetska efikasnost,254542.23,289
+A,42501,15 046 002 001,(SAP A0770)Implementacija politika i praćenje projekata u oblasti energetske efikasnosti,254542.23,289
+P,42501,15 055,Upravljanje mineralnim resursima,2774832.01,290
+PP,42501,15 055 001,"Rudarstvo, geologija i ugljovodonici",986347.9,290
+A,42501,15 055 001 001,(SAP A0854)Dodjela i praćenje realizacije ugovora o koncesijama,986347.9,290
+PP,42501,15 055 002,Upravljanje mineralnim resursima i naftnim derivatima,1788484.11,291
+A,42501,15 055 002 001,(SAP A0855)Razvoj i praćenje projekata u oblasti naftnih derivata,1788484.11,291
+PJ,42502,42502,Uprava za ugljovodonike,564199.54,292
+GP,42502,15,EKONOMIJA I TURIZAM,564199.54,292
+P,42502,15 033,"Upravljanje mineralnim resursima, energetika i energetska efikasnost",564199.54,292
+PP,42502,15 033 003,Djelovanje Uprave za ugljovodonike,564199.54,292
+A,42502,15 033 003 001,(SAP A0215)Valorizacija ugljovodoničkog potencijala,284028.6,292
+A,42502,15 033 003 002,(SAP A0216)Objedinjene javne nabavke - Uprava za ugljovodonike,14018.0,292
+A,42502,15 033 003 003,(SAP A0627)Program edukacije iz oblasti energetike,87300.0,293
+A,42502,15 033 003 004,(SAP A0744)Strateške rezerve naftnih derivata,178852.94,293
+PJ,42701,42701,Ministarstvo saobraćaja,36883023.4,294
+GP,42701,17,SAOBRAĆAJ,36883023.4,294
+P,42701,17 022,Upravljanje ljudskim i materijalnim resursima Ministarstva saobraćaja,1680035.87,294
+PP,42701,17 022 001,Stručni i operativni poslovi Ministarstva saobraćaja,1680035.87,294
+A,42701,17 022 001 001,(SAP A0759)Upravljanje i administracija Ministarstva saobraćaja,985988.67,294
+A,42701,17 022 001 002,(SAP A0760)Objedinjene javne nabavke Ministarstva saobraćaja,131201.0,295
+A,42701,17 022 001 003,(SAP A0761)Međunarodna saradnja i projekti u oblasti saobraćaja,562846.2,295
+P,42701,17 023,Upravljanje i nadzor u oblasti saobraćaja,35202987.53,296
+PP,42701,17 023 001,Normativno uređenje i inspekcijski nadzor u oblasti saobraćaja,35202987.53,296
+A,42701,17 023 001 001,(SAP A0772)Normativno uređenje i inspekcijski nadzor u oblasti državnih puteva,591034.02,296
+A,42701,17 023 001 002,(SAP A0773)Normativno uređenje i inspekcijski nadzor u drumskom saobraćaju,452910.75,297
+A,42701,17 023 001 003,(SAP A0774)Normativno uređenje i inspekcijski nadzor u željezničkom saobraćaju,27332461.27,297
+A,42701,17 023 001 004,(SAP A0775)Normativno uređenje u vazdušnom saobraćaju,6826581.49,298
+PJ,42703,42703,Uprava za saobraćaj,170271659.24,300
+GP,42703,17,SAOBRAĆAJ,170271659.24,300
+P,42703,17 019,Uređenje i nadzor u oblasti saobraćaja,15273638.24,300
+PP,42703,17 019 007,Stručni i operativni poslovi Uprave za saobraćaj,15273638.24,300
+A,42703,17 019 007 001,(SAP A0277)Upravljanje i administracija Uprave za saobraćaj,1220638.24,300
+A,42703,17 019 007 002,(SAP A0278)Objedinjene javne nabavke - Uprava za saobraćaj,53000.0,300
+A,42703,17 019 007 003,(SAP A0648)Redovno održavanje regionalnih i magistralnih puteva,14000000.0,301
+P,42703,17 020,Realizacija putne infrastrukture i niskogradnje,154998021.0,301
+PP,42703,17 020 K01,Rekonstrukcija regionalnih i magistralnih puteva,48958012.0,301
+A,42703,17 020 K01 006,(SAP K0411)Rekonstrukcija i rehabilitacija puta M-2.1 od Barskog mosta do Dobrakova i Bijelog Polja,10002.0,301
+A,42703,17 020 K01 010,"(SAP K0053)Rekonstrukcija magistralnog puta M-2 Tivat-Jaz, izgradnja bulevara",4100000.0,301
+A,42703,17 020 K01 011,(SAP K0054)Rekonstrukcija magistralnog puta M-2 Lepenac-Ribarevina-Poda- Berane,2250000.0,301
+A,42703,17 020 K01 013,(SAP K0195)Rekonstrukcija magistralnog puta M-1 Kamenovo-Petrovac-Bar,97002.0,301
+A,42703,17 020 K01 016,"(SAP K0412)Rekonstrukcija puta most Zeleni – Vuča, dionica Biševo - Vuča, I faza",12001.0,301
+A,42703,17 020 K01 017,(SAP K0196)Rekonstrukcija puta Krstac - Trojice - Kotor,53000.0,301
+A,42703,17 020 K01 021,(SAP K0198)Rekonstrukcija magistralnog puta Kolašin- Mojkovac,551001.0,302
+A,42703,17 020 K01 022,(SAP K0199)Rekonstrukcija regionalnog puta Bar - Kamenički most - Krute,619000.0,302
+A,42703,17 020 K01 025,(SAP K0059)Investiciono presvlačenje magistralnih i regionalnih puteva,3000000.0,302
+A,42703,17 020 K01 027,(SAP K0060)Putni prelazi,70000.0,302
+A,42703,17 020 K01 028,"(SAP K0061)Investiciono održavanje regionalnih i magistralnih puteva, projektovanje, nadzor, eksproprijacija, revizije",3000000.0,302
+A,42703,17 020 K01 029,(SAP K0062)Rekonstrukcija mosta na Đurđevića Tari,522000.0,302
+A,42703,17 020 K01 036,(SAP K0205)Izgradnja zapadne obilaznice Podgorice,3050000.0,303
+A,42703,17 020 K01 037,(SAP K0206)Rekonstrukcija regionalnog puta Ostros-Vladimir,3070000.0,303
+A,42703,17 020 K01 040,"(SAP K0209)Stručni nadzor za projekte rekonstrukcije magistralnih puteva: Pljevlja- Mihajlovica, Lepenac-Ribarevine-Poda-Berane, Kamenovo-Petrovac-Bar, Barski most-Dobrakovo-Bijelo Polje i 2.000,00 Berane-Tunel ""Lokve""-Rožaje",,303
+A,42703,17 020 K01 041,"(SAP K0210)Stručni nadzor za projekte rekonstrukcije magistralnih puteva: Danilovgrad-Podgorica, Rožaje-Špiljani i Aerodrum Tivat-Jaz",364000.0,303
+A,42703,17 020 K01 042,(SAP K0211)Izgradnja magistralnog puta Pošćenje-Brezna,700000.0,303
+A,42703,17 020 K01 043,"(SAP K0212)Izgradnja magistralnog puta Cetinje-Čevo-Nikšić, dionica Čevo- Nikšić",2002.0,303
+A,42703,17 020 K01 045,(SAP K0214)Izgradnja mosta preko rijeke Bojane (novi prelaz prema Albaniji),120000.0,303
+A,42703,17 020 K01 046,(SAP K0215)Izgradnja mosta preko rijeke Tare na Šćepan Polju,1090000.0,304
+A,42703,17 020 K01 048,"(SAP K0217)Rekonstrukcija dijela puta Podgorica – Tuzi, od mosta na Cijevni do skretanja za Šipčanik",620000.0,304
+A,42703,17 020 K01 057,"(SAP K0416)Rekonstrukcija regionalnog puta Pljevlja-Metaljka, II faza Krće-Metaljka",1051001.0,304
+A,42703,17 020 K01 058,(SAP K0417)Rekonstrukcija tunela Vrmac,2090000.0,304
+A,42703,17 020 K01 061,(SAP K0420)Rekonstrukcija magistralnog puta Virpazar-Golubovci,50000.0,304
+A,42703,17 020 K01 063,"(SAP K0422)Rekonstrukcija magistralnog puta Plužine-Nikšić, dionica Seljani- Zaborje",3130000.0,304
+A,42703,17 020 K01 067,(SAP K0426)Radovi na poboljšanju bezbjednosti državnih puteva,3000000.0,305
+A,42703,17 020 K01 070,(SAP K0429)Uvođrnje Inteligentnih transportnih sistema (ITS) na magistralnim i regionalnim putevima,20001.0,305
+A,42703,17 020 K01 072,(SAP K0431)Rekonstrukcija saobracajnice Petnjica - Bioča,625000.0,305
+A,42703,17 020 K01 073,(SAP K0571)Izgradnja puta Petlja-Veruša-Lopate,925000.0,305
+A,42703,17 020 K01 078,"(SAP K0576)Rekonstrukcija regionalnog puta R-3, Pljevlja-Dajevića han",2535000.0,305
+A,42703,17 020 K01 081,(SAP K0579)Izgradnja veze puteva Dinoša-Cijevna Zatrijebačka i Bulevara Podgorica-Tuzi,4039000.0,305
+A,42703,17 020 K01 082,"(SAP K0580)Rekonstrukcija magistralnog puta M-11 Lepetani-Tivat- Krtolska raskrsnica, dionica Donja Lastva - Aerodrom „Tivat“-izgradnja bulevara",12001.0,305
+A,42703,17 020 K01 083,"(SAP K0581)Rekonstrukcija mag.puta M-1, dionica Sutomore-ulaz u Bar – izgradnja Bulevara",2000.0,306
+A,42703,17 020 K01 091,(SAP K0649)Izgradnja tunela „Lokve“,2000.0,306
+A,42703,17 020 K01 092,(SAP K0648)Unapređenje baze putnih podataka,300000.0,306
+A,42703,17 020 K01 096,"(SAP K0633)Adaptacija regionalnog puta R-17, Čevo - Bijele poljane - Riđani",2650000.0,306
+A,42703,17 020 K01 097,(SAP K0670)Rekonstrukcija puta R-15 Donji Ulići – R.Crnojevića sa rekonstrukcijom kamenog mosta,4090000.0,306
+A,42703,17 020 K01 099,"(SAP K0672)Rekonstrukcija magistralnog puta M-5, dionica Berane – Rožaje",100001.0,306
+A,42703,17 020 K01 101,(SAP K0674)Rekonstrukcija regionalnog puta Danilovgrad - Markovina (I faza),520000.0,307
+A,42703,17 020 K01 118,"(SAP K0704)Adaptacija regionalnog puta R-13 Podgorica - Mateševo, dionica Bioče- Veruša",81000.0,307
+A,42703,17 020 K01 120,"(SAP K0706)Rekonstrukcija saobrćajnice Tuzi-Podgorica, od poljoprivredne apoteke do skretanja za Sukuruć",405000.0,307
+A,42703,17 020 K01 123,"(SAP K0709)Izgradnja magistralnog puta Podvade - Trpezi - Kalače, I faza",26000.0,307
+A,42703,17 020 K01 126,(SAP K0762)Rekonstrukcija regionalnog puta R-18 Bar-Sutorman-Virpazar,3000.0,307
+PP,42703,17 020 K02,Rješavanje uskih grla na saobraćajnoj mreži Crne Gore,6660000.0,307
+A,42703,17 020 K02 001,"(SAP K0065)Obilaznica Rožaje, II faza",2560000.0,307
+A,42703,17 020 K02 007,(SAP K0222)Izgradnja bulevara Vojisavljevića sa mostom i kružnim tokom Cetinje – Nikšić,4100000.0,308
+PP,42703,17 020 K03,Izgradnja autoputeva,90240009.0,308
+A,42703,17 020 K03 001,(SAP K0068)Autoput Bar-Boljare,45012004.0,308
+A,42703,17 020 K03 002,(SAP K0714)Jadransko-jonski autoput i brze saobraćajnice,111002.0,308
+A,42703,17 020 K03 003,"(SAP K0692)Brza saobraćajnica duž crnogorskog primorja B1, dionica Markovići – Lastva Grbaljska (zaobilaznica Budva)",45015002.0,308
+A,42703,17 020 K03 004,"(SAP K0952)Zajednički dio koridora autoputa Bar-Boljare i Jadransko-jonskog, dionica Gradac - Virpazar - Zaljevo",102001.0,309
+PP,42703,17 020 K05,"Sanacija mostova, klizišta i kosina na magistralnim i regionalnim putevima",9140000.0,309
+A,42703,17 020 K05 012,(SAP K0282)Sanacija mosta manastir Morača na magistralnom putu Podgorica- Kolašin,1525000.0,309
+A,42703,17 020 K05 014,(SAP K0284)Sanacija mosta Gazela na magistralnom putu Mojkovac-Ribarevina,1580000.0,309
+A,42703,17 020 K05 016,(SAP K0286)Sanacija kosine na izlaznom portalu tunela Ivica na magistralnom putu Žabljak-Šavnik,1520000.0,309
+A,42703,17 020 K05 019,(SAP K0387)Sanacija mosta Ujtin potok na magistralnom putu Bar- Ulcinj,870000.0,309
+A,42703,17 020 K05 020,"(SAP K0482)Rekonstrukcija mosta ""Pivsko jezero"" na magistralnom putu Šćepan polje-Plužine,",820000.0,310
+A,42703,17 020 K05 025,"(SAP K0589)Sanacija kosine „Galev krš“ na reg.putu Đurđevica Tara -Mojkovac, sa prilaznicama",1360000.0,310
+A,42703,17 020 K05 026,"(SAP K0590)Izgradnja mosta „Ravnjak“ na reg.putu Đurđevica Tara – Mojkovac, sa prilaznicama",1040000.0,310
+A,42703,17 020 K05 027,(SAP K0654)Sanacija kosina na reg.putu R-24 Buča - Lubnice,425000.0,310
+PJ,42705,42705,"Nacionalna komisija za istraživanje nesreća i ozbiljnih nezgoda vazduhoplova, vanrednih događaja koji ugrožavaju bezbjednost željezničkog saobraćaja i pomorskih nezgoda i nesreća",105831.46,311
+GP,42705,17,SAOBRAĆAJ,105831.46,311
+P,42705,17 019,Uređenje i nadzor u oblasti saobraćaja,105831.46,311
+PP,42705,17 019 009,Djelovanje Komisije za istraživanje nesreća,105831.46,311
+A,42705,17 019 009 001,(SAP A0281)Istraživanje nesreća u saobraćaju,105831.46,311
+PJ,42801,42801,Ministarstvo pomorstva,2533953.79,312
+GP,42801,17,SAOBRAĆAJ,2533953.79,312
+P,42801,17 019,Uređenje i nadzor u oblasti saobraćaja,1653280.73,312
+PP,42801,17 019 003,Pomorski saobraćaj,1653280.73,312
+A,42801,17 019 003 005,(SAP A0479)Normativno uređenje i inspekcijski nadzor u pomorskom saobraćaju,1653280.73,312
+P,42801,17 021,Upravljanje ljudskim i materijalnim resursima Ministarstva pomorstva,880673.07,312
+PP,42801,17 021 001,Stručni i operativni poslovi Ministarstva pomorstva,880673.07,312
+A,42801,17 021 001 001,(SAP A0747)Upravljanje i administracija Ministarstva pomorstva,414893.75,313
+A,42801,17 021 001 002,(SAP A0748)Objedinjene javne nabavke Ministarstva pomorstva,66927.92,314
+A,42801,17 021 001 003,(SAP A0762)Međunarodna saradnja i projekti u oblasti pomorstva,398851.39,314
+PJ,42802,42802,Uprava pomorske sigurnosti,1824795.58,316
+GP,42802,17,SAOBRAĆAJ,1824795.58,316
+P,42802,17 019,Uređenje i nadzor u oblasti saobraćaja,1824795.58,316
+PP,42802,17 019 012,Djelovanje Uprave pomorske sigurnosti,1824795.58,316
+A,42802,17 019 012 001,(SAP A0890)Poslovi iz oblasti pomorske sigurnosti,1737794.58,316
+A,42802,17 019 012 002,(SAP A0893)Objedinjene javne nabavke - Uprava pomorske sigurnosti,87001.0,317
+PJ,42803,42803,Lučka uprava,797291.15,318
+GP,42803,17,SAOBRAĆAJ,797291.15,318
+P,42803,17 019,Uređenje i nadzor u oblasti saobraćaja,797291.15,318
+PP,42803,17 019 011,Djelovanje Lučke uprave,797291.15,318
+A,42803,17 019 011 001,(SAP A0884)Poslovi iz oblasti upravljanja lukama,276923.15,318
+A,42803,17 019 011 002,(SAP A0885)Objedinjene javne nabavke - Lučka uprava,20368.0,319
+A,42803,17 019 011 003,(SAP A0921)Aktivnosti u vezi sa korišćenjem i održavanjem tegljača,500000.0,319
+PJ,42901,42901,"Ministarstvo socijalnog staranja, brige o porodici i demografije",290545405.57,320
+GP,42901,22,SOCIJALNO STARANJE,290545405.57,320
+P,42901,22 025,Socijalna zaštita,289318811.96,320
+PP,42901,22 025 001,Obavljanje djelatnosti ustanova socijalne i dječije zaštite,24853117.41,320
+A,42901,22 025 001 007,(SAP A0504)Djelatnost JU Centar za socijalni rad za opštine Bar i Ulcinj,749998.3,320
+A,42901,22 025 001 008,"(SAP A0505)Djelatnost JU Centar za socijalni rad za opštine Berane, Andrijevica i Petnjica",810013.06,321
+A,42901,22 025 001 009,(SAP A0506)Djelatnost JU Centar za socijalni rad za opštinu Bijelo Polje,636379.19,322
+A,42901,22 025 001 010,(SAP A0507)Djelatnost JU Centar za socijalni rad za opštine Danilovgrad,396612.82,323
+A,42901,22 025 001 011,"(SAP A0508)Djelatnost JU Centar za socijalni rad za opštine Kotor, Tivat i Budva",692103.22,324
+A,42901,22 025 001 012,(SAP A0509)Djelatnost JU Centar za socijalni rad za opštine Mojkovac i Kolašin,474159.08,325
+A,42901,22 025 001 013,"(SAP A0510)Djelatnost JU Centar za socijalni rad za opštine Nikšić, Plužine i Šavnik",1208943.12,326
+A,42901,22 025 001 014,(SAP A0511)Djelatnost JU Centar za socijalni rad za opštine Plav i Gusinje,548999.11,327
+A,42901,22 025 001 015,(SAP A0512)Djelatnost JU Centar za socijalni rad za opštine Pljevlja i Žabljak,495675.83,328
+A,42901,22 025 001 016,"(SAP A0513)Djelatnost JU Centar za socijalni rad za Glavni grad Podgorica,opštinu u okviru Glavnog grada Golubovci i opštinu Tuzi",2443151.4,329
+A,42901,22 025 001 017,(SAP A0514)Djelatnost JU Centar za socijalni rad za opštinu Rožaje,609097.01,330
+A,42901,22 025 001 018,(SAP A0515)Djelatnost JU Centar za socijalni rad za opštinu Herceg Novi,483271.41,331
+A,42901,22 025 001 019,(SAP A0516)Djelatnost JU Centar za socijalni rad za Prijestonicu Cetinje,424009.98,332
+A,42901,22 025 001 020,(SAP A0517)Djelatnost JU Dom starih „Bijelo Polje“- Bijelo Polje,2331842.76,333
+A,42901,22 025 001 021,(SAP A0518)Djelatnost JU Dom starih „Nikšić“ - Nikšić,1626670.05,333
+A,42901,22 025 001 022,(SAP A0519)Djelatnost JU Dom starih „Pljevlja“ - Pljevlja,1206354.94,334
+A,42901,22 025 001 023,(SAP A0520)Djelatnost JU Dom starih „Podgorica“ - Podgorica,2284495.76,334
+A,42901,22 025 001 024,(SAP A0521)Djelatnost JU Dom starih „Grabovac“ - Risan,2130160.07,334
+A,42901,22 025 001 025,(SAP A0522)Djelatnost JU Zavod „Komanski most“- Podgorica,1753512.5,335
+A,42901,22 025 001 026,(SAP A0523)Djelatnost JU Centar „Ljubović“ - Podgorica,1210433.12,335
+A,42901,22 025 001 027,(SAP A0524)Djelatnost JU Dječji dom „Mladost“ Bijela,1526592.89,335
+A,42901,22 025 001 028,(SAP A0525)Djelatnost JU „Lovćen – Bečići“ Cetinje,547149.91,336
+A,42901,22 025 001 029,(SAP A0778)Djelatnost JU Dom starih „Plav“- Plav,263491.9,336
+PP,42901,22 025 002,"Prava iz oblasti boračke, invalidske i dječje zaštite",264465694.55,336
+A,42901,22 025 002 001,"(SAP A0403)Regulisanje prava iz oblasti socijalne, boračke i invalidske zaštite",261908985.36,336
+A,42901,22 025 002 002,(SAP A0404)Regulisanje prava iz oblasti prenzijskog i invalidskog osiguranja,259042.31,337
+A,42901,22 025 002 003,(SAP A0405)Regulisanje prava iz oblasti socijalne i dječije zaštite,925872.67,338
+A,42901,22 025 002 004,(SAP A0835)Sprovođenje jedinstvenog vještačenja invaliditeta - Zavod za jedinstveno vještačenje,634922.32,338
+A,42901,22 025 002 005,(SAP A0891)Centar za hraniteljstvo i porodični smještaj,240631.0,339
+A,42901,22 025 002 006,"(SAP A0892)Aktivnosti iz strategije i otvaranje i funkcionisanje ustanove JU za zaštitu od seksualnog nasilja djece, odraslih i starih lica (Dječija kuća-Barnahus i krizni centri)",496240.89,340
+P,42901,22 027,"Upravljanje ljudskim i materijalnim resursima Ministarstva socijalnog staranja, brige o porodici i demografije",1226593.61,341
+PP,42901,22 027 001,"Stručni i operativni poslovi Ministarstva socijalnog staranja, brige o porodici i demografije",1226593.61,341
+A,42901,22 027 001 001,"(SAP A0751)Upravljanje i administracija Ministarstva socijalnog staranja, brige o porodici i demografije",1166948.36,341
+A,42901,22 027 001 002,"(SAP A0752)Objedinjenje javne nabavke Ministarstva socijalnog staranja, brige o porodici i demografije",59645.25,342
+PJ,42902,42902,Zavod za socijalnu i dječiju zaštitu,468563.38,343
+GP,42902,22,SOCIJALNO STARANJE,468563.38,343
+P,42902,22 025,Socijalna zaštita,468563.38,343
+PP,42902,22 025 004,Socijalna i dječja zaštita,468563.38,343
+A,42902,22 025 004 001,(SAP A0407)Sprovođenje poslova u oblasti socijalne i dječje zaštite,465782.75,343
+A,42902,22 025 004 002,(SAP A0408)Objedinjene javne nabavke - Zavod za socijalnu i dječiju zaštitu,2780.63,343
+PJ,43001,43001,Ministarstvo regionalno-investicionog razvoja i saradnje sa nevladinim organizacijama,3604118.32,345
+GP,43001,15,EKONOMIJA I TURIZAM,3604118.32,345
+P,43001,15 030,Industrijski i regionalni razvoj,1483774.37,345
+PP,43001,15 030 001,Unaprjeđenje i implementacija strateškog i zakonodavnog okvira za efikasniji industrijski i regionalni razvoj,68364.6,345
+A,43001,15 030 001 006,(SAP A0465)Strateško planiranje i implementacija politika u funkciji regionalnog razvoja,68364.6,345
+PP,43001,15 030 008,Unaprjeđenje i implementacija zakonodavnog okvira za efikasniji industrijski i regionalni razvoj,1415409.77,345
+A,43001,15 030 008 001,(SAP A0472)Normativni poslovi u oblasti industrijskog i regionlanog razvoja,1415409.77,345
+P,43001,15 051,Upravljanje ljudskim i materijalnim resursima Ministarstva regionalno-investicionog razvoja i saradnje sa nevladinim organizacijama,2120343.95,346
+PP,43001,15 051 001,Stručni i operativni poslovi Ministarstva regionalno-investicionog razvoja i saradnje sa nevladinim organizacijama,2120343.95,346
+A,43001,15 051 001 001,(SAP A0754)Upravljanje i administracija Ministarstva regionalno-investicionog razvoja i saradnje sa nevladinim organizacijama,2069743.95,346
+A,43001,15 051 001 002,(SAP A0755)Objedinjene javne nabavke Ministarstva regionalno-investicionog razvoja i saradnje sa nevladinim organizacijama,50600.0,347
+PJ,43101,43101,Ministarstvo dijaspore,1133154.12,348
+GP,43101,11,POLITIČKI SISTEM I UPRAVLJANJE,1133154.12,348
+P,43101,11 051,Koordinacija i sprovođenje politike u oblasti vanjskih poslova,556508.0,348
+PP,43101,11 051 012,Saradnja sa iseljenicima - dijasporom,556508.0,348
+A,43101,11 051 012 001,(SAP A0038)Saradnja sa dijasporom – iseljenicima i zaštita njihovih prava i interesa,154430.0,348
+A,43101,11 051 012 002,"(SAP A0039)Podrška radu, aktivnostima i organizovanju dijaspore - iseljenika",359578.0,348
+A,43101,11 051 012 004,(SAP A0908)Organizovanje godišnje sjednice Savjeta za saradnju sa dijasporom - iseljenicima,42500.0,348
+P,43101,11 057,Upravljanje ljudskim i materijalnim resursima Ministarstva dijaspore,576646.12,348
+PP,43101,11 057 001,Stručni i operativni poslovi Ministarstva dijaspore,576646.12,348
+A,43101,11 057 001 001,(SAP A0800)Upravljanje i administracija Ministarstva dijaspore,554476.12,348
+A,43101,11 057 001 002,(SAP A0801)Objedinjene javne nabavke Ministarstva dijaspore,22170.0,349
+PJ,43301,43301,"Ministarstvo ekologije, održivog razvoja i razvoja sjevera",4321996.06,350
+GP,43301,18,PROSTORNO PLANIRANJE I ZAŠTITA ŽIVOTNE SREDINE,4321996.06,350
+P,43301,18 003,Ekologija i priroda,2742472.42,350
+PP,43301,18 003 001,Ekologija,1114850.01,350
+A,43301,18 003 001 001,(SAP A0282)Unapređenje i implementacija pravnog i strateškog okvira Poglavlja 27 i sprovođenje Akcionog plana za ispunjavanje završnih mjerila,1011944.01,350
+A,43301,18 003 001 003,"(SAP A0284)Implementacija zakonskog, strateškog i programskog okvira u oblasti zaštite od i jonizujućih zračenja, radijacione sigurnosti, upravljanja radioaktivnim otpadom, zaštite od radona i 102.906,00 zaštite od nejonizujućih zračenja",,350
+PP,43301,18 003 002,Priroda,1627622.41,351
+A,43301,18 003 002 008,(SAP A0777)Unapređenje i implementacija aktivnosti iz oblasti klimatskih promjena,52751.0,351
+A,43301,18 003 002 009,"(SAP A0857)Unapređivanje, upravljanje i promocija zaštite prirode",1574871.41,351
+P,43301,18 018,"Stručni i operativni poslovi Ministarstva ekologije, održivog razvoja i razvoja sjevera",1579523.64,351
+PP,43301,18 018 001,"Stručni i operativni poslovi Ministarstva ekologije, održivog razvoja i razvoja sjevera",1579523.64,351
+A,43301,18 018 001 001,"(SAP A0745)Upravljanje i administracija Ministarstva ekologije, održivog razvoja i razvoja sjevera",1236420.56,352
+A,43301,18 018 001 002,"(SAP A0746)Objedinjene javne nabavke Ministarstva ekologije, održivog razvoja i razvoja sjevera",85311.56,353
+A,43301,18 018 001 003,"(SAP A0779)Međunarodna saradnja i EU integracije Ministarstva ekologije, održivog razvoja i razvoja sjevera",257791.52,353
+PJ,43302,43302,Agencija za zaštitu prirode i životne sredine,3024375.83,354
+GP,43302,18,PROSTORNO PLANIRANJE I ZAŠTITA ŽIVOTNE SREDINE,3024375.83,354
+P,43302,18 003,Ekologija i priroda,3024375.83,354
+PP,43302,18 003 004,Monitoring i unapređenje životne sredine,3024375.83,354
+A,43302,18 003 004 001,"(SAP A0290)Monitoring, analiza i izvještavanje",2468501.03,354
+A,43302,18 003 004 002,(SAP A0291)Objedinjene javne nabavke - Agencija za zaštitu prirode i životne sredine,16534.8,355
+A,43302,18 003 004 003,(SAP A0652)Implementacija NATURA 2000,320760.0,355
+A,43302,18 003 004 004,(SAP A0900)Sprovođenje projektnih aktivnosti iz EU fondova i drugih izvora finansiranja,218580.0,355
+PJ,43303,43303,Zavod za hidrometeorologiju i seizmologiju,2537578.34,356
+GP,43303,18,PROSTORNO PLANIRANJE I ZAŠTITA ŽIVOTNE SREDINE,2537578.34,356
+P,43303,18 008,Hidrometeorologija i seizmologija,2537578.34,356
+PP,43303,18 008 001,Hidrometeorologija,2269052.24,356
+A,43303,18 008 001 001,"(SAP A0302)Osmatranje i mjerenje meteoroloških, hidroloških, ekoloških i agrometeoroloških parametara",2060825.7,356
+A,43303,18 008 001 002,(SAP A0303)Objedinjene javne nabavke - Zavod za hidrometeorologiju i seizmologiju,42670.92,357
+A,43303,18 008 001 003,(SAP A0484)Monitoring voda,84193.12,357
+A,43303,18 008 001 004,(SAP A0683)Uspostavljanje operativne upotrebe meteoroloških radara na teritoriji Crne Gore,2324.5,357
+A,43303,18 008 001 005,(SAP A0690)Realizacija monitoringa EMEP,79038.0,357
+PP,43303,18 008 002,Seizmologija,268526.1,358
+A,43303,18 008 002 001,"(SAP A0304)Seizmički i geodinamički monitoring na teritoriji Crne Gore, analiza, obrada i diseminacija podataka o zemljotresima",268526.1,358
+PJ,43401,43401,"Ministarstvo rada, zapošljavanja i socijalnog dijaloga",3755132.3,360
+GP,43401,15,EKONOMIJA I TURIZAM,2629128.04,360
+P,43401,15 021,Politika tržišta rada,2629128.04,360
+PP,43401,15 021 001,"Radni odnosi, zaštita i zdravlje na radu i pristup tržištu rada",2148875.55,360
+A,43401,15 021 001 002,(SAP A0173)Izrada i primjena strateških dokumenata i propisa u oblasti politike tržišta rada,129102.44,360
+A,43401,15 021 001 003,(SAP A0174)Rad u komisijama za sprovođenje Zakona kojim su regulisani radni odnosi,101936.4,360
+A,43401,15 021 001 005,(SAP A0622)Razvoj politika u funkciji unapređenja tržišta rada,868675.94,360
+A,43401,15 021 001 008,"(SAP A0791)Socijalno preduzetništvo, volonterizam i saradnja sa civilnim sektorom",41361.5,361
+A,43401,15 021 001 009,(SAP A0792)Aktivnosti inspekcijskog nadzora,1007799.27,361
+PP,43401,15 021 008,Profesonalna rehabilitacija,480252.49,362
+A,43401,15 021 008 001,(SAP A0189)Sprovođenje profesionalne rehabilitacije - Centar za profesionalnu rehabilitaciju,480252.49,362
+GP,43401,22,SOCIJALNO STARANJE,1126004.26,363
+P,43401,22 028,"Upravljanje ljudskim i materijalnim resursima Ministarstva rada,zapošljavanja i socijalnog dijaloga",1126004.26,363
+PP,43401,22 028 001,"Stručni i operativni poslovi Ministarstva rada,zapošljavanja i socijalnog dijaloga",1126004.26,363
+A,43401,22 028 001 001,"(SAP A0789)Upravljanje i administracija Ministarstva rada,zapošljavanja i socijalnog dijaloga",922738.16,363
+A,43401,22 028 001 002,"(SAP A0790)Objedinjene javne nabavke Ministarstva rada, zapošljavanja i socijalnog dijaloga",203266.1,364
+PJ,43402,43402,Socijalni savjet,90401.9,365
+GP,43402,22,SOCIJALNO STARANJE,90401.9,365
+P,43402,22 025,Socijalna zaštita,90401.9,365
+PP,43402,22 025 003,Djelovanje Socijalnog savjeta,90401.9,365
+A,43402,22 025 003 001,(SAP A0406)Ostvarivanje i unaprjeđivanje ekonomske i socijalne politike,90401.9,365
+PJ,43501,43501,Ministarstvo turizma,5263654.22,366
+GP,43501,15,EKONOMIJA I TURIZAM,5263654.22,366
+P,43501,15 019,Turistička djelatnost,3616607.58,366
+PP,43501,15 019 003,Strateško planiranje i međunarodna saradnja,735150.79,366
+A,43501,15 019 003 001,(SAP A0160)Strateško planiranje u turizmu,683432.71,366
+A,43501,15 019 003 002,(SAP A0161)Digitalizacija u turizmu i praćenje prometa,1.71,366
+A,43501,15 019 003 003,(SAP A0162)Projektne aktivnosti međunarodne saradnje u oblasti turizma,51716.36,366
+PP,43501,15 019 004,Unapređenje turističkog ambijenta,2615796.67,366
+A,43501,15 019 004 001,(SAP A0163)Jačanje turističkog tržišta - podsticaji u oblasti turizma,500461.76,366
+A,43501,15 019 004 003,(SAP A0165)Unapređenje turističke infrastrukture sa pratećim sadržajima,52553.81,367
+A,43501,15 019 004 004,"(SAP A0166)Realizacija aktivnosti iz akcionog plana za strategiju razvoja turizma i akcionih planova za ruralni, kulturni i zdravstveni turizam",48551.92,367
+A,43501,15 019 004 005,(SAP A0459)Digitalna transformacija i osnaživanje turističkog brenda,15.3,367
+A,43501,15 019 004 006,"(SAP A0620)Projekat ""Odgovorni turizam""",37072.94,367
+A,43501,15 019 004 007,(SAP A0838)Uspostavljanje turističkog informacionog sistema - TIS,1977140.95,367
+PP,43501,15 019 005,"Podsticanje, promocija i investicije u turizmu",250163.32,368
+A,43501,15 019 005 001,(SAP A0167)Konsultantske usluge iz domena praćenja investicionih projekata,50000.86,368
+A,43501,15 019 005 002,"(SAP A0168)Međunarodne i domaće investicione promotivne aktivnosti, studijska putovanja i stručna usavršavanja",80760.0,368
+A,43501,15 019 005 003,(SAP A0169)Analiza postojećeg regulativnog okvira u turističkoj industriji sa predlogom mjera za unaprijeđenje biznis ambijenta za investiranje u turizam i ugostiteljstvo,1.57,368
+A,43501,15 019 005 004,"(SAP A0621)Podrška mikro, malim i srednjim preduzećima u oblasti investicija u turizmu",70900.0,368
+A,43501,15 019 005 005,(SAP A0460)Izrada brošura o investicionom ambijentu i potencijalnim investicijama,13500.0,368
+A,43501,15 019 005 008,(SAP A0839)Mapiranje i valorizacija državnih lokacija u turističke svrhe,35000.9,368
+PP,43501,15 019 006,Normativni poslovi i upravni postupak,15496.8,368
+A,43501,15 019 006 001,(SAP A0170)Upravni postupak,10495.9,368
+A,43501,15 019 006 002,(SAP A0461)Normativni poslovi,5000.9,369
+P,43501,15 052,Sprovođenje inspekcijskog nadzora u turizmu,870578.73,369
+PP,43501,15 052 001,Inspekcijski nadzor i zastupanje u turizmu,870578.73,369
+A,43501,15 052 001 001,(SAP A0817)Aktivnosti usmjerene na inspekcijske poslove u turizmu,870578.73,369
+P,43501,15 054,Upravljanje ljudskim i materijalnim resursima Ministarstva turizma,776467.91,370
+PP,43501,15 054 001,Stručni i operativni poslovi Ministarstva turizma,776467.91,370
+A,43501,15 054 001 001,(SAP A0824)Upravljanje i administracija Ministarstva turizma,691467.91,370
+A,43501,15 054 001 002,(SAP A0825)Objedinjene javne nabavke Ministarstva turizma,85000.0,371
+PJ,43502,43502,Nacionalna turistička organizacija,3705093.12,372
+GP,43502,15,EKONOMIJA I TURIZAM,3705093.12,372
+P,43502,15 019,Turistička djelatnost,3705093.12,372
+PP,43502,15 019 007,Djelovanje Nacionalne turističke organizacije Crne Gore,3705093.12,372
+A,43502,15 019 007 001,(SAP A0171)Promocija i uticaj na turistički proizvod,3705093.12,372
+PJ,43701,43701,Ministarstvo javnih radova,151104715.36,374
+GP,43701,18,PROSTORNO PLANIRANJE I ZAŠTITA ŽIVOTNE SREDINE,38224315.36,374
+P,43701,18 019,Upravljanje ljudskim i materijalnim resursima Ministarstva javnih radova,1688966.36,374
+PP,43701,18 019 001,Stručni i operativni poslovi Ministarstva javnih radova,1688966.36,374
+A,43701,18 019 001 001,(SAP A0799)Upravljanjei administracija Ministarstva javnih radova,1642134.36,374
+A,43701,18 019 001 002,(SAP A0828)Objedinjene javne nabavke Ministarstva javnih radova,46832.0,375
+P,43701,18 003,Ekologija i priroda,16535349.0,375
+PP,43701,18 003 K01,Projekti očuvanja životne sredine,14500022.0,375
+A,43701,18 003 K01 003,"(SAP K0095)Izgradnja sanitarnih deponija, transfer stanica, reciklažnih centara i dvorišta kao i sanacija postojećih odlagališta komunalnog otpada",515000.0,375
+A,43701,18 003 K01 004,"(SAP K0096)Izgradnja, rekonstrukcija i sanacija sistema za upravljanje otpadnim vodama",2000.0,375
+A,43701,18 003 K01 006,(SAP K0097)Sprovođenje mjera smanjenja zagađenja i toplifikacije Pljevalja,2300002.0,375
+A,43701,18 003 K01 008,(SAP K0099)Izvođenje radova na zaštiti Plavskog jezera,360000.0,375
+A,43701,18 003 K01 011,(SAP K0287)Izgradnja vodovodne mreže na hercegnovskom poluostrvu Luštica,1570000.0,376
+A,43701,18 003 K01 028,(SAP K0302)Unapređenje infrastrukture u oblasti dobrobiti i zbrinjavanja životinja,500000.0,376
+A,43701,18 003 K01 029,"(SAP K0303)Regulacija korita rijeke Rujele, od Miljeških izvora do Vuksanlekića sa izgradnjom pješačke staze",2000.0,376
+A,43701,18 003 K01 035,(SAP K0307)Vodosnadbijevanje Pljevalja,1050000.0,376
+A,43701,18 003 K01 040,(SAP K0312)Izgradnja transfer stanice i reciklažnog dvorišta sa sortirnicom u opštini Pljevlja,330001.0,376
+A,43701,18 003 K01 041,"(SAP K0313)Projekat poboljšavanja vodosnabdijevanja u KO Župa, Nikšić",2000.0,376
+A,43701,18 003 K01 045,"(SAP K0316)Projektna dokumentacija i izgradnja vodovoda Konjuhe, Andrijevica",2000.0,376
+A,43701,18 003 K01 051,(SAP K0487)Izgradnja sekundarne kanalizacione mreže i obalnog zida u Bijelom Polju,55000.0,377
+A,43701,18 003 K01 053,"(SAP K0489)Vodosnabdijevanje na teritoriji opštie Plužine - vodovodi Borkovići, Dubljevići, Goransko",2000.0,377
+A,43701,18 003 K01 054,(SAP K0490)Sanacija gradskog vodovoda u Petnjici,115000.0,377
+A,43701,18 003 K01 056,(SAP K0492)Izrada projekta rekontrukcije gradskog vodovoda u Nikšiću,51001.0,377
+A,43701,18 003 K01 057,(SAP K0493)Izgradnja vodovoda za selo Trešnjevo u Andrijevici,120000.0,377
+A,43701,18 003 K01 058,"(SAP K0494)Izgradnja postrojenja za pripremu pitke vode sa vodoizvorista „Merića Vrelo"", Berane",525001.0,377
+A,43701,18 003 K01 059,"(SAP K0495)Izgradnja vodovoda Buče (Gradinsko polje), Berane",2000.0,378
+A,43701,18 003 K01 060,"(SAP K0496)Postrojenje za preciscavanje otpadnih voda u Buljarici, Budva",2001.0,378
+A,43701,18 003 K01 064,"(SAP K0643)Izgradnja vodovoda i postrojenja za prečišćavanje otpadnih voda, Bijelo Polje",310000.0,378
+A,43701,18 003 K01 065,(SAP K0621)Razdvajanje fekalne i atmosferske kanalizacije u Mojkovcu,2000.0,378
+A,43701,18 003 K01 066,(SAP K0623)Regulacija rijeke Popče i izgradnja kanalizacione mreže za centar Petnjice,51001.0,378
+A,43701,18 003 K01 067,"(SAP K0628)Izgradnja pretovarne transfer stanice sa pristupnom saobraćajnicom, Žabljak",315000.0,378
+A,43701,18 003 K01 069,(SAP K0605)Izgradnja sistema vodosnadbijevanja,2002.0,379
+A,43701,18 003 K01 070,"(SAP K0738)Izgradnja i rekonstrukcija vodovodne mreže u Beranama - Buče, Zagrad i Dapsićko-Poličkog",450000.0,379
+A,43701,18 003 K01 071,"(SAP K0739)Izgradnja šetališta i kanalizacije od ""Titove vile"" do Hotela ""Iberostar"" u Njivicama",2000.0,379
+A,43701,18 003 K01 072,(SAP K0740)Rekonstrukcija AC cjevovoda od kaptaže “Oko” do glavnog gradskog bazena na Žabljaku,328000.0,379
+A,43701,18 003 K01 073,(SAP K0741)Druga faza SCADA sistema vodovoda na Žabljaku,825000.0,379
+A,43701,18 003 K01 074,(SAP K0742)Izgradnja reciklažnog dvorišta sa uspostavljanjem primarne selekcije komunalnog otpada u Baru,2000.0,379
+A,43701,18 003 K01 075,"(SAP K0743)Vodosnadbjevanje sela Mljetičak i Dobra sela, Šavnik",407000.0,380
+A,43701,18 003 K01 076,"(SAP K0744)Izgradnja rezervoara u selu Goransko, Plužine",2000.0,380
+A,43701,18 003 K01 077,"(SAP K0745)Adaptacija vodovodne mreže u mjesnoj zajednici Milješ, Tuzi",2000.0,380
+A,43701,18 003 K01 078,"(SAP K0766)Izgradnja vodovodnog sistema Razvršje - I faza, Žabljak",2000.0,380
+A,43701,18 003 K01 079,(SAP K0746)Fekalna i atmosferska kanalizacija za Ski centar Kolašin 1600,115000.0,380
+A,43701,18 003 K01 080,(SAP K0747)Glavni kolektor fekalne kanalizacije Ski centar Kolašin 1400,118000.0,380
+A,43701,18 003 K01 081,(SAP K0778)Sanacija prioritetnih bentova Ulcinjske solane u predjelu Kneta,2002.0,380
+A,43701,18 003 K01 082,"(SAP K0795)Izgradnja komunalne i kanalizacione mreže sa pratećim sadržajem u naselju Zeleni, Rožaje",1050000.0,381
+A,43701,18 003 K01 083,(SAP K0796)Prelazak na integrisani ekološki zasnovan sistem upravljanja komunalnim otpadom u Žabljaku,1550001.0,381
+A,43701,18 003 K01 084,(SAP K0807)Proširenje kapaciteta regionalne sanitarne deponije “Možura”,620001.0,381
+A,43701,18 003 K01 085,(SAP K0808)Razvoj komunalne infrastrukture u Beranama iz kredita EBRD-a,2003.0,381
+A,43701,18 003 K01 086,(SAP K0809)Razvoj komunalne infrastrukture na Žabljaku iz kredita EBRD-a,2003.0,381
+A,43701,18 003 K01 087,"(SAP K0834)Izgradnja vodovoda Štitarica, Mojkovac",11001.0,382
+A,43701,18 003 K01 088,"(SAP K0835)Izgradnja glavnog vodovodnog cjevovoda Vukoser-Dedeići, I faza, Rožaje",75001.0,382
+A,43701,18 003 K01 089,"(SAP K0915)Izgradnja vodovodne mreže u Zatrijepču, Tuzi",210001.0,382
+A,43701,18 003 K01 090,"(SAP K0916)Vodosnabdijevanje sela Duži i Dubrovsko - faza II i III, Šavnik",330000.0,382
+A,43701,18 003 K01 091,"(SAP K0917)Nastavak radova na istražnoj bušotini termo-mineralnih voda, Bijelo Polje",210000.0,382
+PP,43701,18 003 K02,Projekti koji se finansiraju iz IPA fondova - sektor Održivi razvoj,2035327.0,382
+A,43701,18 003 K02 001,"(SAP K0101)PPOV, kanalizaciona mreža i uređenje vodosnabdijevanja u Beranama",1051.0,382
+A,43701,18 003 K02 003,(SAP K0103)Podrška u pripremi projekata za sektore životne sredine i klimatskih akcija,1052.0,383
+A,43701,18 003 K02 005,(SAP K0105)Podrška implementaciji i monitoring upravljanja vodama,1000.0,383
+A,43701,18 003 K02 011,(SAP K0111)Poziv za dostavljanje projektnih predloga za podizanje svijesti o politikama iz oblasti životne sredine i klimatskih akcija,1002.0,383
+A,43701,18 003 K02 017,(SAP K0698)Nadogradnja kanalizacine mreze I sistema vodosnadbijevanja u Bijelom Polju,283004.0,383
+A,43701,18 003 K02 018,(SAP K0699)Nadogradnja kanalizacine mreze I sistema vodosnadbijevanja u Pljevljima,99004.0,383
+A,43701,18 003 K02 019,(SAP K0767)Nadogradnja kanalizacine mreze I sistema vodosnadbijevanja u Kolasinu,306004.0,383
+A,43701,18 003 K02 020,(SAP K0768)Nabavka opreme za komunalna preduzeca,243001.0,384
+A,43701,18 003 K02 022,(SAP K0770)Reciklazni centri sa opremom,402002.0,384
+A,43701,18 003 K02 023,(SAP K0771)Izgradnja nasipa na rijeci Bojani,212002.0,384
+A,43701,18 003 K02 025,(SAP K0773)Rehabilitacija Ulcinjske solane,36202.0,384
+A,43701,18 003 K02 028,"(SAP K0776)Nabavka opreme za vanredne situacije, mehanizam civilne zaštite",271001.0,384
+A,43701,18 003 K02 035,(SAP K0934)Nabavka protivpožarne opreme,179002.0,384
+P,43701,18 004,"Uređenje prostora, građevinarstvo i stambeni razvoj",20000000.0,385
+PP,43701,18 004 K01,Izgradnja i rekonstrukcija stambenih objekata,20000000.0,385
+A,43701,18 004 K01 001,"(SAP K0761)Izgradnja stambenog kompleksa sa pratećom komunalnom infrastrukturom u naselju “Velje brdo”, Podgorica",20000000.0,385
+GP,43701,11,POLITIČKI SISTEM I UPRAVLJANJE,1519008.0,385
+P,43701,11 052,Infrastrukturni projekti za potrebe državnih organa,1519008.0,385
+PP,43701,11 052 K01,Izgradnja i rekonstrukcija administrativnog prostora za rad državnih organa - sektor Politički sistem i upravljanje,1499005.0,385
+A,43701,11 052 K01 001,(SAP K0173)Rekonstrukcija postojećeg objekta za potrebe administrativnih organa,477000.0,385
+A,43701,11 052 K01 002,"(SAP K0001)Prilagođavanja objekata u javnoj upotrebi za pristup, kretanje i upotrebu licima smanjene pokretljivosti",2000.0,385
+A,43701,11 052 K01 005,(SAP K0812)Adaptaciji stare zgrade Vlade za potrebe Specijalnog državnog tužilaštva,520001.0,385
+A,43701,11 052 K01 006,(SAP K0813)Administrativni i državni data centar u Podgorici,500004.0,385
+PP,43701,11 052 K02,Upravljanje javnim investicijama,20003.0,386
+A,43701,11 052 K02 001,(SAP K0661)Izrada projektne dokumentacije za kapitalne investicije,20003.0,386
+GP,43701,12,PRAVOSUĐE I ZAŠTITA PRAVA,3205008.0,386
+P,43701,12 024,Uređenje i upravljanje u sistemu pravosuđa,3205008.0,386
+PP,43701,12 024 K01,Izgradnja i rekonstrukcija administrativnog prostora za rad pravosuđa,991005.0,386
+A,43701,12 024 K01 003,(SAP K0003)Izgradnja i unapređenje objekata za potrebe UIKS-a,800002.0,386
+A,43701,12 024 K01 004,(SAP K0004)Nadzor nad radovima na poboljšanju infrastrukture objekata u sektoru pravde i izvršenja krivičnih sankcija,191003.0,386
+PP,43701,12 024 K02,Projekti koji se finansiraju iz IPA fondova - sektor Pravosuđe,2214003.0,386
+A,43701,12 024 K02 001,"(SAP K0005)Izgradnja, rekonstrukcija i adaptacija objekata za potrebe pravosuđa",4000.0,386
+A,43701,12 024 K02 002,(SAP K0175)Kompleks UIKS-a u Danilovgradu,2210003.0,386
+GP,43701,13,JAVNA BEZBJEDNOST I ODBRANA,6270100.0,387
+P,43701,13 024,Javna bezbjednost,201100.0,387
+PP,43701,13 024 K01,Izgradnja i rekonstrukcija administrativnog prostora za potrebe javne bezbjednosti,201100.0,387
+A,43701,13 024 K01 003,(SAP K0814)Nabavka opreme za potrebe Uprave policije,1100.0,387
+A,43701,13 024 K01 004,(SAP K0951)Unapređenje infrastrukture za potrebe Ministarstva unutrašnjih poslova i Uprave policije,200000.0,387
+P,43701,13 025,Funkcionisanje Ministarstva odbrane i Vojske Crne Gore,6069000.0,387
+PP,43701,13 025 K01,Izgradnja i rekonstrukcija administrativnog prostora za potrebe odbrane,6069000.0,387
+A,43701,13 025 K01 001,(SAP K0009)Izgradnja i rekonstrukcija objekata za potrebe Ministarstva odbrane i Vojske Crne Gore,60000.0,387
+A,43701,13 025 K01 002,"(SAP K0178)Izgradnja objekta za prihvat i servisiranje vazduhoplova-hangar, DUP Vojni aerodrom ""Knjaz Danilo""",2000.0,387
+A,43701,13 025 K01 003,"(SAP K0179)Izgradnja hangara za smještaj lako oklopnih vozila i radionice za održavanje motornih vozila u kasarni ""13.jul""",2000.0,387
+A,43701,13 025 K01 004,(SAP K0180)Izgradnja objekta za postavljanje radara na Bjelasici,2050000.0,387
+A,43701,13 025 K01 006,"(SAP K0569)Rekonstrukcija objekta KN-2 u kasarni ""Breza"" u Kolašinu",601000.0,388
+A,43701,13 025 K01 007,"(SAP K0570)Rekonstrukcija objekta KN-22 u kasarni ""Vladimir Knežević Volođa"" u Pljevljima",2000.0,388
+A,43701,13 025 K01 008,"(SAP K0629)Izgradnja hangara za smještaj lakooklopnih vozila u kasarni ""Vladimir Knežević Volođa"" u Pljevljima",2000.0,388
+A,43701,13 025 K01 009,"(SAP K0630)Izgradnja nove zgrade u kasarni ""Milovan Šaranović"" u Danilovgradu",2350000.0,388
+A,43701,13 025 K01 010,"(SAP K0838)Izgradnja strelišta i simulacionog centra u kasarni ""Milovan Šaranović"" u Danilovgradu",200000.0,388
+A,43701,13 025 K01 011,(SAP K0839)Izgradnja linije razgraničenja između vojnog i civilnog aerodroma u Podgorici,200000.0,388
+A,43701,13 025 K01 012,"(SAP K0938)Fizičko-tehnička zaštita vojnog objekta ""Crni rt""",300000.0,389
+A,43701,13 025 K01 013,"(SAP K0939)Rekonstrukcija objekta KN-11 u kasarni ""Narodni heroj Vladimir Knežević Volođa"" u Pljevljima",300000.0,389
+GP,43701,15,EKONOMIJA I TURIZAM,29321017.0,389
+P,43701,15 019,Turistička djelatnost,17321017.0,389
+PP,43701,15 019 K01,Unapređenje turističke ponude,17321017.0,389
+A,43701,15 019 K01 001,"(SAP K0010)Ski centar na lokalitetu ""Kolašin "", Kolašin",1010000.0,389
+A,43701,15 019 K01 002,"(SAP K0011)Ski centar na lokalitetu ˝Cmiljač˝a , Bijelo Polje",3000002.0,389
+A,43701,15 019 K01 003,"(SAP K0012)Ski centar na lokalitetu ˝Žarski˝, Mojkovac",3000001.0,389
+A,43701,15 019 K01 004,"(SAP K0013)Ski centar na lokalitetu ˝Hajl˝a , Rožaje",3100001.0,390
+A,43701,15 019 K01 005,"(SAP K0014)Ski centar na lokalitetu ˝Durmito˝r , Žabljak",2000003.0,390
+A,43701,15 019 K01 006,"(SAP K0015)Valorizacija Đalovića pećine, Bijelo Polje",2000001.0,390
+A,43701,15 019 K01 007,(SAP K0016)Izgradnja garaže za potrebe skijališta u Kolašinu,530002.0,390
+A,43701,15 019 K01 008,(SAP K0017)Turistička infrastruktura - izrada projektne i tehničke dokumentacije i izvođenje radova,32000.0,390
+A,43701,15 019 K01 010,(SAP K0018)Izrada projekta rekonstrukcije Kanli Kule u Herceg Novom,325000.0,391
+A,43701,15 019 K01 013,(SAP K0019)Izgradnja hidrotehničke infrastrukture za potrebe Ski centra Kolašin,250000.0,391
+A,43701,15 019 K01 015,(SAP K0020)Povezivanje ski centara na lokalitetima ˝Žarski˝i ˝Cmiljač˝a,2002.0,391
+A,43701,15 019 K01 019,(SAP K0184)Izgradnja panoramske gondole Igalo-Ilinica,1050002.0,391
+A,43701,15 019 K01 028,"(SAP K0405)Uređenje lokacija na panoramskoj ruti ""Durmitorski prsten"", Opština Žabljak",51000.0,391
+A,43701,15 019 K01 030,(SAP K0715)Izgradnja gondole od centra Kolašina do Ski centra Kolašin 1600,530003.0,392
+A,43701,15 019 K01 031,(SAP K0816)Rekonstrukcija i prenamjena bivše karaule Đulići u turističko - ugostiteljski kompleks,430000.0,392
+A,43701,15 019 K01 032,(SAP K0903)Izrada projektne dokumentacije za izgradnju panoramske žičare Bar - Rumija – Skaradsko jezero,11000.0,392
+P,43701,15 030,Industrijski i regionalni razvoj,12000000.0,392
+PP,43701,15 030 K01,Razvojni projekti Prijestonice Cetinje,12000000.0,392
+A,43701,15 030 K01 001,(SAP K0406)Izgradnja sportske hale na Obilića poljani,50000.0,392
+A,43701,15 030 K01 002,"(SAP K0023)Izrada tehničke dokumentacije za uređenje gradskih ulica, naselja i nedostajuće infrastrukture grada",250000.0,392
+A,43701,15 030 K01 003,(SAP K0024)Kupovina nekretnina i učešće u izgradnji objekata za potrebe socijalnog stanovanja,200000.0,392
+A,43701,15 030 K01 004,(SAP K0025)Nabavka opreme za unapređenje rada javnih službi Prijestonice,1200000.0,392
+A,43701,15 030 K01 005,(SAP K0026)Rekonstrukcija vodovodne mreže u Prijestonici Cetinje,800000.0,393
+A,43701,15 030 K01 006,(SAP K0027)Unapređenje turističke ponude grada,900000.0,393
+A,43701,15 030 K01 008,"(SAP K0029)Izgradnja, rekonstrukcija, adaptacija gradskih saobracajnica",1500000.0,393
+A,43701,15 030 K01 010,"(SAP K0031)Unapređenje gradskih, lokalnih i nekategorisanih puteva",1800000.0,393
+A,43701,15 030 K01 011,(SAP K0032)Izgradnja/rekonstrukcija lokalnih objekata od opšteg interesa,800000.0,393
+A,43701,15 030 K01 015,(SAP K0188)Izgradnja i rekonstrukcije Vučedolske ulice I faza,800000.0,393
+A,43701,15 030 K01 020,(SAP K0660)Izgradnja “Lokande” sa podzemnom garažom na Trgu umjetnika,1000000.0,394
+A,43701,15 030 K01 021,(SAP K0632)Uređenje gradskih parkova “13. jul” i “Njegošev park”,800000.0,394
+A,43701,15 030 K01 022,(SAP K0701)Izgradnja žičare Lovćen - Cetinje,1000000.0,394
+A,43701,15 030 K01 024,(SAP K0694)Izgradnja multimedijalnog centra,100000.0,394
+A,43701,15 030 K01 026,"(SAP K0696)Izgradnja višenamjenskih objaekata - hala u okviru kompleksa ""Gornji Obod""",800000.0,394
+GP,43701,16,"POLJOPRIVREDA, ŠUMARSTVO I VODOPRIVREDA",504005.0,394
+P,43701,16 002,Poljoprivreda,501005.0,394
+PP,43701,16 002 K01,"Projekti koji se finansiraju iz IPA fondova - IPA2021, oblast poljoprivrede",501005.0,394
+A,43701,16 002 K01 001,"(SAP K0410)Projektovanje, nadzor i izgradnja tri granična kontrolna mjesta i izgradnja i opremanje karantinske jedinice za zdravlje bilja",501005.0,394
+P,43701,16 004,Ribarstvo,3000.0,395
+PP,43701,16 004 K01,Unapređenje infrastrukture u oblasti ribarstva,3000.0,395
+A,43701,16 004 K01 001,Izgradnja ribarske luke na “Rtu Đeran” u Ulcinju,3000.0,395
+GP,43701,17,SAOBRAĆAJ,25511035.0,395
+P,43701,17 019,Uređenje i nadzor u oblasti saobraćaja,20021.0,395
+PP,43701,17 019 K02,Projekti koji se finansiraju iz IPA fondova - sektor Saobraćaj,17.0,395
+A,43701,17 019 K02 003,"(SAP K0039)Nabavka opreme za monitoring sistem za kontrolu plovila (VTMIS) faza II, uspostavljanje NMSW i revitalizacija pomoćnih objekata za navigaciju",5.0,395
+A,43701,17 019 K02 004,(SAP K0040)Nabavka opreme za zaštitu mora od zagađenja,3.0,395
+A,43701,17 019 K02 005,(SAP K0041)Tehnička podrška u jačanju kapaciteta i usklađivanju nacionalnog zakonodavstva sa EU legislativom u sektoru transporta,2.0,395
+A,43701,17 019 K02 006,(SAP K0042)Tehnička podrška za pripremu investicionih projekata u sektoru saobraćaja,3.0,395
+A,43701,17 019 K02 007,(SAP K0043)Rekonstrukcija graničnog prelaza na željezničkoj pruzi u Bijelom Polju,4.0,395
+PP,43701,17 019 K03,Unapređenje željezničke infrastrukture,20004.0,396
+A,43701,17 019 K03 001,(SAP K0842)Projekat modernizacije željezničke pruge na dionici Bar-Golubovci,20004.0,396
+P,43701,17 020,Realizacija putne infrastrukture i niskogradnje,25491014.0,396
+PP,43701,17 020 K04,Izgradnja lokalne infrastrukture,25491014.0,396
+A,43701,17 020 K04 002,(SAP K0070)Rješavanje lokalnih infrastrukturnih problema,2000001.0,396
+A,43701,17 020 K04 003,"(SAP K0071)Uređenje obala rijeka, izrada obaloutvrda i uređenje korita rijeka",20000.0,396
+A,43701,17 020 K04 006,(SAP K0073)Rekonstrukcija puta Plav- Vojno selo - Gusinje,1015001.0,396
+A,43701,17 020 K04 007,"(SAP K0074)Rekonstrukciji puta Plav-Bogićevica, Plav",80001.0,396
+A,43701,17 020 K04 009,(SAP K0076)Putni pravac Monte Rose,1100001.0,397
+A,43701,17 020 K04 014,(SAP K0080)Izgradnja puta Srđevac- Lozna,2000.0,397
+A,43701,17 020 K04 016,(SAP K0082)Rekonstrukcija bulevara Veljka Vlahovića,470000.0,397
+A,43701,17 020 K04 025,(SAP K0090)Rekonstrukcija puta Gusinje - Vusanje,330000.0,397
+A,43701,17 020 K04 029,(SAP K0225)Izgradnja autobuske stanice Igalo Bare,10000.0,397
+A,43701,17 020 K04 041,"(SAP K0231)Izgradnja pješačkog podzemnog prolaza ispod magistarlnog puta Bar- Petrovac u naselju Šušanj, sa pješačkom saobraćajnicom do šetališta pored plaže Žukotrlica, Bar",2000.0,397
+A,43701,17 020 K04 047,(SAP K0235)Saobraćajnica sekundarne putne mreže za potrebe gradske autobuske stanice u naselju Igalo Bare,320000.0,397
+A,43701,17 020 K04 060,"(SAP K0244)Zaobilaznica oko Herceg Novog, od Sutorine do Zelenike",2000.0,398
+A,43701,17 020 K04 061,(SAP K0245)Rekonstrukcija lokalnog puta Rubeža-Miolje Polje-Morakovo-Nikšić,520000.0,398
+A,43701,17 020 K04 062,(SAP K0246)Rekonstrukcija bulevara 13. Jul Nikšić,2000.0,398
+A,43701,17 020 K04 068,(SAP K0250)Rekonstrukcija glavne saobracajnice Župa Nikšićka,2000.0,398
+A,43701,17 020 K04 070,"(SAP K0763)Rekonstrukcija gradskog trga, Mojkovac",500000.0,398
+A,43701,17 020 K04 092,(SAP K0270)Izgradnja vatrogasno-spasilčackog doma u Nikšiću,510000.0,398
+A,43701,17 020 K04 093,(SAP K0402)Rekonstrukcija puta Gusinje – Grebaje,550000.0,398
+A,43701,17 020 K04 099,(SAP K0435)Uređenje Trga Božane Vučinić sa izgradnjom podzemne garaže u Podgorici,1100001.0,399
+A,43701,17 020 K04 114,(SAP K0450)Rekonstrukcija Ul. Branka Ćopića/Janka Vukotića u Podgorici,20000.0,399
+A,43701,17 020 K04 119,(SAP K0455)Rekonstrukcija školske ulice u Nikšiću,2000.0,399
+A,43701,17 020 K04 130,(SAP K0764)Izgradnja i rekonstrukcija saobraćajnica u Čanju,1030001.0,399
+A,43701,17 020 K04 137,(SAP K0472)Modernizacija javne rasvjete na teritoriji Opštine Budva,2000.0,399
+A,43701,17 020 K04 141,(SAP K0476)Rekonstrukcija dijela lokalnog puta L - 29 (Donje Crkvice - Gornje Crkvice - granica BiH),2000.0,399
+A,43701,17 020 K04 142,(SAP K0477)Izgradnja pijace domaćih proizvoda u Zeti,1050001.0,400
+A,43701,17 020 K04 148,"(SAP K0615)Rekonstrukcija ulice 3 i Bistrički put sa pratećom infrastrukturom, Bijelo Polje",1030000.0,400
+A,43701,17 020 K04 149,"(SAP K0618)Izgradnja pješačke staze u mjestu Dosuđe, Gusinje",110000.0,400
+A,43701,17 020 K04 150,(SAP K0619)Opremanje glavne autobuske stanice u Herceg Novom,110000.0,400
+A,43701,17 020 K04 151,"(SAP K0620)Izgradnja glavne saobraćajnice sa ostalom infrastrukturom u naselju Breza, Kolašin",1050000.0,400
+A,43701,17 020 K04 152,(SAP K0622)Rekonstrukcija i adaptacija Gradske tržnice u Plavu,410000.0,400
+A,43701,17 020 K04 154,(SAP K0627)Rekonstrukcija Ržaničkog mosta u Tuzima,320000.0,401
+A,43701,17 020 K04 155,(SAP K0611)Rekonstrukcija pijace u Tuzima,2000.0,401
+A,43701,17 020 K04 157,"(SAP K0603)Sanacija klizišta na pristupnom putu do manastira ˝Sv.Trojic˝a u Stanjevićima, Budva",51000.0,401
+A,43701,17 020 K04 158,(SAP K0602)Rekonstrukcija starog objekta Robne kuće za potrebe inovacijskog centra u Podgorici,535000.0,401
+A,43701,17 020 K04 160,"(SAP K0600)Sanacija lokalnog puta Ubli, Podgorica",1030000.0,401
+A,43701,17 020 K04 164,(SAP K0596)Izgradnja trim staze oko Trebjese i izgradnja sportsko-rekreativnog parka u Nikšiću,205001.0,401
+A,43701,17 020 K04 165,(SAP K0593)Rekonstrukcija raskrsnice Božaj-Golubovci u Tuzima,2000.0,401
+A,43701,17 020 K04 166,(SAP K0591)Rekonstrukcija puta Tuzi-Hoti,2000.0,402
+A,43701,17 020 K04 167,(SAP K0652)Izgradnja i rekonstrukcija administrativnog objekta u Tuzima,2000.0,402
+A,43701,17 020 K04 168,(SAP K0659)Izgradnja sportske zone u Kolašinu,530001.0,402
+A,43701,17 020 K04 170,(SAP K0716)Izgradnja administrativnog objekta na Žabljaku,530000.0,402
+A,43701,17 020 K04 171,"(SAP K0717)Rekonstrukcija lokalnog puta Velje duboko, Kolašin",1030001.0,402
+A,43701,17 020 K04 172,"(SAP K0718)Izgradnja obilaznice od kružnog toka pored mosta Nika Strugara do Donjeg Taluma sa regulacijom Makve, Berane",150000.0,402
+A,43701,17 020 K04 173,"(SAP K0719)Rekonstrukcija glavne ulice u naselju Lješnjica, Bijelo Polje",2000.0,403
+A,43701,17 020 K04 174,"(SAP K0720)Rekonstrukcija ulice Njegoševe i Novice Škerovića, Danilovgrad",210000.0,403
+A,43701,17 020 K04 177,(SAP K0723)Rekonstrukcja Nova ulica u Plavu,500000.0,403
+A,43701,17 020 K04 178,(SAP K0724)Izgradnja parkinga kod Gradskog groblja sa pristupnom saobraćajnicom do Opšte bolnice Pljevlja,1010000.0,403
+A,43701,17 020 K04 180,"(SAP K0731)Izgradnja lokalnog puta Tuzi-Mataguži, II faza",1010000.0,403
+A,43701,17 020 K04 181,(SAP K0765)Uređenje korita rijeke Ibar,2000.0,403
+A,43701,17 020 K04 182,(SAP K0732)Uređenje korita rijeka Bukovica i Bijela u Šavniku,220000.0,403
+A,43701,17 020 K04 184,(SAP K0788)Adaptacija putnog pravca Andrijevica - Jošanica,254000.0,404
+A,43701,17 020 K04 185,(SAP K0789)Izgradnja gradske tržnice u Beranama,520000.0,404
+A,43701,17 020 K04 186,(SAP K0790)Rekonstrukcija puta Berane-Petnjica u mjestu Budimlja,2000.0,404
+A,43701,17 020 K04 187,"(SAP K0791)Rekonstrukcija lokalne saobraćajnice od Hotela Berane do Lisijevog polja, Luška ulica",550000.0,404
+A,43701,17 020 K04 189,(SAP K0793)Rekonstrukcija Gradske pijace u Mojkovcu,200000.0,404
+A,43701,17 020 K04 190,(SAP K0797)Izgradnja javne garaže na Žabljaku,220000.0,404
+A,43701,17 020 K04 194,"(SAP K0804)Uređenje Trga Golootočkih žrtava sa izgradnjom podzemne garaže, Podgorica",110001.0,405
+A,43701,17 020 K04 195,(SAP K0840)Izgradnja saobraćajnice Tuzi-Milješ-Dinoša,220001.0,405
+A,43701,17 020 K04 196,(SAP K0841)Izgradnja nastavka bulevara Save Kovačevića i spajanje sa bulevarom Josipa Broza Tita u Podgorici,101001.0,405
+A,43701,17 020 K04 197,(SAP K0904)Izgradnja gradskog trga i javne garaže na Žabljaku,110001.0,405
+A,43701,17 020 K04 198,(SAP K0905)Izgradnja nove saobraćajnice i uređenje terena oko stadiona u Plavu,251000.0,405
+A,43701,17 020 K04 199,"(SAP K0906)Izgradnja trotoara i biciklističkih staza duž regionalnog puta R-23 - I faza, Danilovgrad",251000.0,405
+A,43701,17 020 K04 200,"(SAP K0907)Rekonstrukcija saobraćajnice koja povezuje M 2.3 pored Belvedera do Vranje stijene, Cetinje",251000.0,406
+A,43701,17 020 K04 201,(SAP K0908)Rekonstrukcija lokalnog puta Šavnik – Strug,251000.0,406
+A,43701,17 020 K04 202,(SAP K0909)Rekonstrukcija puta most u Gornjoj bijeloj - raskrsnica sa putem Šavnik- Strug,251000.0,406
+A,43701,17 020 K04 203,"(SAP K0910)Rekonstrukcija puta u selu Goransko - od magistralnog puta do škole i Kule Lazara Sočice, Plužine",251000.0,406
+A,43701,17 020 K04 204,"(SAP K0911)Sanacija starog austrougraskog puta Ubli-Crkvice-Orjen, Herceg Novi",251000.0,406
+A,43701,17 020 K04 205,"(SAP K0912)Sanacija lokalnog puta L-37, dionica Rubeža - Vučje, Nikšić",251000.0,406
+A,43701,17 020 K04 206,"(SAP K0913)Uređenje gradske zone između Ulice 29. novembra i JU ""Centra za kulturu"", Berane",251000.0,406
+A,43701,17 020 K04 207,(SAP K0914)Lokalni objekat od opšteg interesa - park sa pratećom infrastrukturom u Baru,251000.0,407
+GP,43701,19,"OBRAZOVANJE, NAUKA I SPORT",26722056.0,407
+P,43701,19 032,"Uređenje, nadzor i razvoj svih nivoa obrazovnog sistema",17173053.0,407
+PP,43701,19 032 K03,Projekti koji se finansiraju iz IPA fondova - sektor Obrazovanje,230003.0,407
+A,43701,19 032 K03 001,(SAP K0154)Inkluzija marginalizovanih grupa u obrazovni sistem,230003.0,407
+PP,43701,19 032 K04,Izgradnja i rekonstrukcija objekata u oblasti obrazovanja,16943050.0,407
+A,43701,19 032 K04 001,"(SAP K0500)Projektovanje, izgradnja i adaptacija objekata obrazovanja",6021004.0,407
+A,43701,19 032 K04 002,"(SAP K0501)Izgradnja, rekonstrukcija i adaptacija fiskulturnih sala u objektima obrazovanja",230002.0,407
+A,43701,19 032 K04 003,"(SAP K0502)Izgradnja i rekonstrukcija Dječijih vrtića iz kredita CEB-a II: Vrtić u City kvartu, Podgorica",21002.0,407
+A,43701,19 032 K04 004,"(SAP K0503)Izgradnja i rekonstrukcija Dječijih vrtića iz kredita CEB-a II: Vrtić na Starom aerodromu, Podgorica",2002.0,408
+A,43701,19 032 K04 005,"(SAP K0504)Izgradnja i rekonstrukcija Dječijih vrtića iz kredita CEB-a II: Vrtić na Tuškom putu, Podgorica",2002.0,408
+A,43701,19 032 K04 006,"(SAP K0505)Izgradnja i rekonstrukcija Dječijih vrtića iz kredita CEB-a II: Vrtić na Zlatici, Podgorica",2002.0,408
+A,43701,19 032 K04 007,(SAP K0506)Izgradnja i rekonstrukcija Dječijih vrtića iz kredita CEB-a II: Vrtić u Beranama,610002.0,408
+A,43701,19 032 K04 008,(SAP K0507)Izgradnja i rekonstrukcija Dječijih vrtića iz kredita CEB-a II: Vrtić u Bijelom Polju,2002.0,408
+A,43701,19 032 K04 009,(SAP K0508)Izgradnja i rekonstrukcija Dječijih vrtića iz kredita CEB-a II: Vrtić u Plavu,2002.0,408
+A,43701,19 032 K04 010,(SAP K0509)Izgradnja i rekonstrukcija Dječijih vrtića iz kredita CEB-a: Rekonstrukcija predškolskih ustanova,2002.0,409
+A,43701,19 032 K04 011,(SAP K0510)Izgradnja i rekonstrukcija Dječijih vrtića iz kredita CEB-a: Vrtić u Baru,410002.0,409
+A,43701,19 032 K04 012,(SAP K0511)Izgradnja i rekonstrukcija Dječijih vrtića iz kredita CEB-a: Vrtić u Ulcinju,620002.0,409
+A,43701,19 032 K04 013,(SAP K0512)Izgradnja kompleksa objekata Akademije umjetnosti na Cetinju,255002.0,409
+A,43701,19 032 K04 015,(SAP K0514)Objekti obrazovanja koji se sufinansiraju iz kredita EIB-a: Druga Gimnazija u Podgorici,2002.0,409
+A,43701,19 032 K04 016,(SAP K0515)Objekti obrazovanja koji se sufinansiraju iz kredita EIB-a: Osnovna škola na Zabjelu u Podgorici,2002.0,409
+A,43701,19 032 K04 017,"(SAP K0516)Objekti obrazovanja koji se sufinansiraju iz kredita EIB-a: Osnovna škola u City kvartu, Podgorica",50002.0,410
+A,43701,19 032 K04 018,"(SAP K0517)Objekti obrazovanja koji se sufinansiraju iz kredita EIB-a: Osnovna škola u Karabuškom polju, Tuzi",2002.0,410
+A,43701,19 032 K04 019,(SAP K0518)Objekti obrazovanja koji se sufinansiraju iz kredita EIB-a: Rekonstrukcija i nadogradnja vrtića na Zabjelu u Podgorici,2002.0,410
+A,43701,19 032 K04 020,(SAP K0519)Objekti obrazovanja koji se sufinansiraju iz kredita EIB-a: Rekonstrukcija i nadogradnja vrtića u Kotoru,2002.0,410
+A,43701,19 032 K04 021,(SAP K0520)Objekti obrazovanja koji se sufinansiraju iz kredita EIB-a: Rekonstrukcija i nadogradnja vrtića u naselju Momišići u Podgorici,2002.0,410
+A,43701,19 032 K04 023,"(SAP K0522)Rekonstrukcije objekta Tehničkih fakulteta Univerziteta Crne Gore, Podgorica",1000000.0,410
+A,43701,19 032 K04 024,"(SAP K0523)Rekonstrukcija objekata Zadužbina porodice Bošković-Đurović-Laketić u naselju Srbina, Herceg Novi",,411
+A,43701,19 032 K04 027,(SAP K0526)Izgradnja Filoloskog fakulteta u Nikšiću,600000.0,411
+A,43701,19 032 K04 028,(SAP K0527)Uređenje prostora Biblioteke Pravnog fakulteta u Podgorici,401000.0,411
+A,43701,19 032 K04 030,"(SAP K0529)Izgradnja osnovne skole i dječijeg vrtića u Radovićima, Tivat",1000.0,411
+A,43701,19 032 K04 043,"(SAP K0542)Izgradnja fiskulturne sale za OŠ „Mrkojevići“ u Pečuricama, Opstina Bar",510000.0,411
+A,43701,19 032 K04 047,(SAP K0545)Izgradnja fiskultume sale Fakulteta za Sport i fizičko vaspitanje u Nikšiću,510000.0,411
+A,43701,19 032 K04 049,(SAP K0642)Izgradnja sportske sale za JU OŠ “Bajo Jojić” u Andrijevici,1015000.0,411
+A,43701,19 032 K04 052,"(SAP K0608)Izgradnja fiskulturne sale za ""Ivo Visin"" Prčanj, Kotor",20000.0,412
+A,43701,19 032 K04 053,(SAP K0607)Adaptacija 10 srednjih stručnih škola iz kredita EIB-a,3003.0,412
+A,43701,19 032 K04 055,"(SAP K0662)Izgradnja nove osnovne škole u Lastvi, Tivat",110000.0,412
+A,43701,19 032 K04 056,(SAP K0663)Izgradnja novog vrtića u Nikšiću,510000.0,412
+A,43701,19 032 K04 057,"(SAP K0664)Izgradnja paviljona u sastavu OŠ “Oktoih”, Podgorica",520000.0,412
+A,43701,19 032 K04 058,"(SAP K0730)Izgradnja nove osnovne škole u Gradiošnici, Tivat",2000.0,412
+A,43701,19 032 K04 062,"(SAP K0780)Rekonstrukcija objekta Gimnazije ""Tanasije Pejatović"", Pljevlja",2000.0,412
+A,43701,19 032 K04 063,"(SAP K0781)Dogradnja postojećeg školskog objekta JU OŠ ""Sutjeska"", Podgorica",61000.0,413
+A,43701,19 032 K04 064,(SAP K0782)Izgradnja objekta amfiteatra sa bibliotekom za potrebe JU VŠŠ “Policijske akademije” u Danilovgradu,2000.0,413
+A,43701,19 032 K04 065,(SAP K0805)Rekonstrukcija dječijeg odjeljenja Instituta “Dr. Simo Milošević” u Igalu za potrebe škole,101000.0,413
+A,43701,19 032 K04 070,"(SAP K0821)Rekonstrukcija objekta JU OŠ ""Janko Bjelica"" u Crkvicama, Nikšić",2000.0,413
+A,43701,19 032 K04 071,(SAP K0822)Izgradnja paviljona JU OŠ „Vlado Milić u Podgorici,510000.0,413
+A,43701,19 032 K04 073,"(SAP K0824)Izgradnja sportske sale za JU OŠ ""Lovćenski partizanski odred"" Cetinje",510000.0,413
+A,43701,19 032 K04 075,(SAP K0844)Energetska efikasnost u objektima obrazovanja iz kredita EBRD-a,2005.0,413
+A,43701,19 032 K04 076,"(SAP K0940)Adaptacija JU OŠ ""Radoje Tošić"" - Srdanov Grob, Pljevlja",300000.0,414
+A,43701,19 032 K04 077,"(SAP K0941)Adaptacija JU OŠ ""Radomir Mitrović"" Berane",300000.0,414
+A,43701,19 032 K04 078,"(SAP K0942)Adaptacija JU OŠ ""Nedakusi"" Bijelo Polje",300000.0,414
+A,43701,19 032 K04 079,"(SAP K0943)Adaptacija doma učenika i studenata ""Spasić Mašera"" Kotor",300000.0,414
+A,43701,19 032 K04 082,"(SAP K0946)Adaptacija JU OŠ ""Marko Miljanov"" Bijelo Polje",300000.0,414
+A,43701,19 032 K04 083,"(SAP K0947)Adaptacija JU OŠ ""Božidar Vuković Podgoričanin"", Podgorica",300000.0,414
+A,43701,19 032 K04 084,"(SAP K0948)Uređenje platoa ispred škole JU SMŠ ""Bećo Bašić"" Plav",300000.0,415
+P,43701,19 038,Sport,9498002.0,415
+PP,43701,19 038 K01,Izgradnja i rekonstrukcija sportskih objekata,9498002.0,415
+A,43701,19 038 K01 003,"(SAP K0550)Izgradnja, rekonstrukcija i adaptacija sportskih objekata",480000.0,415
+A,43701,19 038 K01 005,(SAP K0552)Rekonstrukcija sportskog bazena - sportskog dijela objekta II faze Instituta dr Simo Milošević AD Igalo,2000.0,415
+A,43701,19 038 K01 006,(SAP K0553)Rekonstrukcija otvorenog Pizana kod Starog grada Budva,2000.0,415
+A,43701,19 038 K01 008,(SAP K0555)Izgradnja multifuncionalnog sportsko-rekreativnog kompleksa u Baru,350000.0,415
+A,43701,19 038 K01 009,(SAP K0556)Izgradnja sportske hale u Plužinama,2000.0,415
+A,43701,19 038 K01 010,(SAP K0613)Izgradnja Olimpijskog bazena u Baru,350000.0,415
+A,43701,19 038 K01 013,(SAP K0733)Izgradnja istočne tribine Gradskog stadiona u Podgorici sa podzemnom garažom,1100000.0,416
+A,43701,19 038 K01 014,(SAP K0734)Natrkivanje otvorenog olimpijskog bazena u Podgorici,3000000.0,416
+A,43701,19 038 K01 015,"(SAP K0735)Rekonstrukcija i dogradnja objekta Doma vojske u Centar za smještaj sportista,Pljevlja",2000.0,416
+A,43701,19 038 K01 016,(SAP K0736)Izgradnja zatvorenog bazena i multifunkcionalne sportske sale u Pljevljima,600000.0,416
+A,43701,19 038 K01 017,"(SAP K0737)Izgradnja sportsko-rekreativnog kompleksa Borovičko jezero , Pljevlja",670000.0,416
+A,43701,19 038 K01 018,(SAP K0800)Izgradnja sportsko-rekreativne zone Tuzi,1100002.0,416
+A,43701,19 038 K01 019,(SAP K0918)Hala sportova u Andrijevici,510000.0,417
+A,43701,19 038 K01 020,"(SAP K0919)Rekonstrukcija termotehničkih instalacija, grijanje i klimatizacije SC ""Morača"", Podgorica",510000.0,417
+A,43701,19 038 K01 021,"(SAP K0920)Rekonstrukcija zapadne tribine fudblaskog stadiona ""FK Ibar"", Rožaje",510000.0,417
+A,43701,19 038 K01 022,(SAP K0921)Projekat adaptacije fasade i krova Sportskog centra u Nikšiću,310000.0,417
+P,43701,19 040,Razvoj nauke i tehnologije,51001.0,417
+PP,43701,19 040 K01,Izgradnja i rekonstrukcija objekata u oblasti nauke,51001.0,417
+A,43701,19 040 K01 003,"(SAP K0559)Projekat Dom digitalne revolucije, Nikšić",51001.0,417
+GP,43701,20,KULTURA,3522000.0,417
+P,43701,20 021,"Zaštita, očuvanje i razvoj kulturne baštine",3522000.0,417
+PP,43701,20 021 K01,"Izgradnja, rekonstrukcija i adaptacija objekata kulture",3522000.0,417
+A,43701,20 021 K01 002,(SAP K0155)Rekonstrukcija objekta ˝Dvorca Kralja Nikol˝e u Nikšiću,2000.0,417
+A,43701,20 021 K01 003,"(SAP K0156)Izvođenje radova, nabavka opreme i unapređenje objekata u funkciji razvoja kulture",450000.0,418
+A,43701,20 021 K01 022,"(SAP K0362)Rekonstrukcija druge faze Kaldrme u Starom gradu Kalaja, Ulcinj",200000.0,418
+A,43701,20 021 K01 028,(SAP K0564)Sanacija Hadži Ismailove džamije u Nikšiću,2000.0,418
+A,43701,20 021 K01 029,(SAP K0641)Izvođenje radova u okviru kompleksa Jusovača,1050000.0,418
+A,43701,20 021 K01 031,(SAP K0595)Rekonstrukcija Palate Drago u Kotoru,110000.0,418
+A,43701,20 021 K01 032,(SAP K0594)Muzej savremene umjetnosti i Kuća Arhitekture u Podgorici,501000.0,418
+A,43701,20 021 K01 033,"(SAP K0779)Rekonstrukcije tvrđave Španjole, za potrebe međunarodnog kreativnog centra - II faza",150000.0,419
+A,43701,20 021 K01 034,"(SAP K0826)Izvođenje radova na adaptaciji Doma kulture u Sukuruću, Opština Tuzi",235000.0,419
+A,43701,20 021 K01 035,"(SAP K0827)Rekonstrukcija enterijera Centra za kulturu ""Husein Bašić"", Opština Plav",2000.0,419
+A,43701,20 021 K01 036,(SAP K0828)Sanacija i adaptacija centralnog depoa u Vladinom domu Narodnog muzeja na Cetinju,420000.0,419
+A,43701,20 021 K01 037,"(SAP K0922)Reinterpretacija starog utvrđenja rudarskog naselja Brskovo, Mojkovac",200000.0,419
+A,43701,20 021 K01 038,"(SAP K0949)Izvođenje radova na izgradnji spomen kompleksa Bajo Pivljanin, Plužine",200000.0,419
+GP,43701,21,ZDRAVSTVO,14405169.0,419
+P,43701,21 011,"Zaštita, očuvanje i unapređenje zdravlja",14405169.0,419
+PP,43701,21 011 K01,Izgradnja i rekonstrukcija objekata zdravstva,14399160.0,420
+A,43701,21 011 K01 001,(SAP K0162)Rekonstrukcija energetskog bloka-trafostanice i pomoćnih izvora napajanja Kliničkog centra Crne Gore u Podgorici,2000.0,420
+A,43701,21 011 K01 004,"(SAP K0165)Rekonstrukcija i adapacija JZU Specijalna bolnica ""Vaso Ćuković"" u Risanu",3000.0,420
+A,43701,21 011 K01 005,(SAP K0166)Izgradnja Opšte bolnice u Pljevljima,658004.0,420
+A,43701,21 011 K01 006,"(SAP K0167)Dom Zdravlja u City kvartu, Podgorica",530004.0,420
+A,43701,21 011 K01 010,"(SAP K0365)Nabavka magnetne rezonance - ""multislice scener""",1901000.0,420
+A,43701,21 011 K01 011,(SAP K0366)Centar PET CT sa klinikom za hematologiju,530007.0,420
+A,43701,21 011 K01 012,(SAP K0367)Radiološko odjeljenje Doma zdravlja Plav,190000.0,421
+A,43701,21 011 K01 013,(SAP K0368)Dogradnja Doma zdravlja u Ulcinju,415000.0,421
+A,43701,21 011 K01 014,(SAP K0369)Stomatološke ambulante u osnovnim i srednjim školama,1040000.0,421
+A,43701,21 011 K01 016,(SAP K0371)Rekonstrukcija postojeceg objekta bolnice u Bijelom Polju,531000.0,421
+A,43701,21 011 K01 026,(SAP K0566)Rekonstrukcija objekta nekadašnje Dječije Bolnice na Cetinju,106000.0,421
+A,43701,21 011 K01 031,(SAP K0637)Rekonstrukcija i nadogradnja DZ Berane,521000.0,421
+A,43701,21 011 K01 033,(SAP K0592)Rekonstrukcija i dogradnja centra za neonantologiju Instituta za bolesti djece,3000.0,422
+A,43701,21 011 K01 034,"(SAP K0667)Izgradnja, rekonstrukcija i adaptacija zdravstvenih ustanova",20004.0,422
+A,43701,21 011 K01 035,(SAP K0751)Izgradnja Univerzitetskog kliničkog centra u Podgorici,1000006.0,422
+A,43701,21 011 K01 036,(SAP K0752)Adaptacija i opremanje tri operacione sale u Opštoj Bolnici Bijelo Polje,820000.0,422
+A,43701,21 011 K01 037,"(SAP K0753)Sistem grijanja i hlađenja u JZU ""Dom zdravlja Cetinje""",13000.0,422
+A,43701,21 011 K01 038,(SAP K0755)Rekonstrukcija i adaptacija domova zdravlja u Rožajama i Tivtu,430000.0,422
+A,43701,21 011 K01 039,"(SAP K0756)Adaptacija i rekonstrukcija Klinike za anesteziju, reanimaciju i terapiju bola KCCG",1011000.0,423
+A,43701,21 011 K01 040,(SAP K0754)Adaptacija prostorija u OB Bar za potrebe programa BabyFrendly,111000.0,423
+A,43701,21 011 K01 042,(SAP K0758)Adaptacija dječijeg dispanzera DZ Nikšić,201000.0,423
+A,43701,21 011 K01 044,(SAP K0760)Adaptacija DZ Kolašin,11001.0,423
+A,43701,21 011 K01 045,"(SAP K0783)Rekonstrukcija odjeljenja porodilišta JZU ""OB Nikšić""",536000.0,423
+A,43701,21 011 K01 046,(SAP K0784)Rekonstrukcija dijela Klinike za ortopediju za potrebe formiranja OP- bloka i intezivne njege na klinici KCCG,819000.0,423
+A,43701,21 011 K01 047,(SAP K0785)Rekonstrukcija stare zgrade medicine i patologije i nabavka vešenamjenkse hiperbarične komore za KBC Berane,540000.0,424
+A,43701,21 011 K01 048,(SAP K0786)Adaptacija biohemijske laboratorije i fizikalne terapije u JZU “DZ Budva”,310001.0,424
+A,43701,21 011 K01 049,(SAP K0806)Dogradnja aneks objekta KBC Kotor,160001.0,424
+A,43701,21 011 K01 050,(SAP K0815)Nabavka medicinske opreme iz kredita EIB-a,3106.0,424
+A,43701,21 011 K01 051,(SAP K0829)Adaptacija objekta za potrebe Nacionalnog centra za dijagnostiku dojke u sklopu KCCG,81005.0,424
+A,43701,21 011 K01 052,(SAP K0830)Adaptacija odjeljenja pedijatrije OB Nikšić,205005.0,425
+A,43701,21 011 K01 053,(SAP K0831)Adaptacija Doma zdravlja Andrijevica,16004.0,425
+A,43701,21 011 K01 054,(SAP K0832)Onkološka dnevna bolnica u Bijelom Polju,206004.0,425
+A,43701,21 011 K01 055,(SAP K0833)Novi Urgentni centar i dnevna bolnica Kliničko bolničkog centra Berane,126004.0,425
+A,43701,21 011 K01 056,(SAP K0836)Operacioni blok Kliničko bolničkog centra Berane,320004.0,425
+A,43701,21 011 K01 057,(SAP K0923)Rekonstrukcija zdravstvenog paviljonskog objekta DZ Tivat,110000.0,425
+A,43701,21 011 K01 058,(SAP K0924)Adaptacija Doma zdravlja Mojkovac,110000.0,426
+A,43701,21 011 K01 059,"(SAP K0925)Adaptacija porodilišta OB ""Danilo I"", Cetinje",250000.0,426
+A,43701,21 011 K01 060,"(SAP K0926)Adaptacija Službe za urgentnu medicinsku pomoć OB ""Bijelo Polje""",110000.0,426
+A,43701,21 011 K01 061,"(SAP K0927)Adaptacija porodilišta KBC ""Berane"" po sistemu ""Babyfriendly""",110000.0,426
+A,43701,21 011 K01 062,(SAP K0950)Adaptacija Internog odeljenja u okviru Kliničko bolničkog centra Kotor,340000.0,426
+PP,43701,21 011 K02,Projekti koji se finansiraju iz IPA fondova - sektor Zdravstvo,6009.0,426
+A,43701,21 011 K02 001,(SAP K0170)Izgradnja Klinike infektivne bolesti i Klinike za dermatovenerologiju KCCG,2003.0,426
+A,43701,21 011 K02 002,"(SAP K0379)Rekonstrukcija, adaptacija i opremanje mikrobioloških laboratorija",2004.0,427
+A,43701,21 011 K02 004,(SAP K0381)Radovi na izgradnji operativnog centra,2002.0,427
+GP,43701,22,SOCIJALNO STARANJE,1901002.0,427
+P,43701,22 025,Socijalna zaštita,1901002.0,427
+PP,43701,22 025 K01,Izgradnja i rekonstrukcija objekata socijalnog staranja,1901002.0,427
+A,43701,22 025 K01 007,(SAP K0382)Projekat izgradnje dnevnog centra za djecu sa smetnjama u razvoju u Baru,210000.0,427
+A,43701,22 025 K01 010,(SAP K0385)Izgradnja Doma starih u Plavu,2000.0,427
+A,43701,22 025 K01 012,(SAP K0626)Izgradnja stambene zgrade za socijalno stanovanje u Šavniku,483000.0,427
+A,43701,22 025 K01 013,(SAP K0794)Centar za autizam Nikšić,2000.0,427
+A,43701,22 025 K01 014,(SAP K0843)Rekonstrukcija doma starih u Risnu,2001.0,428
+A,43701,22 025 K01 015,"(SAP K0928)Nadogradnja postojećeg objekta u okviru dnevnog centra ""Tisa"" Bijelo Polje",400000.0,428
+A,43701,22 025 K01 016,"(SAP K0929)Izgradnja dnevnog centra za lica sa posebnim potrebama starijim od 27 godina, Berane;",400000.0,428
+A,43701,22 025 K01 017,"(SAP K0930)Dnevni Centar za djecu i odrasle sa posebim potrebama, Ulcinj",400000.0,428
+A,43701,22 025 K01 018,"(SAP K0953)Izgradnja, rekonstrukcija, projektovanje i opremanje objekata socijalne i dječije zaštite",2001.0,428
+PJ,50201,50201,Zaštitnik ljudskih prava i sloboda,1078460.53,429
+GP,50201,12,PRAVOSUĐE I ZAŠTITA PRAVA,1078460.53,429
+P,50201,12 020,Zaštita ljudskih prava i sloboda,1078460.53,429
+PP,50201,12 020 001,Djelovanje Zaštitnika ljudskih prava i sloboda,1078460.53,429
+A,50201,12 020 001 001,(SAP A0058)Unapređenje i zaštita ljudskih prava i sloboda,1078460.53,429
+PJ,50301,50301,Državna revizorska institucija,3898054.84,431
+GP,50301,14,JAVNE FINANSIJE,3898054.84,431
+P,50301,14 042,Državna revizija javnih sredstava i državne imovine,3898054.84,431
+PP,50301,14 042 001,Sprovođenje revizija,2575495.64,431
+A,50301,14 042 001 001,(SAP A0140)Realizacija godišnjeg plana revizija,2575495.64,431
+PP,50301,14 042 002,Strateški plan i obuke,707000.0,431
+A,50301,14 042 002 001,(SAP A0141)Realizacija strateškog plana i obuka,707000.0,431
+PP,50301,14 042 003,Stručni i operativni poslovi Državne revizorske institucije,615559.2,431
+A,50301,14 042 003 001,(SAP A0142)Upravljanje i administracija Državne revizorske institucije,615559.2,432
+PJ,50401,50401,Crnogorska akademija nauka i umjetnosti,3130151.61,433
+GP,50401,19,"OBRAZOVANJE, NAUKA I SPORT",3130151.61,433
+P,50401,19 037,Naučno i umjetničko stvaralaštvo,3130151.61,433
+PP,50401,19 037 001,Djelovanje Crnogorske akademije nauka i umjetnosti,3130151.61,433
+A,50401,19 037 001 001,(SAP A0333)Podrška naučnom i umjetničkom stvaralaštvu,1554323.76,433
+A,50401,19 037 001 002,(SAP A0334)Upravljanje i administracija Crnogorske akademije nauka i umjetnosti,1075827.85,433
+A,50401,19 037 001 003,(SAP A0659)Enciklopedije Crne Gore,500000.0,434
+PJ,50801,50801,Matica crnogorska,560000.0,435
+GP,50801,20,KULTURA,560000.0,435
+P,50801,20 021,"Zaštita, očuvanje i razvoj kulturne baštine",560000.0,435
+PP,50801,20 021 008,Djelovanje Matice crnogorske,560000.0,435
+A,50801,20 021 008 001,"(SAP A0361)Čuvanje, njegovanje i afirmacija nacionalnog i kulturnog identiteta",560000.0,435
+PJ,50901,50901,Agencija za nacionalnu bezbjednost,37459423.88,436
+GP,50901,13,JAVNA BEZBJEDNOST I ODBRANA,37459423.88,436
+P,50901,13 015,Nacionalna bezbjednost,37459423.88,436
+PP,50901,13 015 002,Djelovanje Agencije za nacionalnu bezbjednost,37459423.88,436
+A,50901,13 015 002 001,(SAP A0080)Aktivnosti usmjerene na očuvanje nacionalne bezbjednosti,15225221.24,436
+A,50901,13 015 002 002,(SAP A0081)Upravljanje i administracija Agencija za nacionalnu bezbjednost,2881505.64,437
+A,50901,13 015 002 003,(SAP A0562)Modernizacija opreme i adaptacija objekata,19352697.0,438
+PJ,51001,51001,Agencija za zaštitu ličnih podataka i slobodan pristup informacijama,1445829.63,439
+GP,51001,12,PRAVOSUĐE I ZAŠTITA PRAVA,1445829.63,439
+P,51001,12 021,Zaštita ličnih podataka i slobodan pristup informacijama,1445829.63,439
+PP,51001,12 021 001,Djelovanje Agencije za zaštitu ličnih podataka i slobodan pristup informacijama,1445829.63,439
+A,51001,12 021 001 001,(SAP A0059)Aktivnosti vezane za zaštita ličnih podataka i slobodan pristup informacijama,1445829.63,439
+PJ,51101,51101,Crveni krst Crne Gore,500000.0,440
+GP,51101,21,ZDRAVSTVO,500000.0,440
+P,51101,21 007,Obavljanje poslova od javnog interesa u humanitarnoj oblasti,500000.0,440
+PP,51101,21 007 002,Djelovanje Crvenog krsta Crne Gore,500000.0,440
+A,51101,21 007 002 001,(SAP A0364)Humanitarne aktivnosti,500000.0,440
+PJ,51301,51301,Agencija za mirno rješavanje radnih sporova,557785.23,441
+GP,51301,15,EKONOMIJA I TURIZAM,557785.23,441
+P,51301,15 022,Vansudsko mirenje i arbitraža u radnim sporovima,557785.23,441
+PP,51301,15 022 002,Djelovanje Agencije za mirno rješavanje radnih sporova,557785.23,441
+A,51301,15 022 002 001,(SAP A0191)Realizacija aktivnosti mirenja i arbitraže,557785.23,441
+PJ,51401,51401,Senat Prijestonice,102165.13,443
+GP,51401,20,KULTURA,102165.13,443
+P,51401,20 022,"Prijestonca Cetinje, istorijski i kulturni centar Crne Gore",102165.13,443
+PP,51401,20 022 001,Djelovanje Senata Prijestonice Cetinje,102165.13,443
+A,51401,20 022 001 001,(SAP A0363)Davanje predloga i mišljenja državnim organima i organima Prijestonice,102165.13,443
+PJ,51601,51601,Revizorsko tijelo,642723.77,444
+GP,51601,14,JAVNE FINANSIJE,642723.77,444
+P,51601,14 036,Revizija EU fondova,642723.77,444
+PP,51601,14 036 001,Sprovodjenje aktivnosti iz nadleznosti Revizorskog tijela,622783.77,444
+A,51601,14 036 001 001,(SAP A0110)Strateško planiranje i godišnje izvještavanje,120286.42,444
+A,51601,14 036 001 002,(SAP A0111)Sprovođenje svih vrsta revizija,346910.36,444
+A,51601,14 036 001 003,(SAP A0112)Upravljanje i administracija Revizorskog tijela,155586.99,444
+PP,51601,14 036 002,Realizacija strateškog plana razvoja Revizorskog tijela,19940.0,445
+A,51601,14 036 002 001,(SAP A0113)Jačanje kapaciteta i efikasnosti Revizorskog tijela,7500.0,445
+A,51601,14 036 002 002,(SAP A0114)Digitalizacija procesa rada i povećanje stepena informacione sigurnosti,12440.0,445
+PJ,51801,51801,Javni medijski servis - Radio i Televizija Crne Gore,21250000.0,446
+GP,51801,11,POLITIČKI SISTEM I UPRAVLJANJE,21250000.0,446
+P,51801,11 053,Unapređenje i razvoj javne uprave,21250000.0,446
+PP,51801,11 053 005,Djelatnost RTCG,21250000.0,446
+A,51801,11 053 005 001,(SAP A0048)Javno emitovanje,21250000.0,446
+PJ,51901,51901,Regionalni ronilački centar za podvodno deminiranje i obuku ronilaca,456479.94,447
+GP,51901,13,JAVNA BEZBJEDNOST I ODBRANA,456479.94,447
+P,51901,13 016,"Obuka ronilaca za podvodno razminiranje, pružanje pomoći, spašavanje i kontrolu na moru",456479.94,447
+PP,51901,13 016 002,Djelovanje Regionalnog ronilačkog centra za podvodno deminiranje i obuku ronilaca,456479.94,447
+A,51901,13 016 002 001,(SAP A0082)Obuka i stručno usavršavanje ronilaca,32574.91,447
+A,51901,13 016 002 002,"(SAP A0083)Podvodno deminiranje i akcije traženja utopljenih lica i stvari, odnosno objekata",24271.92,447
+A,51901,13 016 002 003,(SAP A0084)Tehnička podrška sprovođenju programa,399633.11,447
+PJ,52001,52001,Agencija za sprečavanje korupcije,3157528.99,449
+GP,52001,11,POLITIČKI SISTEM I UPRAVLJANJE,3157528.99,449
+P,52001,11 033,Sprečavanje korupcije,3157528.99,449
+PP,52001,11 033 002,Stručni i operativni poslovi i međunarodna saradnja u oblasti sprečavanja korupcije,1560084.39,449
+A,52001,11 033 002 001,(SAP A0010)Upravljanje i administracija i međunarodna saradnja,1560084.39,449
+PP,52001,11 033 003,Prevencija korupcije,1597444.6,450
+A,52001,11 033 003 001,(SAP A0011)Provjera sprečavanja sukoba interesa i provjera prihoda i imovine,1597444.6,450
+PJ,52301,52301,Komisija za zaštitu prava u postupcima javnih nabavki,540529.75,451
+GP,52301,14,JAVNE FINANSIJE,540529.75,451
+P,52301,14 022,Zaštita prava u postupcima javnih nabavki,540529.75,451
+PP,52301,14 022 002,Stručni i operativni poslovi Komisije za zaštitu prava u postupcima javnih nabavki,540529.75,451
+A,52301,14 022 002 001,(SAP A0109)Postupanje po žalbama izjavljenim u postupcima javnih nabavki i javno privatnog partnerstva,540529.75,451
+PJ,52401,52401,Službeni list Crne Gore,260362.0,453
+GP,52401,11,POLITIČKI SISTEM I UPRAVLJANJE,260362.0,453
+P,52401,11 034,Objavljivanje propisa,260362.0,453
+PP,52401,11 034 002,Djelatnost Službenog lista Crne Gore,260362.0,453
+A,52401,11 034 002 001,(SAP A0012)Održavanje pravno informacionog sistema Crne Gore,60362.0,453
+A,52401,11 034 002 002,(SAP A0543)Obavezno objavljivanje u Službenom listu,200000.0,453
+PJ,52601,52601,Fond za zaštitu i ostvarivanje manjinskih prava,2435893.6,454
+GP,52601,12,PRAVOSUĐE I ZAŠTITA PRAVA,2435893.6,454
+P,52601,12 025,Unapređenje i zaštita ljudskih i manjinskih prava i promocija rodne ravnopravnosti,2435893.6,454
+PP,52601,12 025 003,Unapređenje i zaštita manjinskih prava,2435893.6,454
+A,52601,12 025 003 001,"(SAP A0076)Zaštita i ostvarivanje prava manjinskih zajednica i njihovih pripadnika u oblasti nacionalnog, kulturnog, jezičkog i vjerskog identiteta",2435893.6,454
+PJ,52901,52901,Fiskalni savjet,738576.91,456
+GP,52901,14,JAVNE FINANSIJE,738576.91,456
+P,52901,14 040,Upravljanje i nadzor nad fiskalnim i finansijskim sistemom,738576.91,456
+PP,52901,14 040 015,Stručni i operativni poslovi Fiskalnog savjeta Crne Gore,738576.91,456
+A,52901,14 040 015 001,(SAP A0875)Upravljanje i administracija Fiskalnog savjeta Crne Gore,738576.91,456
+PJ,60101,60101,Fond penzijskog i invalidskog osiguranja,1001856304.08,458
+GP,60101,22,SOCIJALNO STARANJE,1001856304.08,458
+P,60101,22 010,Prava iz oblasti penzijskog i invalidskog osiguranja i socijalne potrebe korisnika prava,1001856304.08,458
+PP,60101,22 010 001,Prava iz penzijskog i invalidskog osiguranja,996243236.0,458
+A,60101,22 010 001 005,(SAP A0390)Prava po međunarodnim sporazumima,19576974.0,458
+A,60101,22 010 001 006,(SAP A0503)Prava iz penzijskog i invalidskog osiguranja u Crnoj Gori,976666262.0,458
+PP,60101,22 010 002,Socijalni programi za potrebe korisnika prava,1210000.0,458
+A,60101,22 010 002 001,(SAP A0391)Subvencioniranje odmora i oporavka penzionera,690000.0,458
+A,60101,22 010 002 003,(SAP A0393)Realizacija aktivnosti pomoći,520000.0,458
+PP,60101,22 010 003,Stručni i operativni poslovi Fonda za penzijsko i invalidsko osiguranje,4403068.08,458
+A,60101,22 010 003 001,(SAP A0395)Upravljanje i administracija Fonda za penzijsko i invalidsko osiguranje,4313986.08,458
+A,60101,22 010 003 002,(SAP A0671)Objedinjene javne nabavke - Fond penzijskog i invalidskog osiguranja,89080.0,459
+A,60101,22 010 003 003,(SAP A0909)Koordinacija sistema socijalne sigurnosti - EESSI,2.0,459
+PJ,60201,60201,Fond za zdravstveno osiguranje,530904076.95,461
+GP,60201,21,ZDRAVSTVO,530904076.95,461
+P,60201,21 011,"Zaštita, očuvanje i unapređenje zdravlja",530904076.95,461
+PP,60201,21 011 002,Zdravstvena zaštita,255929631.89,461
+A,60201,21 011 002 003,(SAP A0371)Transfuzija krvi,5084245.01,461
+A,60201,21 011 002 004,(SAP A0372)Hitna medicinska pomoć,15857152.8,461
+A,60201,21 011 002 005,(SAP A0373)Tretman medicinskog otpada,1122704.15,461
+A,60201,21 011 002 006,"(SAP A0374)Nacionalni preventivni programi za rano otkrivanje RDC, RGM, RD",250000.0,462
+A,60201,21 011 002 007,(SAP A0375)Sprovođenje transplantacionog programa u Crnoj Gori,104074.67,462
+A,60201,21 011 002 008,(SAP A0376)Kontinuirana medicinska edukacija i razvoj,500000.0,462
+A,60201,21 011 002 009,(SAP A0377)Angažovanje medicinskih stručnjaka-eksperata izvan Crne Gore,140000.0,462
+A,60201,21 011 002 010,(SAP A0378)Sprovođenje posebnih programa zdravstvene zaštite,200000.0,462
+A,60201,21 011 002 011,(SAP A0379)Hitne intervencije,89693.89,462
+A,60201,21 011 002 013,(SAP A0781)Djelatnost Kliničkog centra Crne Gore,89068359.27,462
+A,60201,21 011 002 015,(SAP A0783)Djelatnost domova zdravlja,60441534.41,462
+A,60201,21 011 002 018,(SAP A0811)Djelatnost kliničko-bolničkih centara Berane i Kotor,23069106.13,463
+A,60201,21 011 002 019,(SAP A0812)Djelatnost opštih i specijalnih bolnica,57732614.05,463
+A,60201,21 011 002 020,(SAP A0872)Sredstva za realizaciju projekata iz EU i drugih izvora,2030147.51,464
+A,60201,21 011 002 022,(SAP A0905)Unapređenje mentalnog zdravlja u Crnoj Gori,80000.0,464
+A,60201,21 011 002 023,(SAP A0906)Jačanje zdravstvenog sistema i infrastrukture za imunizaciju,70000.0,464
+A,60201,21 011 002 024,(SAP A0907)Prevencija i kontrola malignih bolesti,90000.0,464
+PP,60201,21 011 003,Ostala zdravstvena zaštita,49700000.0,464
+A,60201,21 011 003 001,(SAP A0380)Stomatološke usluge,6500000.0,464
+A,60201,21 011 003 002,(SAP A0381)Ostvarivanje ostalih prava iz oblasti zdravstvene zaštite i osiguranja,34200000.0,464
+A,60201,21 011 003 004,(SAP A0786)Rehabilitacija osiguranika,9000000.0,465
+PP,60201,21 011 004,Stručni i operativni poslovi Fonda za zdravstveno osiguranje,7627856.01,465
+A,60201,21 011 004 001,(SAP A0383)Upravljanje i administracija Fonda za zdravstveno osiguranje,7539189.9,465
+A,60201,21 011 004 002,(SAP A0384)Objedinjene javne nabavke - Fond za zdravstveno osiguranje,88666.11,466
+PP,60201,21 011 005,Djelatnost Instituta za javno zdravlje,7465689.61,466
+A,60201,21 011 005 001,(SAP A0385)Očuvanje i unapređenje zdravlja građana,7465689.61,466
+PP,60201,21 011 006,"Ostvarivanje prava na ljekove, medicinska sredstva, materijale i medicinsko-tehnička pomagala",210180899.44,467
+A,60201,21 011 006 001,"(SAP A0787)Djelatnost uvoza, nabavke, skladištenja i distribucije ljekova, medicinskih sredstava i opreme javnim zdravstvenim ustanovama - Montefarm",182463299.44,467
+A,60201,21 011 006 002,(SAP A0788)Snabdijevanje ljekovima i medicinskim sredstvima na recept - privatne apoteke,27717600.0,467
+PJ,60301,60301,Zavod za zapošljavanje,103374916.83,468
+GP,60301,15,EKONOMIJA I TURIZAM,103374916.83,468
+P,60301,15 021,Politika tržišta rada,103374916.83,468
+PP,60301,15 021 003,Profesionalna rehabilitacija,56850000.0,468
+A,60301,15 021 003 001,(SAP A0175)Subvencije poslodavcima koji zaposle lica sa invaliditetom,55000000.0,468
+A,60301,15 021 003 002,(SAP A0176)Grant seme koje se odnose na zaposljavanje lica sa invaliditetom,1000000.0,468
+A,60301,15 021 003 004,(SAP A0178)Mjere profesionalne rehabilitacije,850000.0,468
+PP,60301,15 021 004,Mjere aktivne politike zapošljavanja,4734118.73,468
+A,60301,15 021 004 001,(SAP A0179)Obrazovanje i osposobljavanje odraslih,1500000.0,468
+A,60301,15 021 004 002,(SAP A0180)Direktno otvaranje radnih mjesta,1000000.0,468
+A,60301,15 021 004 005,(SAP A0182)Podrška programima finansiranim iz IPA fondova,734118.73,468
+A,60301,15 021 004 007,(SAP A0693)Podsticaji za samozapošljavanje i zapošljavanje nezaposlenih lica,1500000.0,468
+PP,60301,15 021 005,Stručni i operativni poslovi Zavoda za zapošljavanje,7425762.54,468
+A,60301,15 021 005 001,(SAP A0183)Upravljanje i administracija Zavoda za zapošljavanje,7218862.34,468
+A,60301,15 021 005 002,(SAP A0184)Objedinjene javne nabavke - Zavod za zapošljavanje,206900.2,469
+PP,60301,15 021 009,Pasivne mjere tržišta rada,34157500.0,470
+A,60301,15 021 009 001,(SAP A0190)Novčana naknada nezaposlenim licima,34000000.0,470
+A,60301,15 021 009 002,(SAP A0711)Novčana pomoć nezaposlenim licima - učesnicima programa,157500.0,470
+PP,60301,15 021 011,IPA III - Operativni program za zapošljavanje,207535.56,470
+A,60301,15 021 011 001,Inkluzivne mjere za zapošljavanje,102004.0,470
+A,60301,15 021 011 002,Podrška razvoju administrativnih kapaciteta,105531.56,470
+PJ,60501,60501,Fond za obeštećenje,9018302.59,471
+GP,60501,14,JAVNE FINANSIJE,9018302.59,471
+P,60501,14 040,Upravljanje i nadzor nad fiskalnim i finansijskim sistemom,9018302.59,471
+PP,60501,14 040 010,Djelovanje Fonda za obeštećenje,9018302.59,471
+A,60501,14 040 010 001,(SAP A0138)Obeštećenje za oduzeta imovinska prava,9018302.59,471
+PJ,60601,60601,Fond rada,1615496.1,472
+GP,60601,15,EKONOMIJA I TURIZAM,1615496.1,472
+P,60601,15 021,Politika tržišta rada,1615496.1,472
+PP,60601,15 021 006,Isplata neisplaćenih potraživanja zaposlenih,1308000.0,472
+A,60601,15 021 006 001,(SAP A0185)Isplata sredstava za garantovane zarade,1100000.0,472
+A,60601,15 021 006 002,(SAP A0186)Isplata sredstva za poreze i doprinose,208000.0,472
+PP,60601,15 021 007,Stručni i operativni poslovi Fonda za rad,307496.1,472
+A,60601,15 021 007 001,(SAP A0188)Upravljanje i administracija Fonda za rad,307496.1,472

@@ -1,0 +1,234 @@
+{
+ "name": "budzet-cg-2027",
+ "title": "Budžet Crne Gore 2027 - Predlog",
+ "profile": "fiscal-data-package",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Predlog zakona o budžetu Crne Gore za 2027. godinu",
+   "path": "https://zakoni.skupstina.me/download/364aeb45-f6c1-4586-a399-9a8e244baba8"
+  }
+ ],
+ "resources": [
+  {
+   "name": "fiskalne-projekcije-2026-2029",
+   "path": "podaci/final/fiskalne_projekcije_2026_2029.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "nivo_drzave"
+     },
+     {
+      "name": "ekonomska_kod"
+     },
+     {
+      "name": "naziv"
+     },
+     {
+      "name": "godina"
+     },
+     {
+      "name": "faza"
+     },
+     {
+      "name": "iznos_mil_eur"
+     },
+     {
+      "name": "pct_bdp"
+     },
+     {
+      "name": "pdf_stranica"
+     },
+     {
+      "name": "metod"
+     }
+    ]
+   }
+  },
+  {
+   "name": "makro-projekcije-2026-2029",
+   "path": "podaci/final/makro_projekcije_2026_2029.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "sekcija"
+     },
+     {
+      "name": "indikator"
+     },
+     {
+      "name": "godina"
+     },
+     {
+      "name": "vrijednost"
+     },
+     {
+      "name": "pdf_stranica"
+     }
+    ]
+   }
+  },
+  {
+   "name": "opsti-dio-ekonomska",
+   "path": "podaci/final/opsti_dio_ekonomska.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "vrsta"
+     },
+     {
+      "name": "ekonomska_kod"
+     },
+     {
+      "name": "naziv"
+     },
+     {
+      "name": "nivo"
+     },
+     {
+      "name": "iznos_eur"
+     },
+     {
+      "name": "pdf_stranica"
+     },
+     {
+      "name": "dokument"
+     }
+    ]
+   }
+  },
+  {
+   "name": "posebni-dio-stavke",
+   "path": "podaci/final/posebni_dio_stavke.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "godina"
+     },
+     {
+      "name": "faza"
+     },
+     {
+      "name": "pj_kod"
+     },
+     {
+      "name": "potrosacka_jedinica"
+     },
+     {
+      "name": "glavni_program_kod"
+     },
+     {
+      "name": "glavni_program"
+     },
+     {
+      "name": "program_kod"
+     },
+     {
+      "name": "program"
+     },
+     {
+      "name": "potprogram_kod"
+     },
+     {
+      "name": "potprogram"
+     },
+     {
+      "name": "aktivnost_kod"
+     },
+     {
+      "name": "aktivnost"
+     },
+     {
+      "name": "kapitalni"
+     },
+     {
+      "name": "ekonomska_kod"
+     },
+     {
+      "name": "ekonomska"
+     },
+     {
+      "name": "funkcija_kod"
+     },
+     {
+      "name": "iznos_eur"
+     },
+     {
+      "name": "pdf_stranica"
+     },
+     {
+      "name": "metod"
+     }
+    ]
+   }
+  },
+  {
+   "name": "srednjorocni-okvir-2027-2029",
+   "path": "podaci/final/srednjorocni_okvir_2027_2029.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "klasifikacija"
+     },
+     {
+      "name": "kod"
+     },
+     {
+      "name": "naziv"
+     },
+     {
+      "name": "n_2027"
+     },
+     {
+      "name": "n1_2028"
+     },
+     {
+      "name": "n2_2029"
+     },
+     {
+      "name": "pdf_stranica"
+     }
+    ]
+   }
+  },
+  {
+   "name": "zaduzivanje-garancije",
+   "path": "podaci/final/zaduzivanje_garancije.csv",
+   "format": "csv",
+   "schema": {
+    "fields": [
+     {
+      "name": "vrsta"
+     },
+     {
+      "name": "rb"
+     },
+     {
+      "name": "opis"
+     },
+     {
+      "name": "kreditor"
+     },
+     {
+      "name": "iznos_do_eur"
+     },
+     {
+      "name": "clan"
+     },
+     {
+      "name": "pdf_stranica"
+     }
+    ]
+   }
+  }
+ ]
+}
