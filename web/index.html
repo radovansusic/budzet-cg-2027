@@ -54,7 +54,16 @@ nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;font-weight
 .tree .leaves{display:grid;gap:10px}.tree .leaf{border:1px solid var(--line);background:var(--bg);padding:12px 14px;border-radius:8px}.tree .leaf b{color:var(--bor)}
 button,select,input{font:16px Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:8px 12px}
 button{cursor:pointer;font-weight:600}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,.pjrow:focus-visible{outline:3px solid var(--stl);outline-offset:2px}
-.aib{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:6px;background:#f6efe4;color:#3c0723;font-weight:700;text-decoration:none}.aib:hover{background:#e4c27a}.lux a.aib{color:#3c0723}
+
+.heroimg{background:linear-gradient(115deg,rgba(52,6,31,.97) 0%,rgba(74,10,44,.9) 48%,rgba(74,10,44,.78) 100%),url(img/kotor-1920.jpg) center/cover}
+@media(max-width:700px){.heroimg{background:linear-gradient(rgba(52,6,31,.95),rgba(60,7,35,.9)),url(img/kotor-900.jpg) center/cover}}
+.photo{position:relative;height:clamp(280px,40vw,520px);overflow:hidden;margin:0;background:#3c0723}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(52,6,31,.92) 0%,rgba(60,7,35,.62) 42%,rgba(60,7,35,.08) 78%)}
+.photo figcaption{position:absolute;left:max(5vw,16px);right:16px;bottom:clamp(24px,4vw,56px);z-index:1;color:#fbf7f0;max-width:620px}
+.photo .pb{display:block;font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(44px,6.4vw,84px);line-height:1;color:#e4c27a}
+.photo .pt{display:block;font-size:clamp(16px,1.6vw,20px);margin-top:10px;max-width:46ch}.photo .pt a.pg{color:#e8d9df;border-color:#c9a9b6}
+.photo .cr{position:absolute;right:12px;bottom:8px;font-size:11px;color:rgba(255,255,255,.72);z-index:1}
 .pjrow{cursor:pointer}
 .fig svg [data-k]{cursor:pointer}.fig svg .bd{transition:opacity .2s}.fig svg.hl .bd{opacity:.12!important}.fig svg.hl .bd.on{opacity:.9!important}
 .chip{display:inline-flex;align-items:center;gap:8px;background:var(--bor);color:#fff;border-radius:999px;padding:4px 6px 4px 14px;font-size:14px;margin:0 0 10px}.chip button{min-height:32px;padding:2px 10px;border-radius:999px;border:0;background:rgba(255,255,255,.2);color:#fff}
@@ -73,9 +82,9 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 @media(prefers-reduced-motion:no-preference){.grow{transition:width .6s ease}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
 <body>
-<nav class="top" aria-label="Sekcije"><div class="scroll"><a href="#poruka">Poruka</a><a href="#namjena">Namjena</a><a href="#plata">Zarade</a><a href="#penzija">Penzije i porodica</a><a href="#razvoj">Ulaganja</a><a href="#finansiranje">Finansiranje</a><a href="#tok">Kuda ide novac</a><a href="#okvir">Fiskalni okvir</a><a href="#ko">Ko troši</a><a href="#pretraga">Pretraga</a><a href="#pitaj">Pitajte</a><a href="#provjere">Provjere</a><a href="#metod">Metodologija</a></div></nav>
+<nav class="top" aria-label="Sekcije"><div class="scroll"><a href="#poruka">Poruka</a><a href="#namjena">Namjena</a><a href="#plata">Zarade</a><a href="#penzija">Penzije i porodica</a><a href="#razvoj">Ulaganja</a><a href="#finansiranje">Finansiranje</a><a href="#tok">Kuda ide novac</a><a href="#okvir">Fiskalni okvir</a><a href="#ko">Ko troši</a><a href="#pretraga">Pretraga</a><a href="#provjere">Provjere</a><a href="#metod">Podaci</a></div></nav>
 
-<section class="band lux" id="poruka"><div class="wrap">
+<section class="band lux heroimg" id="poruka"><div class="wrap">
  <div class="hero">
   <div><p class="eyebrow">Budžet Crne Gore 2027 · otvoreni podaci</p>
    <h1>Budžet 2027: najveće promjene su na platama i penzijama</h1>
@@ -100,7 +109,8 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
  <div class="fig" id="tm" style="min-height:460px" role="img" aria-label="Izdaci po namjeni, treemap"></div>
  <p class="mut sm" id="tmRef"></p>
 </div></section>
-<hr class="fine"><section class="band" id="plata"><div class="wrap grid2">
+<figure class="photo"><img src="img/centar-1920.jpg" srcset="img/centar-900.jpg 900w, img/centar-1920.jpg 1920w" sizes="100vw" alt="Ulica u centru Podgorice" loading="lazy" decoding="async"><figcaption><span class="pb">280.000+</span><span class="pt">zaposlenih obuhvaćeno izmjenama zarada u 2027. <span class="pgref" data-p="526"></span></span></figcaption><span class="cr">Foto: Adobe Stock</span></figure>
+<section class="band" id="plata"><div class="wrap grid2">
  <div><h2>Zarade: tri mjere koje mijenjaju neto platu</h2>
   <p>Promjena neto zarade dolazi iz tri izvora: nove minimalne zarade, ukidanja doprinosa za penzijsko osiguranje na teret zaposlenog i poreza na dohodak od 9%. Za plate iznad nove minimalne, druge dvije mjere povećavaju neto iznos bez promjene bruto troška poslodavca.</p>
   <p id="plataTxt"></p></div>
@@ -116,7 +126,8 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
   <div id="soc"></div></div>
 </div></section>
 
-<hr class="fine"><section class="band bandc" id="razvoj"><div class="wrap">
+<figure class="photo"><img src="img/put-1920.jpg" srcset="img/put-900.jpg 900w, img/put-1920.jpg 1920w" sizes="100vw" alt="Put kroz šumu prema Podgorici" loading="lazy" decoding="async"><figcaption><span class="pb">304 mil €</span><span class="pt">kapitalni budžet 2027, najveći dio za saobraćajnu infrastrukturu <span class="pgref" data-p="635"></span></span></figcaption><span class="cr">Foto: Adobe Stock</span></figure>
+<section class="band bandc" id="razvoj"><div class="wrap">
  <h2>Kapitalna ulaganja: 304 mil EUR u 2027. i okvir zaduženja od 4,23 mlrd</h2>
  <p id="razLead"></p>
  <div class="grid2" style="margin-top:12px">
@@ -141,6 +152,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
  <div style="margin-top:14px"><div class="fig" id="sankey" style="min-height:540px" role="img" aria-label="Tok novca u budžetu 2027"></div></div>
 </div></section>
 
+<figure class="photo"><img src="img/milenijum-1920.jpg" srcset="img/milenijum-900.jpg 900w, img/milenijum-1920.jpg 1920w" sizes="100vw" alt="Milenijum most u Podgorici" loading="lazy" decoding="async"><figcaption><span class="pb">1,76 mlrd €</span><span class="pt">potreba za finansiranjem u 2027: deficit i otplata glavnice duga <span class="pgref" data-p="660"></span></span></figcaption><span class="cr">Foto: Adobe Stock</span></figure>
 <section class="band" id="okvir"><div class="wrap">
  <h2>Fiskalni okvir 2026-2029: deficit, dug i otplate</h2>
  <p>Deficit 2027. planiran je na 5,4% BDP-a za centralni nivo i 5,9% za opšti nivo države; zakonska granica je 3%. Projekcije Ministarstva finansija spuštaju ga na 4,0% do 2029, a bruto javni dug sa 64,2% na 62,5% BDP-a. U 2027. dospijeva 1,19 mlrd EUR glavnice, pa potreba za finansiranjem iznosi 1,76 mlrd.</p>
@@ -152,6 +164,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
  <p class="mut sm" id="okvirRef"></p>
 </div></section>
 
+<figure class="photo"><img src="img/tara-1920.jpg" srcset="img/tara-900.jpg 900w, img/tara-1920.jpg 1920w" sizes="100vw" alt="Kanjon Tare iz vazduha" loading="lazy" decoding="async"><figcaption><span class="pb">6,1%</span><span class="pt">pretpostavljeni realni rast BDP-a u 2027. <span class="pgref" data-p="659"></span></span></figcaption><span class="cr">Foto: Adobe Stock</span></figure>
 <section class="band lux" id="rast"><div class="wrap grid2">
  <div><h2>Pretpostavke: rast, zaposlenost, investicije</h2>
   <p>Ministarstvo finansija projektuje realni rast od 6,1% u 2027, pad nezaposlenosti sa 8,5% na 7,0% do 2029. i rast stranih direktnih investicija sa 6,0% na 9,7% BDP-a. Od ovih pretpostavki zavise i prihodi: viši rast znači viši PDV i niži deficit u % BDP-a, i obrnuto.</p>
@@ -177,25 +190,15 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
  <div class="ctl"><button id="prev" type="button">Prethodnih 50</button><button id="next" type="button">Sljedećih 50</button></div>
 </div></section>
 
-<section class="band lux" id="pitaj"><div class="wrap grid2">
- <div><h2>Pitajte o budžetu</h2>
-  <p>Otvorite pitanje u alatu koji koristite. Upit već sadrži adresu ovih otvorenih podataka, pa odgovor može da se osloni na izvorne CSV fajlove i stranice dokumenta.</p>
-  <p class="sm mut">Odgovore AI alata provjerite na navedenoj stranici PDF-a.</p></div>
- <div><label for="aiq" class="sm">Pitanje</label>
-  <select id="aiq" style="width:100%;margin:6px 0 12px"></select>
-  <div class="ctl" id="aib"></div></div>
-</div></section>
 <section class="band" id="provjere"><div class="wrap grid2">
  <div><h2>Provjereno prije objave</h2><p id="chkLead"></p><p class="mut sm">Provjere se pokreću na svaku izmjenu podataka. Ako jedna padne, objava staje.</p></div>
  <details><summary>Sve provjere</summary><div id="chk"></div></details>
 </div></section>
 
 <section class="band bandc" id="metod"><div class="wrap grid2">
- <div><h2>Metodologija</h2>
-  <p>Izvor je jedan dokument: PDF od 1.805 stranica sa portala Skupštine Crne Gore, preuzet 30.11.2026, sa kontrolnim zbirom SHA-256 u repozitorijumu.</p>
-  <p>Tabele su izvučene dva puta, alatima pdftotext i pdfplumber, i prihvaćene tek kad se zbirovi slože. Tri tabele fiskalnih projekcija su u dokumentu slike: prepisane su ručno i provjerene računskim identitetima i tekstom zakona. Navodi iz obrazloženja mašinski se traže na navedenoj stranici.</p>
-  <p>Ograničenja: sedam stavki u izvoru nema šifru funkcije; 1.724 stavke su tehnički iznosi od 1 do 2 EUR; zaokruživanja daju razlike do nekoliko centi.</p></div>
- <div><h2>Preuzimanje</h2><p>Podaci CSV, licenca CC BY 4.0. Kod MIT.</p><ul id="dl"></ul><p class="mut sm" id="hash" style="overflow-wrap:anywhere"></p></div>
+ <div><h2>O podacima</h2>
+  <p>Izvor je Predlog zakona o budžetu Crne Gore za 2027. godinu, dostavljen Skupštini 30.11.2026. Uz svaku brojku je broj stranice tog dokumenta.</p></div>
+ <div><h2>Preuzimanje</h2><p>Otvoreni podaci u CSV formatu, licenca CC BY 4.0.</p><ul id="dl"></ul></div>
 </div></section>
 
 <footer class="band lux"><div class="wrap"><p class="mark">Schule<span>osnovano 2015.</span></p><p>Konsultantska kuća iz Podgorice · <a href="https://schule.co.me">schule.co.me</a> · office@schule.co.me</p><p class="sm mut">Analiza zasnovana isključivo na zvaničnom dokumentu. Uočili ste grešku? Prijavite je na GitHub-u kroz Issues, uz broj stranice.</p></div></footer>
@@ -307,14 +310,8 @@ function rest(){
  const c=D.provjere,okn=c.filter(x=>x.rezultat=='PROLAZI').length;$('#chkLead').innerHTML=`<span class="${okn==c.length?'pass':'fail'}">${okn} od ${c.length} provjera prolazi.</span> Zbir svih stavki jednak je ukupnim izdacima iz zakona, svaka jedinica i svaka ekonomska šifra se slaže, tabele-slike se slažu sa tekstom zakona, a svaki navod o platama, penzijama i dugu pronađen je na svojoj stranici.`;
  $('#chk').innerHTML='<table class="stack"><thead><tr><th>Provjera</th><th>Rezultat</th><th>Detalj</th></tr></thead><tbody>'+c.map(x=>`<tr><td>${esc(x.provjera)}</td><td class="${x.rezultat=='PROLAZI'?'pass':'fail'}">${esc(x.rezultat)}</td><td class="sm">${esc(x.detalj)}</td></tr>`).join('')+'</tbody></table>';
  const f=['opsti_dio_ekonomska.csv','posebni_dio_stavke.csv','fiskalne_projekcije_2026_2029.csv','zaduzivanje_garancije.csv','makro_projekcije_2026_2029.csv','srednjorocni_okvir_2027_2029.csv'];
- $('#dl').innerHTML=f.map(x=>`<li><a href="podaci/${x}">${x}</a></li>`).join('')+`<li><a href="${URL0}">Izvorni PDF, portal Skupštine</a></li>`;$('#hash').textContent='SHA-256 izvornog PDF-a: '+D.izvor.sha256}
+ $('#dl').innerHTML=f.map(x=>`<li><a href="podaci/${x}">${x}</a></li>`).join('')+`<li><a href="${URL0}">Izvorni PDF, portal Skupštine</a></li>`;}
 
-const REPO='https://github.com/radovansusic/budzet-cg-2027';
-const QS=['Koliko iznosi deficit Crne Gore za 2027. i kako se finansira?','Šta Euro model mijenja u neto zaradi i penzijama 2027?','Koji su najveći kapitalni projekti u budžetu za 2027?','Koliko država plaća kamata i otplate duga u 2027?','Kako se mijenjaju prihodi od PDV-a i doprinosa 2026-2027?'];
-function ai(){const sel=$('#aiq');sel.innerHTML=QS.map((q,i)=>`<option value="${i}">${esc(q)}</option>`).join('');
- const go=()=>{const q=QS[sel.value]+` Koristi otvorene podatke Predloga budžeta Crne Gore za 2027. na ${REPO} (CSV u folderu podaci/final, svaka stavka ima broj stranice zvaničnog PDF-a) i navedi stranice.`,e=encodeURIComponent(q);
-  $('#aib').innerHTML=[['Perplexity',`https://www.perplexity.ai/search?q=${e}`],['ChatGPT',`https://chatgpt.com/?q=${e}`],['Claude',`https://claude.ai/new?q=${e}`]].map(([n,u])=>`<a class="aib" href="${u}" target="_blank" rel="noopener">${n}</a>`).join('')};
- sel.addEventListener('change',go);go()}
 let S=null,F=[],off=0,XF=null;
 function setXF(label,fn){XF={label,fn};$('#chipBox').innerHTML=`<span class="chip">${esc(label)}<button type="button" id="chipX" aria-label="Ukloni filter">✕</button></span>`;$('#chipX').onclick=()=>{XF=null;$('#chipBox').innerHTML='';filt()};filt();$('#pretraga').scrollIntoView({behavior:'smooth'})}
 function filt(){if(!S)return;const q=$('#q').value.trim().toLowerCase(),p=$('#fpj').value,e=$('#fek').value;
@@ -323,7 +320,7 @@ function tbl(){const t=F.reduce((s,r)=>s+r[5],0);$('#tot').innerHTML=`<b>${f0(F.
  $('#tbl tbody').innerHTML=F.slice(off,off+50).map(r=>`<tr><td>${esc(S.pj[r[0]][1])}</td><td class="sm">${esc(S.ak[r[2]][0])} ${esc(S.ak[r[2]][1])}</td><td class="sm">${esc(S.ek[r[3]][0])} ${esc(S.ek[r[3]][1])}${r[4]?' · f. '+esc(r[4]):''}</td><td class="num">${f2(r[5])}</td><td>${pg(r[6])}</td></tr>`).join('')||'<tr><td colspan="5">Nema stavki za ovaj upit.</td></tr>';
  $('#prev').disabled=off==0;$('#next').disabled=off+50>=F.length}
 
-fetch('data.json').then(r=>r.json()).then(d=>{D=d;URL0=d.izvor.url;kpis();pillars();tree();pjs();rest();ai();
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;URL0=d.izvor.url;kpis();pillars();tree();pjs();rest();document.querySelectorAll('.pgref').forEach(e=>e.innerHTML=pg(+e.dataset.p));
  obs($('#dumb'),dumb);
  const UEK=[['423'],['46'],['411','412'],['43'],['421','422','424','425'],['44'],['416'],['413','414','415','417','419'],['418'],['47','45']];
  $('#tm').addEventListener('click',ev=>{const g=ev.target.closest('[data-k]');if(!g)return;const k=g.dataset.k;
