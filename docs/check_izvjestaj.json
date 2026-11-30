@@ -258,5 +258,70 @@
   "provjera": "NAPOMENA (ne ruši build): član 12 navodi 1.800,0 mil, tabela str. 660 1.759,5 mil",
   "rezultat": "PROLAZI",
   "detalj": "razlika 40.5 mil EUR"
+ },
+ {
+  "provjera": "Citat na str. 525: \"1.000 eura\"",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Citat na str. 545: \"108.3% sa srednjom\"",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Citat na str. 545: \"75% sa visokom\"",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Citat na str. 529: \"1,400 eura, sa sadašnjih 1040\"",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Citat na str. 526: \"280.000 zaposlenih\"",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Citat na str. 544: \"na 0% za obavezno penzijsko\"",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Citat na str. 526: \"stope od 9%\"",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Citat na str. 526: \"5.6% na prosječnu zaradu\"",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Citat na str. 545: \"četiri puta godišnje\"",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Citat na str. 545: \"premašiti 600 eura\"",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Citat na str. 635: \"304.413.830\"",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Citat na str. 541: \"62,5% BDP-a\"",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Citat na str. 548: \"1.057,0 miliona eura\"",
+  "rezultat": "PROLAZI",
+  "detalj": ""
  }
 ]

@@ -87,6 +87,12 @@ gs=sum(float(r['iznos_do_eur']) for r in Z if r['vrsta']=='garancija'); gl=[floa
 ok('Član 11: zbir 10 garancija = limit 164.650.000', abs(gs-gl)<1, f'{gs:,.0f}')
 nd_law=[float(r['iznos_do_eur']) for r in Z if r['opis']=='nedostajuća sredstva (ukupno)'][0]
 ok('NAPOMENA (ne ruši build): član 12 navodi 1.800,0 mil, tabela str. 660 1.759,5 mil', True, f'razlika {nd_law/1e6-1759.5:.1f} mil EUR')
+# 5. citirane činjenice iz obrazloženja: tekst mora postojati na navedenoj stranici
+import subprocess, re as _re
+W=json.load(open(ROOT/'web/data.json',encoding='utf-8')) if (ROOT/'web/data.json').exists() else {}
+for f in W.get('cinjenice',[])+W.get('tekst',[]):
+    t=subprocess.run(['pdftotext','-f',str(f['str']),'-l',str(f['str']),str(pdf),'-'],capture_output=True,text=True).stdout
+    ok(f"Citat na str. {f['str']}: \"{f['dokaz']}\"", _re.sub(r'\s+',' ',f['dokaz']) in _re.sub(r'\s+',' ',t))
 json.dump(res,open(ROOT/'docs/check_izvjestaj.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
 fails=[r for r in res if r['rezultat']=='PADA']
 print(f'\n{len(res)-len(fails)}/{len(res)} provjera prolazi')

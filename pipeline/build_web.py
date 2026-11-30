@@ -1,5 +1,5 @@
 """Pravi web/data.json (agregati) i web/stavke.json (svih ~10.600 stavki) iz podaci/final."""
-import csv, json, collections, pathlib
+import csv, json, collections, pathlib, re
 R=pathlib.Path(__file__).resolve().parents[1]
 rd=lambda p: list(csv.DictReader(open(R/p,encoding='utf-8')))
 O=rd('podaci/final/opsti_dio_ekonomska.csv'); P=rd('podaci/final/posebni_dio_stavke.csv')
@@ -86,3 +86,50 @@ ek=sorted({(r['ekonomska_kod'],r['ekonomska']) for r in P}); eki={k:i for i,k in
 rows=[[pji[r['pj_kod']],pri[(r['program_kod'],r['program'])],aki[(r['aktivnost_kod'],r['aktivnost'])],eki[(r['ekonomska_kod'],r['ekonomska'])],r['funkcija_kod'],round(float(r['iznos_eur']),2),int(r['pdf_stranica'])] for r in P]
 json.dump(dict(pj=[[k,pjn[k]] for k in pjs],pr=[list(x) for x in pr],ak=[list(x) for x in ak],ek=[list(x) for x in ek],r=rows),open(R/'web/stavke.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
 print('ok')
+
+# ---- Koristi za građane: činjenice iz obrazloženja, sa stranicom i tekstom koji provjera traži u PDF-u
+CINJENICE=[
+ dict(id='min_osn',naslov='Osnovno obrazovanje',prije=600,poslije=1000,rast='+66,7%',str=525,dokaz='1.000 eura'),
+ dict(id='min_sred',naslov='Srednje obrazovanje',prije=600,poslije=1250,rast='+108,3%',str=545,dokaz='108.3% sa srednjom'),
+ dict(id='min_vis',naslov='Visoko obrazovanje',prije=800,poslije=1400,rast='+75%',str=545,dokaz='75% sa visokom'),
+ dict(id='prosj',naslov='Prosječna neto zarada',prije=1040,poslije=1400,rast='+35%',str=529,dokaz='1,400 eura, sa sadašnjih 1040'),
+]
+TEKST=[
+ dict(id='obuhvat',tekst='više od 280.000 zaposlenih obuhvaćeno Euro modelom',str=526,dokaz='280.000 zaposlenih'),
+ dict(id='pio0',tekst='doprinos za penzijsko osiguranje na teret zaposlenog: 0%',str=544,dokaz='na 0% za obavezno penzijsko'),
+ dict(id='porez9',tekst='porez na dohodak 9% do 4.200 EUR, 15% iznad',str=526,dokaz='stope od 9%'),
+ dict(id='klin',tekst='poresko opterećenje prosječne zarade oko 5,6%',str=526,dokaz='5.6% na prosječnu zaradu'),
+ dict(id='penz4',tekst='penzije se usklađuju četiri puta godišnje',str=545,dokaz='četiri puta godišnje'),
+ dict(id='penz600',tekst='prosječna penzija iznad 600 EUR od aprila 2027.',str=545,dokaz='premašiti 600 eura'),
+ dict(id='kap',tekst='kapitalni budžet 2027: 304.413.830 EUR',str=635,dokaz='304.413.830'),
+ dict(id='dug',tekst='bruto javni dug: 64,2% BDP-a krajem 2026, 62,5% krajem 2029.',str=541,dokaz='62,5% BDP-a'),
+ dict(id='komp',tekst='kompenzatorne mjere na prihodnoj strani u srednjem roku: 1.057,0 mil EUR',str=548,dokaz='1.057,0 miliona eura'),
+]
+dug=[['2026',64.2,56.1],['2027',63.2,57.7],['2028',62.7,58.7],['2029',62.5,59.6]]
+soc=[[k,next(x['naziv'] for x in O if x['ekonomska_kod']==k),round(e(k),2),op[('izdaci',k)]] for k in ['4215','4211','4214','4224','4218','4217','4213','4212','4216']]
+# vodopad izvornih prihoda 2026 -> 2027 (centralni nivo)
+def d(k): a=fk[('centralni',k)]; return round(a[2027][0]-a[2026][0],1)
+vod=[['PDV',d('7114')],['Porez na dohodak',d('7111')],['Akcize',d('7115')],['Porez na dobit',d('7112')],['Ostali porezi',round(d('7116')+d('7118'),1)],
+     ['Takse, naknade, ostalo',round(d('713')+d('714')+d('715'),1)],['Donacije',d('74')],['Doprinosi (Euro model)',d('712')]]
+# kapitalni projekti
+ka=collections.defaultdict(float); kn={}; kpg={}
+for r in kap:
+    k=(r['pj_kod'],r['aktivnost_kod']); ka[k]+=float(r['iznos_eur']); kn[k]=re.sub(r'^\(SAP \w+\)\s*','',re.sub(r'\)(?=\S)',') ',r['aktivnost'])); kpg.setdefault(k,int(r['pdf_stranica']))
+kp=[[kn[k],pjn[k[0]],round(v/1e6,2),kpg[k]] for k,v in sorted(ka.items(),key=lambda x:-x[1])[:10]]
+# portfelj kredita po sektoru
+def sektor(t):
+    t=t.lower()
+    for s,ks in [('Saobraćaj',['put','autoput','dionic','pruge','željezn','saobraćajn','lučk','transport','obilaznic']),('Zdravstvo',['klinič','zdravst','bolnic']),
+                 ('Voda i komunalno',['vod','otpad','deponij','komunaln']),('Bezbjednost i odbrana',['odbran','vojsk','helikopter','vojn','unutrašnjih','sprovođenje zakona','skener','krivičn','letjelic']),
+                 ('Obrazovanje i djeca',['obrazov','predškol']),('Stanovanje i kultura',['stamben','muzej']),('Digitalno',['data centr','internet','tax','nekretnin','mapiranj'])]:
+        if any(k in t for k in ks): return s
+    return 'Ostalo'
+sek=collections.defaultdict(lambda:[0,0.0])
+for l in loans: s=sektor(l[1]); sek[s][0]+=1; sek[s][1]+=l[3]
+D2=json.load(open(R/'web/data.json',encoding='utf-8'))
+D2.update(cinjenice=CINJENICE,tekst=TEKST,dug=dug,dug_str=541,soc=soc,vod=vod,vod_od=fk[('centralni','Izvorni prihodi')][2026][0],vod_do=fk[('centralni','Izvorni prihodi')][2027][0],
+          kp=kp,sektori=sorted([[k,v[0],round(v[1],2)] for k,v in sek.items()],key=lambda x:-x[2]),
+          makro2=dict(nezap={k:v for k,v in mk[('%','Stopa nezaposlenosti')].items()},sdi={k:v for k,v in mk[('%','Neto SDI % BDP')].items()}))
+for l in D2['loans']: l.append(sektor(l[1]))
+json.dump(D2,open(R/'web/data.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
+print('koristi ok', D2['sektori'], sum(x[1] for x in vod), D2['vod_od'], D2['vod_do'])

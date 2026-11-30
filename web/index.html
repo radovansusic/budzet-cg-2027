@@ -4,123 +4,158 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Budžet Crne Gore 2027</title>
-<meta name="description" content="Predlog budžeta Crne Gore za 2027: svaka brojka sa stranicom zvaničnog dokumenta. Otvoreni podaci i provjere.">
+<meta property="og:title" content="Budžet Crne Gore 2027 - šta donosi građanima">
+<meta property="og:description" content="Plata, penzija, porodica i razvoj u Predlogu budžeta za 2027. Svaka brojka sa stranicom zvaničnog dokumenta. Schule, osnovano 2015.">
+<meta property="og:image" content="og.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Predlog budžeta Crne Gore za 2027: koristi za građane, finansiranje i fiskalni okvir. Otvoreni podaci, svaka brojka sa stranicom dokumenta.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: državni bilten sa grafičkog deska - hladno, precizno, svaka brojka sa stranicom.
-   IDEA: knjiga glavna države - tok novca od izvora do namjene, sa marginom "str. N" kao u reviziji.
-   PICTURE: veliki tok (Sankey) 5,03 mlrd EUR: lijevo odakle, desno kuda; pozajmljeno obojeno bordo.
-   COLOUR and TYPE: bijelo + bordo #630D3D (zaduženje, dug), čelično plava #1F5F7A (prihodi), mastilo; Source Serif 4 naslovi, Inter brojevi.
-   LAYOUT: nalaz kao naslov, ključne brojke i tok u prvom ekranu; zatim pravilo 3%, zid otplate, promjene, ko troši, opklada, zaduženja, lupa, pretraga, provjere. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141012);--ink:light-dark(#17161a,#ece7e4);--mut:light-dark(#5d5a60,#a9a2a0);--line:light-dark(#e3dfdc,#2d2629);
---bor:light-dark(#630D3D,#d0628f);--bor2:light-dark(#f4e7ec,#2a1820);--stl:light-dark(#1F5F7A,#6fb3cf);--stl2:light-dark(#e6f0f4,#152229);--pan:light-dark(#f7f5f3,#1b1618)}
+/* VOICE: savjetnički izvještaj za javnost - smiren, siguran, od jedne poruke ka razlaganju; svaka brojka sa stranicom.
+   IDEA: piramida poruke - jedna rečenica, tri stuba, pa razlaganje svakog stuba do stavke budžeta.
+   PICTURE: "prije i poslije" plata po obrazovanju, zlatne tačke na bordo polju; zatim vodopad prihoda i tok novca.
+   COLOUR and TYPE: Schule bordo #630D3D kao polje, slonovača i patinirano zlato #B08D3F, čelična plava za prihode; Source Serif 4 + Inter.
+   LAYOUT: poruka i slika u prvom ekranu; tri stuba; plata, penzija i porodica, razvoj, finansiranje, fiskalni okvir, pretpostavke, jedinice, pretraga, provjere. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141012);--ink:light-dark(#17161a,#ece7e4);--mut:light-dark(#5d5a60,#a9a2a0);--line:light-dark(#e6e1de,#2d2629);
+--bor:light-dark(#630D3D,#d0628f);--gold:light-dark(#9a7a33,#d8b15e);--stl:light-dark(#1F5F7A,#6fb3cf);--pan:light-dark(#f7f5f3,#1b1618)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
 .band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
 .fig{position:relative;min-height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
-pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px}
 h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:700;line-height:1.05;text-wrap:balance;margin:0 0 12px}
-h1{font-size:clamp(32px,4.6vw,52px)}h2{font-size:clamp(26px,3vw,36px)}h3{font-size:17px;margin:0 0 6px}
+h1{font-size:clamp(32px,4.8vw,52px)}h2{font-size:clamp(26px,3vw,36px)}h3{font-size:17px;margin:0 0 6px}
 p{max-width:70ch;margin:0 0 12px}.mut{color:var(--mut)}.sm{font-size:13px}
 a{color:var(--stl)}a.pg{font-size:13px;color:var(--mut);text-decoration:none;border-bottom:1px dotted var(--mut);white-space:nowrap}a.pg:hover{color:var(--bor)}
 nav.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav .scroll{display:flex;gap:18px;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto;white-space:nowrap}
 nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;font-weight:500}nav a:hover{color:var(--bor)}
-.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,44px);align-items:start}
-.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 22px;margin-top:20px}
-.kpi b{display:block;font-size:clamp(26px,3vw,36px);font-weight:700;line-height:1.1;white-space:nowrap}
-.kpi span{font-size:14px;color:var(--mut)}.kpi.d b{color:var(--bor)}
-.flow{min-height:520px}
-.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
-.bandc{background:var(--pan)}.bandb{background:var(--bor);color:#fff}.bandb .mut,.bandb a.pg{color:#f1d9e3}
-.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 6.5em;gap:10px;align-items:center;padding:5px 0;border-bottom:1px solid var(--line);font-size:14px}
-.row .v{text-align:right;white-space:nowrap;font-weight:600}.row .v span{white-space:normal;display:inline-block}.row.loan{grid-template-columns:minmax(0,24em) minmax(0,1fr) 8.5em}.row.wide{grid-template-columns:minmax(0,15em) minmax(0,1fr) 9.5em}.bar{height:14px;background:var(--stl);border-radius:2px}.bar.d{background:var(--bor)}
-.dv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);}.dv .n{display:flex;justify-content:flex-end}.dv .bar{height:14px}
+.lux{--bg:#4a0a2c;--ink:#f6f1e9;--mut:#dcc9d1;--stl:#9cc8da;--bor:#d8b15e;--gold:#e4c27a;--line:rgba(246,241,233,.18);background:radial-gradient(120% 90% at 85% 10%,#7a1450 0%,#5a0c36 45%,#3c0723 100%);color:var(--ink)}
+.lux h1,.lux h2{color:#fbf7f0}.lux a.pg{color:#e8d9df;border-color:#c9a9b6}.lux a{color:#e4c27a}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:14px;margin:0 0 14px}.eyebrow:after{content:"";flex:1;max-width:220px;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,3vw,48px);align-items:center}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 22px;margin-top:26px;border-top:1px solid rgba(216,177,94,.45);padding-top:18px}
+.kpi b{display:block;font-size:clamp(24px,2.6vw,32px);font-weight:700;line-height:1.1;white-space:nowrap;color:#fbf7f0}.kpi b.g{color:#e4c27a}.kpi span{font-size:14px;color:var(--mut)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,48px)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px)}
+.pill{border-top:2px solid var(--gold);padding-top:14px}.pill .n{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(34px,4vw,48px);font-weight:700;line-height:1;color:var(--bor)}
+.pill a.go{display:inline-block;margin-top:6px;font-weight:600;text-decoration:none;color:var(--bor)}
+.bandc{background:var(--pan)}hr.fine{height:1px;background:linear-gradient(90deg,transparent,#b08d3f,transparent);border:0;margin:0}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 7em;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line);font-size:14px}
+.row .v{text-align:right;white-space:nowrap;font-weight:600}.row .v span{white-space:normal;display:inline-block}
+.row.c{grid-template-columns:3.5em minmax(0,1fr) 5.5em}.row.wide{grid-template-columns:minmax(0,22em) minmax(0,1fr) 8.5em}
+.bar{height:14px;background:var(--stl);border-radius:2px}.bar.b{background:var(--bor)}.bar.g{background:var(--gold)}
+.tree{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1.3fr);align-items:center;gap:0}
+.tree .root{border:1px solid var(--line);background:var(--bg);padding:16px;border-radius:8px}.tree .root b{display:block;font-size:26px;white-space:nowrap;color:var(--bor);font-family:"Source Serif 4",Georgia,serif}
+.tree .br{align-self:stretch;border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);border-left:2px solid var(--gold);margin:44px 0 44px 12px}
+.tree .leaves{display:grid;gap:10px}.tree .leaf{border:1px solid var(--line);background:var(--bg);padding:12px 14px;border-radius:8px}.tree .leaf b{color:var(--bor)}
 button,select,input{font:16px Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:8px 12px}
-button{cursor:pointer;font-weight:600}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--stl);outline-offset:2px}
+button{cursor:pointer;font-weight:600}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible,.pjrow:focus-visible{outline:3px solid var(--stl);outline-offset:2px}
 .pjrow{cursor:pointer}.pjrow:hover{background:var(--pan)}.sub{padding:4px 0 10px 1em;font-size:13px;color:var(--mut)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
-.card{border-top:3px solid var(--bor);padding:12px 0}.card b.big{font-size:26px;display:block}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}.card{border-top:1px solid var(--gold);padding:12px 0}.card b.big{font-size:24px;display:block}
 table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:13px;color:var(--mut);font-weight:600}td.num,th.num{text-align:right;white-space:nowrap}
 .ctl{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.ctl input{flex:1 1 260px}.ctl select{flex:1 1 220px;max-width:100%}
 .tot{font-size:15px;margin:6px 0 10px}.pass{color:var(--stl);font-weight:700}.fail{color:var(--bor);font-weight:700}
 .legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--mut);margin:8px 0}.legend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
 details summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
-footer{border-top:1px solid var(--line)}
-@media(max-width:900px){.hero,.grid2{grid-template-columns:minmax(0,1fr)}.flow{min-height:460px}}
-@media(max-width:600px){.row,.row.loan{grid-template-columns:minmax(0,24em) minmax(0,1fr) 8.5em}.row.wide{grid-template-columns:minmax(0,1fr) 7.5em}.row .bw{grid-column:1/-1;order:3}.kpis{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+footer .mark{font-family:"Source Serif 4",Georgia,serif;font-size:28px;font-weight:700;color:#fbf7f0;margin:0 0 4px}footer .mark span{color:#e4c27a;font-weight:500;font-size:17px;margin-left:10px}
+@media(max-width:900px){.hero,.grid2,.grid3{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.row,.row.c{grid-template-columns:3.5em minmax(0,1fr) 5.5em}.row.wide{grid-template-columns:minmax(0,1fr) 7.5em}.row .bw{grid-column:1/-1;order:3}.tree{grid-template-columns:minmax(0,1fr)}.tree .br{display:none}.tree .leaves{margin-top:10px}
 table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
 @media(prefers-reduced-motion:no-preference){.grow{transition:width .6s ease}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head>
 <body>
-<nav class="top" aria-label="Sekcije"><div class="scroll"><a href="#tok">Tok novca</a><a href="#pravilo">Pravilo 3%</a><a href="#otplata">Zid otplate</a><a href="#promjene">Šta se mijenja</a><a href="#ko">Ko troši</a><a href="#rast">Pretpostavke</a><a href="#krediti">Zaduženja</a><a href="#lupa">Lupa</a><a href="#pretraga">Pretraga stavki</a><a href="#provjere">Provjere</a><a href="#metod">Metodologija</a></div></nav>
+<nav class="top" aria-label="Sekcije"><div class="scroll"><a href="#poruka">Poruka</a><a href="#plata">Plata</a><a href="#penzija">Penzija i porodica</a><a href="#razvoj">Razvoj</a><a href="#finansiranje">Finansiranje</a><a href="#tok">Kuda ide novac</a><a href="#okvir">Fiskalni okvir</a><a href="#ko">Ko troši</a><a href="#pretraga">Pretraga</a><a href="#provjere">Provjere</a><a href="#metod">Metodologija</a></div></nav>
 
-<section class="band" id="tok"><div class="wrap hero">
- <div>
-  <p class="mut sm">Predlog zakona o budžetu Crne Gore za 2027. godinu · Vlada, dostavljeno Skupštini 30.11.2026.</p>
-  <h1>Svaki treći euro budžeta za 2027. dolazi iz novih kredita ili sa depozita države</h1>
-  <p>Od 5,03 mlrd EUR koliko budžet iznosi, 1,74 mlrd nije prihod nego pozajmica i trošenje ušteđevine. Najveći dio te sume ide na otplatu starih dugova koji dospijevaju 2027.</p>
-  <div class="kpis" id="kpis"></div>
+<section class="band lux" id="poruka"><div class="wrap">
+ <div class="hero">
+  <div><p class="eyebrow">Budžet Crne Gore 2027 · otvoreni podaci</p>
+   <h1>Budžet za 2027. stavlja platu i penziju u centar</h1>
+   <p>Minimalna neto zarada raste na 1.000, 1.250 ili 1.400 EUR, zavisno od obrazovanja, a prosječna na 1.400 EUR. Doprinos za penziju više ne ide na teret zaposlenog, a penzije se usklađuju četiri puta godišnje.</p>
+   <p class="mut sm">Predlog zakona o budžetu, dostavljen Skupštini 30.11.2026. Svaka brojka vodi na stranicu dokumenta.</p></div>
+  <div><div class="fig" id="dumb" style="min-height:330px" role="img" aria-label="Neto zarada prije i poslije Euro modela"></div>
+   <div class="legend"><span><i style="background:#dcc9d1"></i>danas</span><span><i style="background:#e4c27a"></i>2027, Euro model</span></div></div>
  </div>
- <div><div class="fig flow" id="sankey" role="img" aria-label="Tok novca u budžetu 2027: izvori lijevo, namjene desno"></div>
-  <div class="legend"><span><i style="background:var(--stl)"></i>prihodi i donacije</span><span><i style="background:var(--bor)"></i>krediti i depoziti</span></div></div>
+ <div class="kpis" id="kpis"></div>
 </div></section>
 
-<section class="band bandc" id="pravilo"><div class="wrap grid2">
- <div><h2>Deficit 2027. skoro dvostruko premašuje zakonsku granicu</h2>
-  <p>Centralni budžet planira deficit od 5,4% BDP-a, a cijela država, sa opštinama, 5,9%. Granica je 3% i odnosi se na opšti nivo države. Prema projekcijama iz istog dokumenta, ni 2028. ni 2029. deficit se ne vraća ispod 3%.</p>
-  <p class="mut sm">Imenilac: nominalni BDP iz Predloga, 9.993,7 mil EUR za 2027. <span id="bdpRef"></span></p></div>
- <div><div class="fig" id="defchart" style="min-height:320px" role="img" aria-label="Deficit u procentima BDP-a 2026-2029"></div>
-  <div class="legend"><span><i style="background:var(--bor)"></i>opšti nivo države</span><span><i style="background:var(--stl)"></i>centralni budžet</span><span><i style="background:var(--mut)"></i>granica 3%</span></div></div>
+<section class="band" id="stubovi"><div class="wrap">
+ <h2>Tri stuba budžeta</h2>
+ <p>Rad, socijalna sigurnost i razvoj nose budžet. Ispod je svaki stub razložen do stavke.</p>
+ <div class="grid3" id="pillars" style="margin-top:18px"></div>
 </div></section>
 
-<section class="band" id="otplata"><div class="wrap grid2">
- <div><h2>Zid otplate: 2027. dospijeva tri puta više duga nego 2026.</h2>
-  <p>Otplata glavnice raste sa 393 mil EUR na 1,19 mlrd. Zajedno sa deficitom to daje 1,76 mlrd EUR nedostajućih sredstava po tabeli projekcija. Član 12 zakona tu sumu zaokružuje na 1,8 mlrd i ovlašćuje zaduženje do 1,4 mlrd plus do 500 mil za refinansiranje i rezervu za 2028-2029.</p>
-  <p id="zidRef" class="mut sm"></p></div>
- <div id="zid"></div>
+<hr class="fine"><section class="band bandc" id="plata"><div class="wrap grid2">
+ <div><h2>Plata: tri poluge do veće neto zarade</h2>
+  <p>Rast neto zarade ne dolazi samo iz više minimalne zarade. Dio daje država: kad doprinos za penziju na teret zaposlenog padne na nulu, a porez na dohodak na 9%, isti bruto iznos donosi veću platu na ruke.</p>
+  <p id="plataTxt"></p></div>
+ <div class="tree" id="tree"></div>
 </div></section>
 
-<section class="band bandc" id="promjene"><div class="wrap">
- <h2>Šta se mijenja od rebalansa 2026. do predloga 2027.</h2>
- <p>Doprinosi za penzijsko osiguranje praktično nestaju iz budžeta (Euro model), a prazninu treba da popuni PDV, planiran 26% više. Penzije i plate rastu zajedno za preko 300 mil EUR. Iznosi u mil EUR, centralni nivo.</p>
- <div id="chg" style="margin-top:14px"></div>
+<section class="band" id="penzija"><div class="wrap grid2">
+ <div><h2>Penzije: plus 165 mil EUR u jednoj godini</h2>
+  <p>Izdaci za penzije rastu sa 831,2 mil EUR u 2026. na 996,2 mil u 2027, skoro 20%. Penzije se usklađuju četiri puta godišnje umjesto tri, a prosječna penzija bi od aprila 2027. prešla 600 EUR.</p>
+  <div id="penz"></div></div>
+ <div><h2>Porodica i socijalna zaštita</h2>
+  <p>Prava iz socijalne zaštite u 2027, u mil EUR.</p>
+  <div id="soc"></div></div>
+</div></section>
+
+<hr class="fine"><section class="band bandc" id="razvoj"><div class="wrap">
+ <h2>Razvoj: 304 mil EUR kapitalnog budžeta i portfelj projekata od 4,23 mlrd</h2>
+ <p id="razLead"></p>
+ <div class="grid2" style="margin-top:12px">
+  <div><h3>Najveći kapitalni projekti 2027.</h3><div id="kp"></div></div>
+  <div><h3>Odobreni portfelj kredita po oblasti</h3><div id="sek"></div>
+   <details style="margin-top:10px"><summary>Svih 37 projekata</summary><div id="loans"></div></details>
+   <details><summary>Garancije države: 10 aranžmana, do 164,65 mil EUR</summary><div id="gar"></div></details></div>
+ </div>
+</div></section>
+
+<section class="band" id="finansiranje"><div class="wrap grid2">
+ <div><h2>Kako se plaća: porezi na potrošnju zamjenjuju doprinose</h2>
+  <p>Iz izvornih prihoda centralnog nivoa izlazi 398 mil EUR doprinosa: ti novci ostaju zaposlenima. Rast PDV-a, poreza na dohodak, akciza i poreza na dobit nadoknađuje taj iznos, pa izvorni prihodi ipak rastu za 167 mil EUR.</p>
+  <p id="kompTxt" class="mut sm"></p></div>
+ <div><div class="fig" id="wf" style="min-height:380px" role="img" aria-label="Vodopad izvornih prihoda 2026-2027"></div></div>
+</div></section>
+
+<section class="band lux" id="tok"><div class="wrap">
+ <div><h2>Kuda ide novac: 5,03 mlrd EUR na jednom crtežu</h2>
+  <p>Lijevo izvori, desno namjene. Budžet za 2027. uključuje i refinansiranje duga koji dospijeva, pa dio izvora čine novi krediti i depoziti države.</p>
+  <div class="legend"><span><i style="background:#9cc8da"></i>prihodi i donacije</span><span><i style="background:#d8b15e"></i>krediti i depoziti</span></div></div>
+ <div style="margin-top:14px"><div class="fig" id="sankey" style="min-height:540px" role="img" aria-label="Tok novca u budžetu 2027"></div></div>
+</div></section>
+
+<section class="band" id="okvir"><div class="wrap">
+ <h2>Fiskalni okvir: deficit opada posle 2027, bruto dug pada ispod 63% BDP-a</h2>
+ <p>Prva godina reforme nosi najveći deficit: 5,4% BDP-a na centralnom i 5,9% na opštem nivou države, iznad granice od 3%. Projekcije iz istog dokumenta ga spuštaju svake godine, a bruto javni dug pada sa 64,2% na 62,5% BDP-a do 2029. U 2027. dospijeva 1,19 mlrd EUR ranijeg duga, pa je ukupna potreba za finansiranjem 1,76 mlrd.</p>
+ <div class="grid3" style="margin-top:14px">
+  <div><h3>Deficit, % BDP-a</h3><div class="fig" id="defc" style="min-height:260px"></div><div class="legend"><span><i style="background:var(--bor)"></i>opšti nivo</span><span><i style="background:var(--stl)"></i>centralni</span></div></div>
+  <div><h3>Javni dug, % BDP-a</h3><div class="fig" id="dugc" style="min-height:260px"></div><div class="legend"><span><i style="background:var(--bor)"></i>bruto</span><span><i style="background:var(--stl)"></i>neto</span></div></div>
+  <div><h3>Otplata glavnice, mil EUR</h3><div id="zid"></div></div>
+ </div>
+ <p class="mut sm" id="okvirRef"></p>
+</div></section>
+
+<section class="band lux" id="rast"><div class="wrap grid2">
+ <div><h2>Pretpostavke: rast, zaposlenost, investicije</h2>
+  <p>Ministarstvo finansija projektuje realni rast od 6,1% u 2027, pad nezaposlenosti sa 8,5% na 7,0% do 2029. i rast stranih direktnih investicija sa 6,0% na 9,7% BDP-a. Viša zarada i potrošnja pune budžet kroz PDV.</p>
+  <p class="mut sm" id="makRef"></p></div>
+ <div id="macro"></div>
 </div></section>
 
 <section class="band" id="ko"><div class="wrap">
  <h2>Ko troši: 102 potrošačke jedinice</h2>
- <p>Ministarstvo finansija vodi 1,59 mlrd, ali gotovo sve je servis duga: 1,19 mlrd otplata i 229 mil kamata. Kliknite jedinicu za njene najveće programe.</p>
- <div id="pjs" style="margin-top:12px"></div>
- <button id="pjMore" type="button" style="margin-top:12px">Prikaži sve jedinice</button>
+ <p>Ministarstvo finansija vodi 1,59 mlrd, gotovo sve za servis duga. Kliknite jedinicu za njene najveće programe.</p>
+ <div id="pjs" style="margin-top:12px"></div><button id="pjMore" type="button" style="margin-top:12px">Prikaži svih 102</button>
+ <h3 style="margin-top:34px">Operativni troškovi države</h3><p class="mut sm" id="maliTxt"></p><div class="cards" id="cards"></div>
 </div></section>
 
-<section class="band bandb" id="rast"><div class="wrap grid2">
- <div><h2>Opklada na rast</h2>
-  <p>Budžet stoji na pretpostavci da 2027. donosi realni rast od 6,1%, inflaciju 7,6% i bruto plate više za 20%. Nominalni BDP bi tako porastao 12,3%, što sam po sebi spušta deficit izražen u % BDP-a. Ako rast izostane, isti deficit u eurima postaje veći procenat.</p>
-  <p class="mut sm">Izvor: Tabela 1, Makroekonomske projekcije, <span id="makRef"></span></p></div>
- <div id="macro"></div>
-</div></section>
-
-<section class="band" id="krediti"><div class="wrap">
- <h2>Ovlašćenja za zaduživanje: 4,23 mlrd EUR za 37 projekata</h2>
- <p id="kredLead"></p>
- <div class="legend"><span><i style="background:var(--stl)"></i>kreditor poznat</span><span><i style="background:var(--bor)"></i>kreditor će se utvrditi tokom godine</span></div>
- <div id="loans"></div>
- <details style="margin-top:12px"><summary>Garancije države: do 164,65 mil EUR za 10 aranžmana</summary><div id="gar"></div></details>
-</div></section>
-
-<section class="band bandc" id="lupa"><div class="wrap">
- <h2>Pod lupom: stavke koje se lako previde</h2>
- <p>Zbirovi po ekonomskoj klasifikaciji, sa najvećim korisnicima. <span id="maliTxt"></span></p>
- <div class="cards" id="cards"></div>
-</div></section>
-
-<section class="band" id="pretraga"><div class="wrap">
- <h2>Pretraga svih stavki budžeta</h2>
- <p>Svaki red je jedna stavka posebnog dijela: jedinica, aktivnost, ekonomska klasifikacija, iznos i stranica PDF-a na kojoj se nalazi.</p>
- <div class="ctl"><input id="q" type="search" placeholder="Pretraži: npr. softver, Bar-Boljare, Ministarstvo zdravlja" aria-label="Pretraga">
+<section class="band bandc" id="pretraga"><div class="wrap">
+ <h2>Pretraga svih 10.600 stavki</h2>
+ <p>Jedinica, aktivnost, ekonomska klasifikacija, iznos i stranica PDF-a.</p>
+ <div class="ctl"><input id="q" type="search" placeholder="Npr. dječiji dodaci, Bar-Boljare, vrtić" aria-label="Pretraga">
   <select id="fpj" aria-label="Potrošačka jedinica"><option value="">Sve potrošačke jedinice</option></select>
   <select id="fek" aria-label="Ekonomska klasifikacija"><option value="">Sve ekonomske stavke</option></select></div>
  <div class="tot" id="tot">Učitavam stavke…</div>
@@ -128,147 +163,128 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
  <div class="ctl"><button id="prev" type="button">Prethodnih 50</button><button id="next" type="button">Sljedećih 50</button></div>
 </div></section>
 
-<section class="band bandc" id="provjere"><div class="wrap grid2">
- <div><h2>Provjereno mašinski, prije objave</h2>
-  <p id="chkLead"></p>
-  <p class="mut sm">Provjere se ponovo pokreću na svaku izmjenu podataka u repozitorijumu. Ako jedna padne, objava staje.</p></div>
+<section class="band" id="provjere"><div class="wrap grid2">
+ <div><h2>Provjereno prije objave</h2><p id="chkLead"></p><p class="mut sm">Provjere se pokreću na svaku izmjenu podataka. Ako jedna padne, objava staje.</p></div>
  <details><summary>Sve provjere</summary><div id="chk"></div></details>
 </div></section>
 
-<section class="band" id="metod"><div class="wrap grid2">
+<section class="band bandc" id="metod"><div class="wrap grid2">
  <div><h2>Metodologija</h2>
-  <p>Izvor je jedan dokument: PDF od 1.805 stranica sa portala Skupštine Crne Gore, preuzet 30.11.2026. Kontrolni zbir SHA-256 je u repozitorijumu, pa svako može provjeriti da radimo nad istim fajlom.</p>
-  <p>Tabele sa tekstualnim slojem izvučene su dva puta, alatima pdftotext i pdfplumber, i prihvaćene tek kad se zbirovi slože. Tri tabele fiskalnih projekcija su u dokumentu slike: prepisane su ručno, uz OCR kao pomoćni sloj, i provjerene identitetima (prihodi minus izdaci jednako deficit) i poređenjem sa tekstom zakona.</p>
-  <p>Ograničenja: sedam stavki u izvoru nema šifru funkcije; 1.724 stavke su tehnički iznosi od 1 do 2 EUR; zaokruživanja u dokumentu daju razlike do nekoliko centi po jedinici.</p></div>
- <div><h2>Preuzimanje</h2>
-  <p>Svi podaci su CSV, licenca CC BY 4.0. Kod je MIT.</p>
-  <ul id="dl"></ul>
-  <p class="mut sm" id="hash" style="overflow-wrap:anywhere"></p></div>
+  <p>Izvor je jedan dokument: PDF od 1.805 stranica sa portala Skupštine Crne Gore, preuzet 30.11.2026, sa kontrolnim zbirom SHA-256 u repozitorijumu.</p>
+  <p>Tabele su izvučene dva puta, alatima pdftotext i pdfplumber, i prihvaćene tek kad se zbirovi slože. Tri tabele fiskalnih projekcija su u dokumentu slike: prepisane su ručno i provjerene računskim identitetima i tekstom zakona. Navodi iz obrazloženja mašinski se traže na navedenoj stranici.</p>
+  <p>Ograničenja: sedam stavki u izvoru nema šifru funkcije; 1.724 stavke su tehnički iznosi od 1 do 2 EUR; zaokruživanja daju razlike do nekoliko centi.</p></div>
+ <div><h2>Preuzimanje</h2><p>Podaci CSV, licenca CC BY 4.0. Kod MIT.</p><ul id="dl"></ul><p class="mut sm" id="hash" style="overflow-wrap:anywhere"></p></div>
 </div></section>
 
-<footer class="band"><div class="wrap"><p class="sm mut">Schule je konsultantska kuća sa dvije decenije rada s lokalnim kompanijama. Analiza je nezavisna i zasnovana isključivo na zvaničnom dokumentu. Uočili ste grešku? Prijavite je na GitHub-u kroz Issues, uz broj stranice.</p></div></footer>
+<footer class="band lux"><div class="wrap"><p class="mark">Schule<span>osnovano 2015.</span></p><p>Konsultantska kuća iz Podgorice · <a href="https://schule.co.me">schule.co.me</a> · office@schule.co.me</p><p class="sm mut">Analiza zasnovana isključivo na zvaničnom dokumentu. Uočili ste grešku? Prijavite je na GitHub-u kroz Issues, uz broj stranice.</p></div></footer>
 
 <script>
 {
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const f1=x=>x.toLocaleString('sr-Latn-ME',{minimumFractionDigits:1,maximumFractionDigits:1});
-const f2=x=>x.toLocaleString('sr-Latn-ME',{minimumFractionDigits:2,maximumFractionDigits:2});
-const f0=x=>x.toLocaleString('sr-Latn-ME',{maximumFractionDigits:0});
-let D, URL0;
-const pg=p=>`<a class="pg" href="${URL0}#page=${p}" target="_blank" rel="noopener">str. ${p}</a>`;
-const css=v=>getComputedStyle(document.body).getPropertyValue(v).trim();
-function obs(el,fn){const r=new ResizeObserver(fn);r.observe(el);return r}
+const loc='sr-Latn-ME',f1=x=>x.toLocaleString(loc,{minimumFractionDigits:1,maximumFractionDigits:1}),f2=x=>x.toLocaleString(loc,{minimumFractionDigits:2,maximumFractionDigits:2}),f0=x=>x.toLocaleString(loc,{maximumFractionDigits:0});
+let D,URL0;const pg=p=>`<a class="pg" href="${URL0}#page=${p}" target="_blank" rel="noopener">str. ${p}</a>`;
+const css=(v,el)=>getComputedStyle(el||document.body).getPropertyValue(v).trim();
+const NS='http://www.w3.org/2000/svg',svgIn=el=>{let s=el.querySelector('svg');if(!s){s=document.createElementNS(NS,'svg');el.appendChild(s)}return s};
+const draws=[];function obs(el,fn){draws.push(fn);new ResizeObserver(fn).observe(el)}
+const T=id=>D.tekst.find(x=>x.id==id);
 
-function kpis(){
- const k=[['5,4%','deficit centralnog budžeta, % BDP-a',660,1],['5,9%','deficit opšteg nivoa države; granica 3%',662,1],['1,76 mlrd','nedostajuća sredstva (član 12: do 1,8 mlrd)',660,1],['1,19 mlrd','otplata glavnice duga u 2027.',6,1],['4,23 mlrd','ovlašćenje za projektne kredite',12,0],['10.600','stavki izvučeno i provjereno',18,0]];
- $('#kpis').innerHTML=k.map(x=>`<div class="kpi ${x[3]?'d':''}"><b>${x[0]}</b><span>${x[1]} · ${pg(x[2])}</span></div>`).join('');
-}
+function dumb(){const el=$('#dumb'),s=svgIn(el),W=el.clientWidth,H=el.clientHeight;if(!W)return;const n=W<480,rows=D.cinjenice;
+ const lx=n?14:170,rx=W-(n?28:96),mn=400,mx=1500,X=v=>lx+(v-mn)/(mx-mn)*(rx-lx),rh=(H-34)/rows.length;let o='';
+ [500,1000,1500].forEach(v=>o+=`<line x1="${X(v)}" x2="${X(v)}" y1="4" y2="${H-26}" stroke="rgba(246,241,233,.14)"/><text x="${X(v)}" y="${H-8}" font-size="11" text-anchor="${v==1500?'end':'middle'}" fill="#dcc9d1">${f0(v)} €</text>`);
+ rows.forEach((r,i)=>{const y=i*rh+rh*(n?.72:.5)+4;
+  o+=n?`<text x="${lx-8}" y="${y-34}" font-size="12" fill="#f6f1e9" font-weight="600">${esc(r.naslov)} <tspan fill="#e4c27a">${r.rast}</tspan></text>`:`<text x="${lx-12}" y="${y+4}" font-size="13" text-anchor="end" fill="#f6f1e9" font-weight="600">${esc(r.naslov)}</text>`;
+  o+=`<line x1="${X(r.prije)}" x2="${X(r.poslije)}" y1="${y}" y2="${y}" stroke="#e4c27a" stroke-width="3" opacity=".7"/><circle cx="${X(r.prije)}" cy="${y}" r="6" fill="#dcc9d1"/><circle cx="${X(r.poslije)}" cy="${y}" r="8" fill="#e4c27a"/>`;
+  o+=`<text x="${X(r.prije)}" y="${y-12}" font-size="12" text-anchor="middle" fill="#dcc9d1">${f0(r.prije)}</text><text x="${X(r.poslije)}" y="${y-14}" font-size="14" font-weight="700" text-anchor="middle" fill="#fbf7f0">${f0(r.poslije)}</text>`;
+  if(!n)o+=`<text x="${rx+14}" y="${y+5}" font-size="15" font-weight="700" fill="#e4c27a">${r.rast}</text>`});
+ s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=o}
+
+function kpis(){const k=[[T('obuhvat'),'280.000+','zaposlenih obuhvaćeno',1],[T('pio0'),'0%','doprinos za penziju na teret radnika',1],[T('klin'),'5,6%','poresko opterećenje prosječne plate',0],
+ [T('penz600'),'600+ €','prosječna penzija od aprila 2027.',1],[{str:5},'996 mil €','za penzije u 2027.',0],[{str:635},'304 mil €','kapitalni budžet',0]];
+ $('#kpis').innerHTML=k.map(x=>`<div class="kpi"><b class="${x[3]?'g':''}">${x[1]}</b><span>${x[2]} · ${pg(x[0].str)}</span></div>`).join('')}
+
+function pillars(){const p=[['Rad','1.400 €','prosječna neto zarada, sa 1.040 €',529,'#plata'],['Penzija i porodica','+165 mil €','za penzije, uz četiri usklađivanja godišnje',660,'#penzija'],['Razvoj','304 mil €','kapitalni budžet 2027, uz portfelj od 4,23 mlrd',635,'#razvoj']];
+ $('#pillars').innerHTML=p.map(x=>`<div class="pill"><h3>${x[0]}</h3><div class="n">${x[1]}</div><p class="sm">${x[2]} · ${pg(x[3])}</p><a class="go" href="${x[4]}">Razlaganje →</a></div>`).join('')}
+
+function tree(){const L=[['Viša minimalna zarada','1.000, 1.250 ili 1.400 € po nivou obrazovanja',525],['Bez doprinosa za penziju','na teret zaposlenog: 0%; razliku pokriva budžet',544],['Niži porez na dohodak','9% do 4.200 €, 15% iznad toga',526]];
+ $('#tree').innerHTML=`<div class="root"><span class="sm mut">Prosječna neto zarada</span><b>1.040 → 1.400 €</b><span class="sm">+35% · ${pg(529)}</span></div><div class="br"></div><div class="leaves">${L.map(l=>`<div class="leaf"><b>${l[0]}</b><br><span class="sm">${l[1]} · ${pg(l[2])}</span></div>`).join('')}</div>`;
+ $('#plataTxt').innerHTML=`Reforma obuhvata više od 280.000 zaposlenih u privatnom i javnom sektoru ${pg(526)}. Prema obrazloženju, poresko opterećenje prosječne zarade spušta se na oko 5,6% ${pg(526)}.`}
+
+function bars(el,rows,cls,mxv,unit='',rc=''){const mx=mxv||Math.max(...rows.map(r=>r[1]));el.innerHTML=rows.map(r=>`<div class="row ${rc}"><div>${esc(r[0])}</div><div class="bw"><div class="bar grow ${cls}" style="width:${Math.max(.5,r[1]/mx*100)}%"></div></div><div class="v">${f1(r[1])}${unit} ${r[2]?pg(r[2]):''}</div></div>`).join('')}
+
+function line(el,yrs,ser,mn,mx,ref,unit){const s=svgIn(el),W=el.clientWidth,H=el.clientHeight;if(!W)return;const pl=36,pr=14,pt=18,pb=26,X=i=>pl+i*(W-pl-pr)/(yrs.length-1),Y=v=>pt+(mx-v)/(mx-mn)*(H-pt-pb);
+ const line=css('--line'),mut=css('--mut'),ink=css('--ink');let o='';const st=(mx-mn)/4;
+ for(let v=mn;v<=mx+1e-9;v+=st)o+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="${line}"/><text x="${pl-6}" y="${Y(v)+4}" font-size="11" text-anchor="end" fill="${mut}">${f0(v)}${unit}</text>`;
+ if(ref!=null)o+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(ref[0])}" y2="${Y(ref[0])}" stroke="${mut}" stroke-width="1.5" stroke-dasharray="5 4"/><text x="${pl+4}" y="${Y(ref[0])+14}" font-size="11" text-anchor="start" fill="${mut}">${ref[1]}</text>`;
+ ser.forEach(sr=>{const c=css(sr.c);o+=`<polyline points="${sr.v.map((v,i)=>X(i)+','+Y(v)).join(' ')}" fill="none" stroke="${c}" stroke-width="3"/>`+sr.v.map((v,i)=>`<circle cx="${X(i)}" cy="${Y(v)}" r="4" fill="${c}"/>`).join('')+`<text x="${X(sr.v.length-1)-4}" y="${Y(sr.v[sr.v.length-1])+(sr.up?-9:16)}" font-size="12" font-weight="700" text-anchor="end" fill="${c}">${f1(sr.v[sr.v.length-1])}${unit}</text><text x="${X(1)}" y="${Y(sr.v[1])+(sr.up?-9:16)}" font-size="12" font-weight="700" text-anchor="middle" fill="${c}">${f1(sr.v[1])}${unit}</text>`});
+ o+=yrs.map((y,i)=>`<text x="${X(i)}" y="${H-6}" text-anchor="${i==0?'start':i==yrs.length-1?'end':'middle'}" font-size="11" fill="${ink}">${y}</text>`).join('');s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=o}
+
+function wf(){const el=$('#wf'),s=svgIn(el),W=el.clientWidth,H=el.clientHeight;if(!W)return;const n=W<520,steps=[['2026',D.vod_od,'t'],...[...D.vod].sort((a,b)=>b[1]-a[1]).map(x=>[x[0],x[1],'d']),['2027',D.vod_do,'t']];
+ const lo=2800,hi=3800,pl=8,pb=n?70:58,pt=22,bw=(W-pl*2)/steps.length,Y=v=>pt+(hi-v)/(hi-lo)*(H-pt-pb);const stl=css('--stl'),bor=css('--bor'),ink=css('--ink'),mut=css('--mut'),line=css('--line');
+ let o=`<line x1="0" x2="${W}" y1="${Y(lo)}" y2="${Y(lo)}" stroke="${line}"/>`,cur=0;
+ steps.forEach((st,i)=>{const x=pl+i*bw+bw*.14,w=bw*.72;let y1,y2,c;if(st[2]=='t'){y1=Y(st[1]);y2=Y(lo);c=ink;cur=st[1]}else{const a=cur,b=cur+st[1];y1=Y(Math.max(a,b));y2=Y(Math.min(a,b));c=st[1]<0?bor:stl;cur=b}
+  o+=`<rect x="${x}" y="${y1}" width="${w}" height="${Math.max(1.5,y2-y1)}" fill="${c}" ${st[2]=='t'?'opacity=".85"':''}/>`;
+  if(i<steps.length-1)o+=`<line x1="${x+w}" x2="${x+bw}" y1="${Y(cur)}" y2="${Y(cur)}" stroke="${mut}" stroke-dasharray="2 2"/>`;
+  const lab=st[2]=='t'?f1(st[1]):(st[1]>0?'+':'')+f1(st[1]);if(st[2]!='t'&&Math.abs(st[1])<12&&n){}else o+=`<text x="${x+w/2}" y="${st[1]<0&&st[2]!='t'?y2+15:y1-6}" font-size="${n?10:12}" font-weight="700" text-anchor="middle" fill="${st[2]=='t'?ink:c}">${lab}</text>`;
+  const nm=st[0].replace(' (Euro model)','').replace('Takse, naknade, ostalo','Takse i ost.').replace('Porez na ','P. na ');o+=`<text transform="translate(${x+w/2},${H-pb+14}) rotate(${n?-50:-35})" font-size="11" text-anchor="end" fill="${mut}">${esc(nm)}</text>`});
+ s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=o}
+
 const SH={'Porez na dobit':'Dobit','Porez na dohodak':'Dohodak','Ostali porezi':'Ost. porezi','Takse, naknade, ostalo':'Takse','Imovina i povrat kredita':'Imovina','Novi krediti':'Krediti','Depoziti države':'Depoziti','Otplata duga':'Otplata','Plate u državnom sektoru':'Plate','Transferi institucijama':'Transferi','Socijalna prava':'Socijalno','Kapitalni izdaci':'Kapitalni','Robe i usluge':'Robe, usl.'};
-function sankey(){
- const s=$('#sankey'); let svg=s.querySelector('svg'); if(!svg){svg=document.createElementNS('http://www.w3.org/2000/svg','svg');s.appendChild(svg)}
- const W=s.clientWidth,H=s.clientHeight; if(!W)return; const narrow=W<560;
- const L=D.src,R=D.use,T=D.ukupno, gap=narrow?3:5, nw=10, top=4, bot=22;
- const lx=narrow?0:178, rx=W-(narrow?0:200)-nw, mx=(lx+rx)/2-nw/2;
- const n=Math.max(L.length,R.length), scale=(H-top-bot-gap*(n-1))/T, midH=T*scale, midY=top+(H-top-bot-midH)/2;
- const bor=css('--bor'),stl=css('--stl'),ink=css('--ink'),mut=css('--mut');
- let y=top,out='';const ln=L.map(x=>{const h=x[1]*scale,o={n:x,y,h};y+=h+gap;return o});
- y=top;const rn=R.map(x=>{const h=x[1]*scale,o={n:x,y,h};y+=h+gap;return o});
- const band=(x1,y1,x2,y2,h,col,op)=>{const m=(x1+x2)/2;return `<path d="M${x1},${y1}C${m},${y1} ${m},${y2} ${x2},${y2}L${x2},${y2+h}C${m},${y2+h} ${m},${y1+h} ${x1},${y1+h}Z" fill="${col}" opacity="${op}"/>`};
- let my=midY; ln.forEach((o,i)=>{const debt=i>=L.length-2;out+=band(lx+nw,o.y,mx,my,o.h,debt?bor:stl,debt?.55:.3);my+=o.h});
- my=midY; rn.forEach(o=>{out+=band(mx+nw,my,rx,o.y,o.h,ink,.13);my+=o.h});
- // srednji stub: budžet, sa udjelom pozajmljenog
- const debtH=(L[L.length-1][1]+L[L.length-2][1])*scale;
- out+=`<rect x="${mx}" y="${midY}" width="${nw}" height="${midH-debtH}" fill="${stl}"/><rect x="${mx}" y="${midY+midH-debtH}" width="${nw}" height="${debtH}" fill="${bor}"/>`;
- if(!narrow) out+=`<text x="${mx+nw/2}" y="${midY-6>12?midY-6:12}" text-anchor="middle" font-size="12" font-weight="700" fill="${ink}">Budžet ${f0(T)}</text>`;
- const lab=(o,x,anchor)=>{if(o.h<(narrow?9:11))return'';return `<text x="${x}" y="${o.y+o.h/2+4}" text-anchor="${anchor}" font-size="${narrow?11:12}" fill="${ink}" ${narrow?'paint-order="stroke" stroke="'+css('--bg')+'" stroke-width="3"':''}><tspan font-weight="600">${esc(narrow?(SH[o.n[0]]||o.n[0].split(' ')[0]):o.n[0])}</tspan> ${f0(o.n[1])}</text>`};
- ln.forEach((o,i)=>{out+=`<rect x="${lx}" y="${o.y}" width="${nw}" height="${o.h}" fill="${i>=L.length-2?bor:stl}"/>`;out+=narrow?lab(o,lx+nw+4,'start'):lab(o,lx-6,'end')});
- rn.forEach(o=>{out+=`<rect x="${rx}" y="${o.y}" width="${nw}" height="${o.h}" fill="${ink}" opacity=".85"/>`;out+=narrow?lab(o,rx-4,'end'):lab(o,rx+nw+6,'start')});
- svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=out+`<text x="${W/2}" y="${H-4}" text-anchor="middle" font-size="11" fill="${mut}">mil EUR · član 3 zakona, str. 3-6</text>`;
-}
-function defchart(){
- const s=$('#defchart');let svg=s.querySelector('svg');if(!svg){svg=document.createElementNS('http://www.w3.org/2000/svg','svg');s.appendChild(svg)}
- const W=s.clientWidth,H=s.clientHeight;if(!W)return;const d=D.fisk['Gotovinski suficit/deficit'],yrs=['2026','2027','2028','2029'];
- const c=yrs.map(y=>-d.c[y][1]),g=yrs.map(y=>-d.g[y][1]);const pl=34,pr=16,pt=16,pb=30,mx=7;
- const X=i=>pl+i*(W-pl-pr)/3,Y=v=>pt+(mx-v)/mx*(H-pt-pb);const bor=css('--bor'),stl=css('--stl'),mut=css('--mut'),line=css('--line'),ink=css('--ink');
- let o='';for(let v=0;v<=mx;v++)o+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(v)}" y2="${Y(v)}" stroke="${line}"/>`+(W>520||v%2==0?`<text x="${pl-6}" y="${Y(v)+4}" font-size="11" text-anchor="end" fill="${mut}">${v}%</text>`:'');
- o+=`<line x1="${pl}" x2="${W-pr}" y1="${Y(3)}" y2="${Y(3)}" stroke="${mut}" stroke-width="2" stroke-dasharray="6 4"/><text x="${W-pr}" y="${Y(3)-6}" font-size="12" text-anchor="end" fill="${mut}">granica 3%</text>`;
- const pth=(a,col)=>`<polyline points="${a.map((v,i)=>X(i)+','+Y(v)).join(' ')}" fill="none" stroke="${col}" stroke-width="3"/>`+a.map((v,i)=>`<circle cx="${X(i)}" cy="${Y(v)}" r="4.5" fill="${col}"/>`).join('');
- o+=pth(c,stl)+pth(g,bor);
- o+=`<text x="${X(1)}" y="${Y(g[1])-10}" text-anchor="middle" font-size="13" font-weight="700" fill="${bor}">${f1(g[1])}%</text><text x="${X(1)}" y="${Y(c[1])+20}" text-anchor="middle" font-size="13" font-weight="700" fill="${stl}">${f1(c[1])}%</text>`;
- o+=yrs.map((y,i)=>`<text x="${X(i)}" y="${H-8}" text-anchor="middle" font-size="12" fill="${ink}">${y}${i==0?' reb.':''}</text>`).join('');
- svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=o;
-}
-function zid(){
- const o=D.fisk['Otplata duga'].c,n=D.fisk['Nedostajuća sredstva'].c,yrs=['2026','2027','2028','2029'],mx=1800;
- $('#zid').innerHTML=yrs.map(y=>`<div class="row"><div><b>${y}</b>${y=='2026'?' <span class="mut sm">rebalans</span>':''}</div><div class="bw"><div class="bar d grow" style="width:${o[y][0]/mx*100}%"></div><div class="bar grow" style="width:${-n[y][0]/mx*100}%;margin-top:3px;background:var(--mut)"></div></div><div class="v">${f0(o[y][0])}<br><span class="mut sm">${f0(-n[y][0])}</span></div></div>`).join('')+
- `<div class="legend"><span><i style="background:var(--bor)"></i>otplata glavnice, mil EUR</span><span><i style="background:var(--mut)"></i>nedostajuća sredstva, mil EUR</span></div>`;
- $('#zidRef').innerHTML='Tabela fiskalnih projekcija '+pg(660)+' · član 12 '+pg(16);
-}
-function chg(){
- const rev=new Set(['Porez na dodatu vrijednost','Akcize','Porez na dohodak fizičkih lica','Porez na dobit pravnih lica','Doprinosi','Donacije i transferi']);
- const mx=Math.max(...D.chg.map(x=>Math.abs(x[1])));
- const grp=(t,arr,col)=>`<h3 style="margin-top:18px">${t}</h3>`+[...arr].sort((x,y)=>y[1]-x[1]).map(x=>`<div class="row wide"><div>${esc(x[0])}</div><div class="bw dv"><div class="n">${x[1]<0?`<div class="bar grow" style="background:${col};width:${-x[1]/mx*100}%"></div>`:''}</div><div>${x[1]>0?`<div class="bar grow" style="background:${col};width:${x[1]/mx*100}%"></div>`:''}</div></div><div class="v">${x[1]>0?'+':''}${f1(x[1])}<br><span class="mut sm">${f1(x[2])} → ${f1(x[3])}</span></div></div>`).join('');
- $('#chg').innerHTML=grp('Prihodi',D.chg.filter(x=>rev.has(x[0])),'var(--stl)')+grp('Izdaci',D.chg.filter(x=>!rev.has(x[0])),'var(--bor)')+`<p class="mut sm" style="margin-top:8px">Tabela fiskalnih projekcija, centralni nivo ${pg(660)}</p>`;
-}
-let pjAll=false;
-function pjs(){
- const a=pjAll?D.pj:D.pj.slice(0,15),mx=D.pj[0][2];
- $('#pjs').innerHTML=a.map((x,i)=>`<div class="row pjrow" tabindex="0" role="button" aria-expanded="false" data-i="${i}"><div>${esc(x[1])}</div><div class="bw"><div class="bar grow" style="width:${Math.max(.3,x[2]/mx*100)}%"></div></div><div class="v">${f1(x[2])}</div></div><div class="sub" hidden id="pjs${i}">${x[4].map(p=>`${esc(p[0])} ${esc(p[1])}: <b>${f1(p[2])}</b> mil`).join('<br>')}<br>Prva stranica jedinice: ${pg(x[3])}</div>`).join('');
- $('#pjMore').textContent=pjAll?'Prikaži prvih 15':'Prikaži svih 102';
-}
-function macro(){
- const m=D.macro,rows=[['Realni rast BDP-a, %','Realni rast'],['Inflacija, prosjek, %','Inflacija (prosjek)'],['Rast bruto zarada, %','Rast zarada (bruto)'],['Stopa nezaposlenosti, %','Stopa nezaposlenosti']];
- $('#macro').innerHTML=rows.map(r=>{const v=m[r[1]],mx=20;return `<h3 style="margin-top:12px">${r[0]}</h3>`+['2026','2027','2028','2029'].map(y=>`<div class="row" style="border-color:rgba(255,255,255,.2)"><div>${y}</div><div class="bw"><div class="bar grow" style="background:#fff;opacity:${y=='2027'?1:.55};width:${v[y]/mx*100}%"></div></div><div class="v">${f1(v[y])}</div></div>`).join('')}).join('');
- $('#makRef').innerHTML=pg(659);
-}
-let loansAll=false;
-function loans(){
- const a=[...D.loans].sort((x,y)=>y[3]-x[3]),mx=a[0][3],un=a.filter(x=>x[2].includes('utvrdi'));
- const s=un.reduce((t,x)=>t+x[3],0);
- $('#kredLead').innerHTML=`Član 11 dozvoljava zaduženje za projekte do 4.230,07 mil EUR. Za ${un.length} od 37 projekata, vrijednih ${f0(s)} mil EUR (${f0(s/4230.07*100)}%), kreditor nije poznat i "utvrdiće se tokom godine". Ovlašćenje nije isto što i trošak u 2027: u budžetu za tu godinu kapitalni projekti imaju ${f1(D.kapitalni.iznos)} mil EUR kroz ${D.kapitalni.aktivnosti} aktivnosti. ${pg(12)}`;
- const showN=loansAll?a.length:12;
- $('#loans').innerHTML=a.slice(0,showN).map(x=>`<div class="row loan"><div class="sm"><b>${esc(x[1])}</b><br><span class="mut">${esc(x[2])}</span></div><div class="bw"><div class="bar grow ${x[2].includes('utvrdi')?'d':''}" style="width:${Math.max(.4,x[3]/mx*100)}%"></div></div><div class="v">${f1(x[3])} ${pg(x[4])}</div></div>`).join('')+`<button type="button" id="loanMore" style="margin-top:12px">${loansAll?'Prikaži 12 najvećih':'Prikaži svih 37'}</button>`;
- $('#loanMore').onclick=()=>{loansAll=!loansAll;loans()};
- $('#gar').innerHTML=D.gar.map(x=>`<div class="row"><div class="sm">${esc(x[1].replace(/^Za kreditni aranžman između /,'').slice(0,130))}</div><div class="bw"><div class="bar grow" style="width:${x[3]/35*100}%"></div></div><div class="v">${f2(x[3])} ${pg(x[4])}</div></div>`).join('');
-}
-function cards(){
- $('#maliTxt').textContent=`Uz to, ${f0(D.mali)} stavki u posebnom dijelu ima iznos od 1 do 2 EUR: to su tehnički otvorene pozicije, na koje se novac kasnije može preusmjeriti.`;
- $('#cards').innerHTML=D.lupa.map(x=>`<div class="card"><h3>${esc(x[1])}</h3><b class="big">${f1(x[2])} mil EUR</b><span class="mut sm">šifra ${x[0]} · ${pg(x[3])}</span><div class="sm" style="margin-top:8px">${x[4].map(t=>`${esc(t[0])}: <b>${f2(t[1])}</b>`).join('<br>')}</div></div>`).join('');
-}
-function checks(){
- const c=D.provjere,ok=c.filter(x=>x.rezultat=='PROLAZI').length;
- $('#chkLead').innerHTML=`<span class="${ok==c.length?'pass':'fail'}">${ok} od ${c.length} provjera prolazi.</span> Zbir svih 10.600 stavki jednak je ukupnim izdacima iz zakona, svaka jedinica se slaže sa svojim zbirom, svih 97 ekonomskih šifara se slaže između opšteg i posebnog dijela, a tabele-slike se slažu sa tekstom zakona.`;
+function sankey(){const el=$('#sankey'),s=svgIn(el),W=el.clientWidth,H=el.clientHeight;if(!W)return;const n=W<560,E=$('#tok');
+ const L=D.src,R=D.use,Tt=D.ukupno,gap=n?3:5,nw=10,top=4,bot=22,lx=n?0:184,rx=W-(n?0:214)-nw,mx=(lx+rx)/2-nw/2,k=Math.max(L.length,R.length),sc=(H-top-bot-gap*(k-1))/Tt,midH=Tt*sc,midY=top+(H-top-bot-midH)/2;
+ const bor=css('--bor',E),stl=css('--stl',E),ink=css('--ink',E),mut=css('--mut',E),bg=css('--bg',E);let y=top,o='';
+ const ln=L.map(x=>{const h=x[1]*sc,r={n:x,y,h};y+=h+gap;return r});y=top;const rn=R.map(x=>{const h=x[1]*sc,r={n:x,y,h};y+=h+gap;return r});
+ const band=(x1,y1,x2,y2,h,c,op)=>{const m=(x1+x2)/2;return `<path d="M${x1},${y1}C${m},${y1} ${m},${y2} ${x2},${y2}L${x2},${y2+h}C${m},${y2+h} ${m},${y1+h} ${x1},${y1+h}Z" fill="${c}" opacity="${op}"/>`};
+ let my=midY;ln.forEach((r,i)=>{const d=i>=L.length-2;o+=band(lx+nw,r.y,mx,my,r.h,d?bor:stl,d?.6:.32);my+=r.h});my=midY;rn.forEach(r=>{o+=band(mx+nw,my,rx,r.y,r.h,ink,.16);my+=r.h});
+ const dh=(L[L.length-1][1]+L[L.length-2][1])*sc;o+=`<rect x="${mx}" y="${midY}" width="${nw}" height="${midH-dh}" fill="${stl}"/><rect x="${mx}" y="${midY+midH-dh}" width="${nw}" height="${dh}" fill="${bor}"/>`;
+ const lab=(r,x,a)=>r.h<(n?9:11)?'':`<text x="${x}" y="${r.y+r.h/2+4}" text-anchor="${a}" font-size="${n?11:12}" fill="${ink}" ${n?`paint-order="stroke" stroke="${bg}" stroke-width="3"`:''}><tspan font-weight="600">${esc(n?(SH[r.n[0]]||r.n[0].split(' ')[0]):r.n[0])}</tspan> ${f0(r.n[1])}</text>`;
+ ln.forEach((r,i)=>{o+=`<rect x="${lx}" y="${r.y}" width="${nw}" height="${r.h}" fill="${i>=L.length-2?bor:stl}"/>`+(n?lab(r,lx+nw+4,'start'):lab(r,lx-6,'end'))});
+ rn.forEach(r=>{o+=`<rect x="${rx}" y="${r.y}" width="${nw}" height="${r.h}" fill="${ink}" opacity=".85"/>`+(n?lab(r,rx-4,'end'):lab(r,rx+nw+6,'start'))});
+ s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=o+`<text x="${W/2}" y="${H-4}" text-anchor="middle" font-size="11" fill="${mut}">mil EUR · član 3 zakona, str. 3-6</text>`}
+
+let pjAll=false;function pjs(){const a=pjAll?D.pj:D.pj.slice(0,12),mx=D.pj[0][2];
+ $('#pjs').innerHTML=a.map((x,i)=>`<div class="row pjrow" tabindex="0" role="button" aria-expanded="false" data-i="${i}"><div>${esc(x[1])}</div><div class="bw"><div class="bar grow" style="width:${Math.max(.3,x[2]/mx*100)}%"></div></div><div class="v">${f1(x[2])}</div></div><div class="sub" hidden id="pjs${i}">${x[4].map(p=>`${esc(p[0])} ${esc(p[1])}: <b>${f1(p[2])}</b> mil`).join('<br>')}<br>${pg(x[3])}</div>`).join('');
+ $('#pjMore').textContent=pjAll?'Prikaži prvih 12':'Prikaži svih 102'}
+
+function rest(){
+ bars($('#penz'),[['2026, rebalans',831.2,0],['2027, predlog',996.2,660],['2028, projekcija',1085.2,0],['2029, projekcija',1131.0,0]],'b',1200);
+ bars($('#soc'),D.soc.map(x=>[x[1],x[2],x[3]]).sort((a,b)=>b[1]-a[1]),'');
+ const kz=D.kapitalni;$('#razLead').innerHTML=`Kapitalni budžet 2027. ima ${f1(kz.iznos)} mil EUR kroz ${kz.aktivnosti} aktivnosti, najviše za puteve, stanovanje i škole ${pg(635)}. Zakon uz to odobrava zaduženje do 4.230,07 mil EUR za 37 razvojnih projekata, od autoputa do Univerzitetskog kliničkog centra ${pg(12)}. Odobrenje je okvir, a ne trošak jedne godine.`;
+ $('#kp').innerHTML=D.kp.map(x=>`<div class="row wide"><div class="sm"><b>${esc(x[0])}</b><br><span class="mut">${esc(x[1])}</span></div><div class="bw"><div class="bar grow g" style="width:${x[2]/D.kp[0][2]*100}%"></div></div><div class="v">${f1(x[2])} ${pg(x[3])}</div></div>`).join('');
+ bars($('#sek'),D.sektori.map(x=>[`${x[0]} (${x[1]})`,x[2],0]),'b');
+ $('#loans').innerHTML=[...D.loans].sort((a,b)=>b[3]-a[3]).map(x=>`<div class="row wide"><div class="sm"><b>${esc(x[1])}</b><br><span class="mut">${esc(x[5])} · ${esc(x[2])}</span></div><div class="bw"><div class="bar grow b" style="width:${Math.max(.4,x[3]/980*100)}%"></div></div><div class="v">${f1(x[3])} ${pg(x[4])}</div></div>`).join('');
+ $('#gar').innerHTML=D.gar.map(x=>`<div class="row wide"><div class="sm">${esc(x[1].replace(/^Za kreditni aranžman između /,'').slice(0,120))}</div><div class="bw"><div class="bar grow" style="width:${x[3]/35*100}%"></div></div><div class="v">${f2(x[3])} ${pg(x[4])}</div></div>`).join('');
+ $('#kompTxt').innerHTML=`Vodopad: izvorni prihodi centralnog nivoa, rebalans 2026 i predlog 2027, mil EUR ${pg(660)}. Kompenzatorne mjere na prihodnoj strani u srednjem roku procijenjene su na 1.057 mil EUR ${pg(548)}.`;
+ const o=D.fisk['Otplata duga'].c;bars($('#zid'),['2026','2027','2028','2029'].map(y=>[y,o[y][0],0]),'b',1300,'','c');
+ $('#okvirRef').innerHTML=`Izvori: deficit ${pg(660)} ${pg(662)} · dug ${pg(541)} · otplata ${pg(660)} · finansiranje, član 12 ${pg(16)}`;
+ const m=D.macro,yr=['2026','2027','2028','2029'];$('#macro').innerHTML=[['Realni rast BDP-a, %',m['Realni rast']],['Stopa nezaposlenosti, %',D.makro2.nezap],['Strane direktne investicije, % BDP-a',D.makro2.sdi]].map(r=>`<h3 style="margin-top:12px">${r[0]}</h3>`+yr.map(y=>`<div class="row" style="border-color:rgba(255,255,255,.18)"><div>${y}</div><div class="bw"><div class="bar grow" style="background:#e4c27a;opacity:${y=='2027'?1:.55};width:${r[1][y]/10*100}%"></div></div><div class="v">${f1(r[1][y])}</div></div>`).join('')).join('');
+ $('#makRef').innerHTML='Makroekonomske projekcije '+pg(659);
+ $('#maliTxt').textContent=`Najveće operativne stavke i njihovi korisnici, mil EUR. U posebnom dijelu je i ${f0(D.mali)} tehnički otvorenih pozicija od 1 do 2 EUR.`;
+ $('#cards').innerHTML=D.lupa.map(x=>`<div class="card"><h3>${esc(x[1])}</h3><b class="big">${f1(x[2])} mil €</b><span class="mut sm">šifra ${x[0]} · ${pg(x[3])}</span><div class="sm" style="margin-top:8px">${x[4].slice(0,3).map(t=>`${esc(t[0])}: <b>${f2(t[1])}</b>`).join('<br>')}</div></div>`).join('');
+ const c=D.provjere,okn=c.filter(x=>x.rezultat=='PROLAZI').length;$('#chkLead').innerHTML=`<span class="${okn==c.length?'pass':'fail'}">${okn} od ${c.length} provjera prolazi.</span> Zbir svih stavki jednak je ukupnim izdacima iz zakona, svaka jedinica i svaka ekonomska šifra se slaže, tabele-slike se slažu sa tekstom zakona, a svaki navod o platama, penzijama i dugu pronađen je na svojoj stranici.`;
  $('#chk').innerHTML='<table class="stack"><thead><tr><th>Provjera</th><th>Rezultat</th><th>Detalj</th></tr></thead><tbody>'+c.map(x=>`<tr><td>${esc(x.provjera)}</td><td class="${x.rezultat=='PROLAZI'?'pass':'fail'}">${esc(x.rezultat)}</td><td class="sm">${esc(x.detalj)}</td></tr>`).join('')+'</tbody></table>';
- $('#bdpRef').innerHTML=pg(659)+' '+pg(660)+' '+pg(662);
  const f=['opsti_dio_ekonomska.csv','posebni_dio_stavke.csv','fiskalne_projekcije_2026_2029.csv','zaduzivanje_garancije.csv','makro_projekcije_2026_2029.csv','srednjorocni_okvir_2027_2029.csv'];
- $('#dl').innerHTML=f.map(n=>`<li><a href="podaci/${n}">${n}</a></li>`).join('')+`<li><a href="${URL0}">Izvorni PDF, portal Skupštine</a></li>`;
- $('#hash').textContent='SHA-256 izvornog PDF-a: '+D.izvor.sha256;
-}
-// pretraga
+ $('#dl').innerHTML=f.map(x=>`<li><a href="podaci/${x}">${x}</a></li>`).join('')+`<li><a href="${URL0}">Izvorni PDF, portal Skupštine</a></li>`;$('#hash').textContent='SHA-256 izvornog PDF-a: '+D.izvor.sha256}
+
 let S=null,F=[],off=0;
-function filt(){
- if(!S)return;const q=$('#q').value.trim().toLowerCase(),p=$('#fpj').value,e=$('#fek').value;
- F=S.r.filter(r=>(p===''||r[0]==p)&&(e===''||r[3]==e)&&(!q||(S.pj[r[0]][1]+' '+S.pr[r[1]][1]+' '+S.ak[r[2]][1]+' '+S.ak[r[2]][0]+' '+S.ek[r[3]][1]+' '+S.ek[r[3]][0]).toLowerCase().includes(q)));
- F.sort((a,b)=>b[5]-a[5]);off=0;tbl();
-}
-function tbl(){
- const t=F.reduce((s,r)=>s+r[5],0);
- $('#tot').innerHTML=`<b>${f0(F.length)}</b> stavki · ukupno <b>${f2(t)} EUR</b>`+(F.length?` · prikaz ${off+1}-${Math.min(off+50,F.length)}`:'');
+function filt(){if(!S)return;const q=$('#q').value.trim().toLowerCase(),p=$('#fpj').value,e=$('#fek').value;
+ F=S.r.filter(r=>(p===''||r[0]==p)&&(e===''||r[3]==e)&&(!q||(S.pj[r[0]][1]+' '+S.pr[r[1]][1]+' '+S.ak[r[2]][1]+' '+S.ak[r[2]][0]+' '+S.ek[r[3]][1]+' '+S.ek[r[3]][0]).toLowerCase().includes(q)));F.sort((a,b)=>b[5]-a[5]);off=0;tbl()}
+function tbl(){const t=F.reduce((s,r)=>s+r[5],0);$('#tot').innerHTML=`<b>${f0(F.length)}</b> stavki · ukupno <b>${f2(t)} EUR</b>`+(F.length?` · prikaz ${off+1}-${Math.min(off+50,F.length)}`:'');
  $('#tbl tbody').innerHTML=F.slice(off,off+50).map(r=>`<tr><td>${esc(S.pj[r[0]][1])}</td><td class="sm">${esc(S.ak[r[2]][0])} ${esc(S.ak[r[2]][1])}</td><td class="sm">${esc(S.ek[r[3]][0])} ${esc(S.ek[r[3]][1])}${r[4]?' · f. '+esc(r[4]):''}</td><td class="num">${f2(r[5])}</td><td>${pg(r[6])}</td></tr>`).join('')||'<tr><td colspan="5">Nema stavki za ovaj upit.</td></tr>';
- $('#prev').disabled=off==0;$('#next').disabled=off+50>=F.length;
-}
-fetch('data.json').then(r=>r.json()).then(d=>{D=d;URL0=d.izvor.url;
- kpis();zid();chg();pjs();macro();loans();cards();checks();
- obs($('#sankey'),sankey);obs($('#defchart'),defchart);
+ $('#prev').disabled=off==0;$('#next').disabled=off+50>=F.length}
+
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;URL0=d.izvor.url;kpis();pillars();tree();pjs();rest();
+ obs($('#dumb'),dumb);obs($('#wf'),wf);obs($('#sankey'),sankey);
+ const df=D.fisk['Gotovinski suficit/deficit'],yr=['2026','2027','2028','2029'];
+ obs($('#defc'),()=>line($('#defc'),['2026','2027','2028','2029'],[{v:yr.map(y=>-df.g[y][1]),c:'--bor',up:1},{v:yr.map(y=>-df.c[y][1]),c:'--stl'}],0,8,[3,'granica 3%'],'%'));
+ obs($('#dugc'),()=>line($('#dugc'),D.dug.map(x=>x[0]),[{v:D.dug.map(x=>x[1]),c:'--bor',up:1},{v:D.dug.map(x=>x[2]),c:'--stl'}],50,70,[60,'60%'],'%'));
+ matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>draws.forEach(f=>f()));
  $('#pjs').addEventListener('click',ev=>{const r=ev.target.closest('.pjrow');if(!r)return;const sb=$('#pjs'+r.dataset.i);sb.hidden=!sb.hidden;r.setAttribute('aria-expanded',!sb.hidden)});
  $('#pjs').addEventListener('keydown',ev=>{if((ev.key=='Enter'||ev.key==' ')&&ev.target.classList.contains('pjrow')){ev.preventDefault();ev.target.click()}});
- $('#pjMore').addEventListener('click',()=>{pjAll=!pjAll;pjs()});
- return fetch('stavke.json')}).then(r=>r.json()).then(s=>{S=s;
+ $('#pjMore').addEventListener('click',()=>{pjAll=!pjAll;pjs()});return fetch('stavke.json')}).then(r=>r.json()).then(s=>{S=s;
  $('#fpj').innerHTML+=S.pj.map((p,i)=>[p,i]).sort((a,b)=>a[0][1].localeCompare(b[0][1])).map(([p,i])=>`<option value="${i}">${esc(p[1])}</option>`).join('');
  $('#fek').innerHTML+=S.ek.map((e,i)=>`<option value="${i}">${esc(e[0])} ${esc(e[1])}</option>`).join('');
  let t;$('#q').addEventListener('input',()=>{clearTimeout(t);t=setTimeout(filt,200)});$('#fpj').addEventListener('change',filt);$('#fek').addEventListener('change',filt);
- $('#prev').addEventListener('click',()=>{off=Math.max(0,off-50);tbl()});$('#next').addEventListener('click',()=>{off+=50;tbl()});filt();
-}).catch(e=>{$('#tot').textContent='Podaci se nijesu učitali: '+e.message});
+ $('#prev').addEventListener('click',()=>{off=Math.max(0,off-50);tbl()});$('#next').addEventListener('click',()=>{off+=50;tbl()});filt()}).catch(e=>{$('#tot').textContent='Podaci se nijesu učitali: '+e.message});
 }
 </script>
 </body></html>
