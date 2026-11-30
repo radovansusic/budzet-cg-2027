@@ -1,0 +1,121 @@
+klasifikacija,kod,naziv,n_2027,n1_2028,n2_2029,pdf_stranica
+ekonomska,4,IZDACI,5031783662.05,4454190868.25,5116412159.57,666
+ekonomska,41,Tekući izdaci,1574130554.54,1608403801.96,1670715950.61,666
+ekonomska,411,Bruto zarade i doprinosi na teret poslodavca,876814365.3,907109472.46,928254237.29,666
+ekonomska,412,Ostala lična primanja,32613991.58,32776844.33,32812387.28,666
+ekonomska,413,Rashodi za materijal,44952538.9,45550962.03,45854834.45,666
+ekonomska,414,Rashodi za usluge,121295946.97,85556764.71,86130965.7,666
+ekonomska,415,Rashodi za tekuće održavanje,43095092.13,44171869.22,45175919.22,666
+ekonomska,416,Kamate,228773133.72,266073133.72,300693133.72,666
+ekonomska,417,Renta,17198862.53,17215197.21,17216813.21,666
+ekonomska,418,Subvencije,108931858.17,112860007.0,116940007.0,666
+ekonomska,419,Ostali izdaci,100454765.25,97089551.28,97637652.75,666
+ekonomska,42,Transferi za socijalnu zaštitu,1327580967.36,1437902113.0,1491667113.0,666
+ekonomska,421,Prava iz oblasti socijalne zaštite,252829730.36,270750000.0,276050000.0,666
+ekonomska,422,Sredstva za tehnološke viškove,35308001.0,37418001.0,39418001.0,666
+ekonomska,423,Prava iz oblasti penzijskog i invalidskog osiguranja,996243236.0,1085234112.0,1130999112.0,666
+ekonomska,424,Ostala prava iz oblasti zdravstvene zaštite,26500000.0,27500000.0,28000000.0,666
+ekonomska,425,Ostala prava iz zdravstvenog osiguranja,16700000.0,17000000.0,17200000.0,666
+ekonomska,432,Ostali transferi,52241664.0,54946412.18,55301912.18,666
+ekonomska,44,Kapitalni izdaci,365781065.74,387811252.16,406475155.95,666
+ekonomska,441,Kapitalni izdaci,365781065.74,387811252.16,406475155.95,666
+ekonomska,45,Krediti i pozajmice,8500004.0,8700004.0,8700004.0,666
+ekonomska,451,Pozajmice i krediti,8500004.0,8700004.0,8700004.0,666
+ekonomska,46,Otplata dugova,1203972755.85,454832753.85,976202753.85,666
+ekonomska,461,Otplata duga,1193401378.0,444011377.0,965331377.0,666
+ekonomska,462,Otplata garancija,2.0,2.0,2.0,666
+ekonomska,463,Otplata obaveza iz prethodnog perioda,10571375.85,10821374.85,10871374.85,666
+ekonomska,47,Rezerve,54500000.0,45000000.0,45000000.0,666
+ekonomska,471,Tekuća budžetska rezerva,54500000.0,45000000.0,45000000.0,666
+funkcionalna,,Ukupni izdaci,5031783662.05,4454190868.25,5116412159.57,666
+funkcionalna,01,OPŠTE JAVNE SLUŽBE,1788535788.89,1030936070.04,1586066036.97,666
+funkcionalna,0111,Izvršni i zakonodavni organi,54180615.12,52929257.66,51265780.06,666
+funkcionalna,0112,Finansijski i fiskalni poslovi,1400208811.2,640135614.34,1161785463.55,666
+funkcionalna,0113,Inostrani poslovi,28869658.77,27964461.04,28025730.09,666
+funkcionalna,013,Opšte službe,18811446.93,19451889.32,19791981.98,666
+funkcionalna,0131,Opšte kadrovske službe,2086191.88,2096853.55,2107762.64,667
+funkcionalna,0132,Opšte službe planiranja i statistike,4091923.31,4059143.48,4157242.97,667
+funkcionalna,0133,Ostale opšte službe,12633331.73,13295892.29,13526976.37,667
+funkcionalna,014,Osnovno istraživanje,17303213.65,13817993.22,13850050.42,667
+funkcionalna,0140,Osnovno istraživanje,17303213.65,13817993.22,13850050.42,667
+funkcionalna,016,Opšte javne službe - neklasifikovane na drugom mestu,6912039.22,6586850.43,6677026.84,667
+funkcionalna,0160,Opšte javne službe - neklasifikovane na drugom mestu,6912039.22,6586850.43,6677026.84,667
+funkcionalna,017,Poslovi javnog duga,262250004.0,270050004.02,304670004.02,667
+funkcionalna,0170,Poslovi javnog duga,262250004.0,270050004.02,304670004.02,667
+funkcionalna,02,ODBRANA,91784525.59,94126373.71,94622837.43,667
+funkcionalna,021,Vojna odbrana,91193883.74,93530894.89,94023319.57,667
+funkcionalna,0210,Vojna odbrana,91193883.74,93530894.89,94023319.57,667
+funkcionalna,025,Odbrana - neklasifikovana na drugom mjestu,590641.85,595478.82,599517.87,667
+funkcionalna,0250,Odbrana - neklasifikovana na drugom mjestu,590641.85,595478.82,599517.87,667
+funkcionalna,03,JAVNI RED I BEZBJEDNOST,265224449.71,267124482.57,268028570.31,667
+funkcionalna,031,Službe policije,142008157.29,143685972.11,145396876.45,667
+funkcionalna,0310,Službe policije,142008157.29,143685972.11,145396876.45,667
+funkcionalna,033,Sudovi,65779954.34,66569216.84,67086464.23,667
+funkcionalna,0330,Sudovi,65779954.34,66569216.84,67086464.23,667
+funkcionalna,034,Zatvori,16683238.5,15975862.43,14558901.97,667
+funkcionalna,0340,Zatvori,16683238.5,15975862.43,14558901.97,667
+funkcionalna,036,Javni red i bezbjednost - neklasifikovano na drugom mjestu,40753099.59,40893431.19,40986327.66,667
+funkcionalna,04,EKONOMSKI POSLOVI,438201277.26,472297584.96,496164210.62,667
+funkcionalna,041,"Opšti ekonomski, komercijalni poslovi i poslovi vezani za rad",69024774.06,73756165.67,75942089.41,667
+funkcionalna,0411,Opšti ekonomski i komercijalni poslovi,69024774.06,73756165.67,75942089.41,667
+funkcionalna,042,"Poljoprivreda, šumarstvo, lov i ribolov",51217788.79,53481804.75,54268056.23,667
+funkcionalna,0421,Poljoprivreda,49030503.11,51182692.09,51864802.95,667
+funkcionalna,0422,Šumarstvo,401798.17,404042.97,405906.06,667
+funkcionalna,0423,Ribolov i lov,1785487.51,1895069.69,1997347.22,667
+funkcionalna,043,Gorivo i energija,564199.54,566953.13,569751.06,667
+funkcionalna,0432,Nafta i prirodni gas,564199.54,566953.13,569751.06,667
+funkcionalna,044,"Rudarstvo, proizvodnja i gradjevinarstvo",3639504.25,3644946.84,3654948.84,667
+funkcionalna,0443,Gradjevinarstvo,3639504.25,3644946.84,3654948.84,667
+funkcionalna,045,Saobraćaj,234564046.23,256256064.75,270811130.96,667
+funkcionalna,0451,Drumski saobraćaj,196109618.01,217361448.87,230391513.15,667
+funkcionalna,0452,Vodeni saobraćaj,4275375.46,4290699.13,4312356.31,667
+funkcionalna,0453,Željeznički saobraćaj,27352471.27,28274989.27,29777115.87,667
+funkcionalna,0454,Vazdušni saobraćaj,6826581.49,6328927.47,6330145.64,667
+funkcionalna,046,Komunikacije,21250000.0,21614000.0,21765500.0,667
+funkcionalna,0460,Komunikacije,21250000.0,21614000.0,21765500.0,667
+funkcionalna,047,Ostale djelatnosti,37774764.23,42597688.76,48666786.48,667
+funkcionalna,0473,Turizam,22926111.02,27804594.52,31931142.91,667
+funkcionalna,0474,Višenamjenski razvojni projekti,14848653.21,14793094.24,16735643.57,667
+funkcionalna,048,Ekonomski poslovi - istraživanje i razvoj,9353099.76,9436835.86,9505439.17,667
+funkcionalna,0487,Ostale djelatnosti - istraživanje i razvoj,774191.86,783776.89,788491.44,668
+funkcionalna,049,Ekonomski poslovi neklasifikovani na drugom mjestu,10813100.41,10943125.19,10980508.47,668
+funkcionalna,0490,Ekonomski poslovi neklasifikovani na drugom mjestu,10813100.41,10943125.19,10980508.47,668
+funkcionalna,05,ZAŠTITA ŽIVOTNE SREDINE,16505135.35,18939747.87,16730933.35,668
+funkcionalna,056,Zaštita životne sredine neklasifikovana na drugom mjestu,16505135.35,18939747.87,16730933.35,668
+funkcionalna,06,POSLOVI STANOVANJA I ZAJEDNICE,27927620.35,28510741.0,28628063.57,668
+funkcionalna,07,ZDRAVSTVO,552086590.63,567870983.14,586565697.04,668
+funkcionalna,074,Usluge javnog zdravstva,523438387.34,540282049.23,557209993.84,668
+funkcionalna,0740,Usluge javnog zdravstva,523438387.34,540282049.23,557209993.84,668
+funkcionalna,075,Zdravstvo - istraživanje i razvoj,13867369.68,12921579.21,16991217.56,668
+funkcionalna,0750,Zdravstvo - istraživanje i razvoj,13867369.68,12921579.21,16991217.56,668
+funkcionalna,076,Zdravstvo - neklasifikovano na drugom mjestu,14780833.61,14667354.7,12364485.64,668
+funkcionalna,0760,Zdravstvo - neklasifikovano na drugom mjestu,14780833.61,14667354.7,12364485.64,668
+funkcionalna,08,"SPORT, KULTURA I RELIGIJA",69350369.64,70559905.88,69591499.02,668
+funkcionalna,081,Usluge rekreacije i sporta,12558927.18,12750014.39,12757865.83,668
+funkcionalna,0810,Usluge rekreacije i sporta,12558927.18,12750014.39,12757865.83,668
+funkcionalna,082,Usluge kulture,28849179.46,29274098.8,29409566.15,668
+funkcionalna,0820,Usluge kulture,28849179.46,29274098.8,29409566.15,668
+funkcionalna,085,"Sport, kultura i religija - istraživanja i razvoj",646525.53,656695.4,658715.4,668
+funkcionalna,0850,"Sport, kultura i religija - istraživanja i razvoj",646525.53,656695.4,658715.4,668
+funkcionalna,086,"Sport, kultura i religija - neklasifikovano na drugom mjestu",27295737.48,27879097.28,26765351.63,668
+funkcionalna,09,OBRAZOVANJE,381610515.01,389893250.06,398909382.02,668
+funkcionalna,091,Predškolsko i osnovno obrazovanje,207003559.45,217914365.93,223995413.62,668
+funkcionalna,0911,Predškolsko obrazovanje,59934401.25,62714098.25,63564866.13,668
+funkcionalna,0912,Osnovno obrazovanje,147069158.2,155200267.68,160430547.49,668
+funkcionalna,092,Srednje obrazovanje,62413132.17,66604316.72,68309471.46,668
+funkcionalna,0922,Više srednje obrazovanje,62413132.17,66604316.72,68309471.46,668
+funkcionalna,094,Visoko obrazovanje,44677250.5,46118251.51,48986812.58,668
+funkcionalna,0941,Visoko obrazovanje - prvi stepen,43677250.5,45018251.51,46486812.58,668
+funkcionalna,0942,Visoko obrazovanje - drugi stepen,1000000.0,1100000.0,2500000.0,668
+funkcionalna,096,Pomoćne usluge u obrazovanju,43703342.98,42281189.29,40823248.71,668
+funkcionalna,0960,Pomoćne usluge u obrazovanju,43703342.98,42281189.29,40823248.71,668
+funkcionalna,098,Obrazovanje - neklasifikovano na drugom mjestu,23813229.92,16975126.61,16794435.66,668
+funkcionalna,0980,Obrazovanje - neklasifikovano na drugom mjestu,23813229.92,16975126.61,16794435.66,668
+funkcionalna,1,OPŠTE JAVNE SLUŽBE,1400557389.62,1513931729.01,1571104929.25,668
+funkcionalna,10,SOCIJALNA ZAŠTITA,1400557389.62,1513931729.01,1571104929.25,668
+funkcionalna,102,Starost,1001856304.08,1090882324.11,1136679735.84,668
+funkcionalna,1021,Starost,1001856304.08,1090882324.11,1136679735.84,668
+funkcionalna,105,Nezaposlenost,103374916.83,107727061.52,112227432.17,668
+funkcionalna,1051,Nezaposlenost,103374916.83,107727061.52,112227432.17,669
+funkcionalna,109,Socijalna zaštita - neklasifikovano na drugom mjestu,294730467.04,314726587.75,321602004.59,669
+funkcionalna,1091,Socijalna zaštita - neklasifikovano na drugom mjestu,294730467.04,314726587.75,321602004.59,669

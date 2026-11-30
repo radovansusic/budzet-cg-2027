@@ -1,0 +1,153 @@
+sekcija,indikator,godina,vrijednost,pdf_stranica
+nivo,Nominalni BDP u mil.€,2026,8898.8,659
+nivo,Nominalni BDP u mil.€,2027,9993.7,659
+nivo,Nominalni BDP u mil.€,2028,10665.8,659
+nivo,Nominalni BDP u mil.€,2029,11361.6,659
+nivo,Nominalni rast,2026,7.6,659
+nivo,Nominalni rast,2027,12.3,659
+nivo,Nominalni rast,2028,6.7,659
+nivo,Nominalni rast,2029,6.5,659
+nivo,Realni rast,2026,4.0,659
+nivo,Realni rast,2027,6.1,659
+nivo,Realni rast,2028,3.3,659
+nivo,Realni rast,2029,3.5,659
+nivo,Inflacija (prosjek),2026,3.7,659
+nivo,Inflacija (prosjek),2027,7.6,659
+nivo,Inflacija (prosjek),2028,4.9,659
+nivo,Inflacija (prosjek),2029,4.0,659
+% BDP,Deficit tekućeg računa,2026,-18.3,659
+% BDP,Deficit tekućeg računa,2027,-20.3,659
+% BDP,Deficit tekućeg računa,2028,-20.6,659
+% BDP,Deficit tekućeg računa,2029,-20.0,659
+% BDP,Izvoz,2026,37.0,659
+% BDP,Izvoz,2027,35.3,659
+% BDP,Izvoz,2028,35.5,659
+% BDP,Izvoz,2029,36.0,659
+% BDP,Uvoz,2026,61.4,659
+% BDP,Uvoz,2027,61.5,659
+% BDP,Uvoz,2028,62.2,659
+% BDP,Uvoz,2029,62.3,659
+% BDP,Ostalo,2026,6.1,659
+% BDP,Ostalo,2027,6.0,659
+% BDP,Ostalo,2028,6.1,659
+% BDP,Ostalo,2029,6.3,659
+% BDP,Potrošnja domaćinstava,2026,80.0,659
+% BDP,Potrošnja domaćinstava,2027,82.8,659
+% BDP,Potrošnja domaćinstava,2028,83.8,659
+% BDP,Potrošnja domaćinstava,2029,83.7,659
+% BDP,Bruto investicije,2026,26.1,659
+% BDP,Bruto investicije,2027,25.3,659
+% BDP,Bruto investicije,2028,25.9,659
+% BDP,Bruto investicije,2029,26.5,659
+% BDP,Bruto investicije u osnovna sredstva,2026,23.3,659
+% BDP,Bruto investicije u osnovna sredstva,2027,22.9,659
+% BDP,Bruto investicije u osnovna sredstva,2028,23.6,659
+% BDP,Bruto investicije u osnovna sredstva,2029,24.3,659
+% BDP,Promjena zaliha,2026,2.8,659
+% BDP,Promjena zaliha,2027,2.5,659
+% BDP,Promjena zaliha,2028,2.3,659
+% BDP,Promjena zaliha,2029,2.2,659
+% BDP,Potrošnja države,2026,17.0,659
+% BDP,Potrošnja države,2027,16.9,659
+% BDP,Potrošnja države,2028,15.9,659
+% BDP,Potrošnja države,2029,15.0,659
+% BDP,BDP deflator,2026,3.5,659
+% BDP,BDP deflator,2027,5.8,659
+% BDP,BDP deflator,2028,3.3,659
+% BDP,BDP deflator,2029,3.0,659
+realni rast %,Realni rast BDP-a,2026,4.0,659
+realni rast %,Realni rast BDP-a,2027,6.1,659
+realni rast %,Realni rast BDP-a,2028,3.3,659
+realni rast %,Realni rast BDP-a,2029,3.5,659
+realni rast %,Domaća tražnja,2026,3.4,659
+realni rast %,Domaća tražnja,2027,7.3,659
+realni rast %,Domaća tražnja,2028,3.4,659
+realni rast %,Domaća tražnja,2029,2.7,659
+realni rast %,Potrošnja domaćinstava,2026,4.2,659
+realni rast %,Potrošnja domaćinstava,2027,8.0,659
+realni rast %,Potrošnja domaćinstava,2028,3.0,659
+realni rast %,Potrošnja domaćinstava,2029,2.3,659
+realni rast %,Potrošnja države,2026,1.7,659
+realni rast %,Potrošnja države,2027,6.5,659
+realni rast %,Potrošnja države,2028,3.0,659
+realni rast %,Potrošnja države,2029,3.0,659
+realni rast %,Bruto investicije,2026,2.3,659
+realni rast %,Bruto investicije,2027,6.1,659
+realni rast %,Bruto investicije,2028,5.2,659
+realni rast %,Bruto investicije,2029,5.2,659
+realni rast %,Bruto investicije u osnovna sredstva,2026,8.2,659
+realni rast %,Bruto investicije u osnovna sredstva,2027,6.8,659
+realni rast %,Bruto investicije u osnovna sredstva,2028,5.8,659
+realni rast %,Bruto investicije u osnovna sredstva,2029,5.8,659
+realni rast %,Promjena zaliha,2026,-33.3,659
+realni rast %,Promjena zaliha,2027,0.0,659
+realni rast %,Promjena zaliha,2028,0.0,659
+realni rast %,Promjena zaliha,2029,0.0,659
+realni rast %,Izvoz roba i usluga,2026,-1.5,659
+realni rast %,Izvoz roba i usluga,2027,0.4,659
+realni rast %,Izvoz roba i usluga,2028,2.6,659
+realni rast %,Izvoz roba i usluga,2029,3.3,659
+realni rast %,Uvoz roba i usluga,2026,-0.5,659
+realni rast %,Uvoz roba i usluga,2027,5.1,659
+realni rast %,Uvoz roba i usluga,2028,3.1,659
+realni rast %,Uvoz roba i usluga,2029,1.9,659
+"doprinos rastu, p.p.",Realni rast BDP-a,2026,4.0,659
+"doprinos rastu, p.p.",Realni rast BDP-a,2027,6.1,659
+"doprinos rastu, p.p.",Realni rast BDP-a,2028,3.3,659
+"doprinos rastu, p.p.",Realni rast BDP-a,2029,3.5,659
+"doprinos rastu, p.p.",Domaća tražnja,2026,4.3,659
+"doprinos rastu, p.p.",Domaća tražnja,2027,9.1,659
+"doprinos rastu, p.p.",Domaća tražnja,2028,4.3,659
+"doprinos rastu, p.p.",Domaća tražnja,2029,3.5,659
+"doprinos rastu, p.p.",Potrošnja domaćinstava,2026,3.4,659
+"doprinos rastu, p.p.",Potrošnja domaćinstava,2027,6.4,659
+"doprinos rastu, p.p.",Potrošnja domaćinstava,2028,2.4,659
+"doprinos rastu, p.p.",Potrošnja domaćinstava,2029,1.9,659
+"doprinos rastu, p.p.",Potrošnja države,2026,0.3,659
+"doprinos rastu, p.p.",Potrošnja države,2027,1.1,659
+"doprinos rastu, p.p.",Potrošnja države,2028,0.5,659
+"doprinos rastu, p.p.",Potrošnja države,2029,0.2,659
+"doprinos rastu, p.p.",Bruto investicije,2026,0.6,659
+"doprinos rastu, p.p.",Bruto investicije,2027,1.6,659
+"doprinos rastu, p.p.",Bruto investicije,2028,1.3,659
+"doprinos rastu, p.p.",Bruto investicije,2029,1.4,659
+"doprinos rastu, p.p.",Bruto investicije u osnovna sredstva,2026,1.9,659
+"doprinos rastu, p.p.",Bruto investicije u osnovna sredstva,2027,1.6,659
+"doprinos rastu, p.p.",Bruto investicije u osnovna sredstva,2028,1.3,659
+"doprinos rastu, p.p.",Bruto investicije u osnovna sredstva,2029,1.4,659
+"doprinos rastu, p.p.",Promjena zaliha,2026,-1.3,659
+"doprinos rastu, p.p.",Promjena zaliha,2027,0.0,659
+"doprinos rastu, p.p.",Promjena zaliha,2028,0.0,659
+"doprinos rastu, p.p.",Promjena zaliha,2029,0.0,659
+"doprinos rastu, p.p.",Neto izvoz,2026,-0.3,659
+"doprinos rastu, p.p.",Neto izvoz,2027,-3.0,659
+"doprinos rastu, p.p.",Neto izvoz,2028,-1.0,659
+"doprinos rastu, p.p.",Neto izvoz,2029,0.0,659
+"doprinos rastu, p.p.",Izvoz roba I usluga,2026,-0.6,659
+"doprinos rastu, p.p.",Izvoz roba I usluga,2027,0.1,659
+"doprinos rastu, p.p.",Izvoz roba I usluga,2028,0.9,659
+"doprinos rastu, p.p.",Izvoz roba I usluga,2029,1.2,659
+"doprinos rastu, p.p.",Uvoz roba I usluga,2026,0.3,659
+"doprinos rastu, p.p.",Uvoz roba I usluga,2027,-3.1,659
+"doprinos rastu, p.p.",Uvoz roba I usluga,2028,1.9,659
+"doprinos rastu, p.p.",Uvoz roba I usluga,2029,1.2,659
+%,Rast zaposlenosti,2026,2.4,659
+%,Rast zaposlenosti,2027,1.1,659
+%,Rast zaposlenosti,2028,2.1,659
+%,Rast zaposlenosti,2029,1.4,659
+%,Rast zarada (bruto),2026,2.5,659
+%,Rast zarada (bruto),2027,20.0,659
+%,Rast zarada (bruto),2028,5.0,659
+%,Rast zarada (bruto),2029,5.0,659
+%,Stopa nezaposlenosti,2026,8.5,659
+%,Stopa nezaposlenosti,2027,7.8,659
+%,Stopa nezaposlenosti,2028,7.1,659
+%,Stopa nezaposlenosti,2029,7.0,659
+%,Neto SDI % BDP,2026,5.9,659
+%,Neto SDI % BDP,2027,6.0,659
+%,Neto SDI % BDP,2028,8.4,659
+%,Neto SDI % BDP,2029,9.7,659
+%,Novoodobreni krediti,2026,5.0,659
+%,Novoodobreni krediti,2027,5.0,659
+%,Novoodobreni krediti,2028,6.0,659
+%,Novoodobreni krediti,2029,7.0,659

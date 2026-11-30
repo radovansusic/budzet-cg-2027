@@ -1,0 +1,23 @@
+# Budžet Crne Gore 2027 - otvoreni podaci
+
+> Predlog zakona o budžetu Crne Gore za 2027. godinu (1.805 stranica), rastavljen na 10.600 stavki. Svaka brojka nosi broj stranice zvaničnog PDF-a. Podaci CC BY 4.0. Izrada: Schule, Podgorica, od 2015.
+
+## Podaci
+- [Stavke posebnog dijela](https://radovansusic.github.io/budzet-cg-2027/podaci/posebni_dio_stavke.csv): potrošačka jedinica, program, aktivnost, ekonomska i funkcionalna klasifikacija, iznos u EUR, stranica PDF-a
+- [Opšti dio, član 3](https://radovansusic.github.io/budzet-cg-2027/podaci/opsti_dio_ekonomska.csv): primici i izdaci po ekonomskoj klasifikaciji
+- [Fiskalne projekcije 2026-2029](https://radovansusic.github.io/budzet-cg-2027/podaci/fiskalne_projekcije_2026_2029.csv): centralni, lokalni i opšti nivo, mil EUR i % BDP-a
+- [Zaduživanje i garancije](https://radovansusic.github.io/budzet-cg-2027/podaci/zaduzivanje_garancije.csv): članovi 11 i 12
+- [Makro projekcije](https://radovansusic.github.io/budzet-cg-2027/podaci/makro_projekcije_2026_2029.csv)
+
+## Ključne brojke (stranica PDF-a)
+- Ukupan budžet 5.031.783.662,05 EUR, uključuje otplatu duga 1.203,97 mil (str. 3-6)
+- Izvorni prihodi 3.272,3 mil, izdaci 3.811,7 mil, deficit 539,4 mil = 5,4% BDP-a centralno; 5,9% opšti nivo (str. 660, 662)
+- Nominalni BDP 2027: 9.993,7 mil EUR (str. 659)
+- Minimalna neto zarada 1.000 / 1.250 / 1.400 EUR; prosječna neto 1.040 -> 1.400 EUR (str. 525, 529, 545)
+- Penzije 996,2 mil EUR (+165,0 mil u odnosu na 2026) (str. 5, 660)
+- Kapitalni budžet 304,4 mil EUR (str. 635)
+- Bruto javni dug 64,2% (2026) -> 62,5% BDP-a (2029) (str. 541)
+
+## Izvor
+- [Predlog zakona, portal Skupštine Crne Gore](https://zakoni.skupstina.me/download/364aeb45-f6c1-4586-a399-9a8e244baba8), SHA-256 84ef196f79f90390ef63d5ded7f6b6542efa2929fcbdf75e81207d0817779e1d
+- [Repozitorijum i metodologija](https://github.com/radovansusic/budzet-cg-2027)
