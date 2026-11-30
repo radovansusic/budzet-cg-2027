@@ -133,3 +133,18 @@ D2.update(cinjenice=CINJENICE,tekst=TEKST,dug=dug,dug_str=541,soc=soc,vod=vod,vo
 for l in D2['loans']: l.append(sektor(l[1]))
 json.dump(D2,open(R/'web/data.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
 print('koristi ok', D2['sektori'], sum(x[1] for x in vod), D2['vod_od'], D2['vod_do'])
+
+# ---- Namjena (COFOG) bez otplate glavnice: stablo oblast -> grupa
+S2=rd('podaci/final/srednjorocni_okvir_2027_2029.csv')
+fnaz={r['kod']:r['naziv'] for r in S2 if r['klasifikacija']=='funkcionalna' and r['kod']}
+# nazivi koji se u izvoru prelamaju u dva reda (COFOG, sumarni pregled str. 666-667)
+fnaz.update({'011':'Izvršni i zakonodavni organi, finansijski i fiskalni poslovi, spoljni poslovi','066':'Poslovi stanovanja i zajednice neklasifikovani na drugom mjestu','107':'Socijalno ugrožena lica - neklasifikovano na drugom mjestu'})
+G=collections.defaultdict(lambda: collections.defaultdict(float))
+for r in P:
+    if r['ekonomska_kod'].startswith('46') or not r['funkcija_kod']: continue
+    G[r['funkcija_kod'][:2]][r['funkcija_kod'][:3]]+=float(r['iznos_eur'])
+def cap(t): t=t.strip(); return t[:1].upper()+t[1:].lower() if t.isupper() else t
+fun=[[k,cap(fnaz.get(k,k)),round(sum(v.values())/1e6,2),[[g,cap(fnaz.get(g,fnaz.get(g+'0',g))),round(x/1e6,2)] for g,x in sorted(v.items(),key=lambda y:-y[1])]] for k,v in sorted(G.items(),key=lambda y:-sum(y[1].values()))]
+D3=json.load(open(R/'web/data.json',encoding='utf-8')); D3['fun']=fun; D3['fun_ukupno']=round(sum(f[2] for f in fun),2)
+json.dump(D3,open(R/'web/data.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
+print('fun',D3['fun_ukupno'],[(f[1],f[2]) for f in fun])

@@ -2,7 +2,7 @@
 
 ![Budžet Crne Gore 2027 - Schule](docs/naslovna.png)
 
-Predlog zakona o budžetu Crne Gore za 2027. godinu, od poruke do posljednje stavke: šta donosi zaposlenima, penzionerima i porodicama, kako se finansira i u kakvom fiskalnom okviru. Svaka brojka nosi broj stranice zvaničnog PDF-a, a 65 automatskih provjera ruši objavu ako se bilo koji zbir ili navod ne slaže.
+Predlog zakona o budžetu Crne Gore za 2027. godinu, od ukupnih brojki do posljednje stavke: zarade, penzije, socijalna davanja, kapitalna ulaganja, finansiranje i fiskalni okvir 2026-2029. Svaka brojka nosi broj stranice zvaničnog PDF-a, a 65 automatskih provjera ruši objavu ako se bilo koji zbir ili navod ne slaže.
 
 - Izvor: PDF od 1.805 stranica sa portala Skupštine Crne Gore, preuzet 30.11.2026. ([link](https://zakoni.skupstina.me/download/364aeb45-f6c1-4586-a399-9a8e244baba8))
 - SHA-256: `84ef196f79f90390ef63d5ded7f6b6542efa2929fcbdf75e81207d0817779e1d`

@@ -2,20 +2,20 @@
 
 Sve brojke su iz Predloga zakona o budžetu Crne Gore za 2027; stranica PDF-a u zagradi. Navodi iz obrazloženja mašinski se provjeravaju na navedenoj stranici (`pipeline/check.py`).
 
-## Poruka
-Budžet za 2027. stavlja platu i penziju u centar: Euro model diže minimalnu i prosječnu neto zaradu, prebacuje doprinos za penziju sa radnika na budžet i finansira to porezima na potrošnju.
+## Sažetak
+Najveće promjene u Predlogu za 2027. odnose se na zarade i penzije (Euro model): viša minimalna i prosječna neto zarada, ukidanje doprinosa za penzijsko osiguranje na teret zaposlenog i veći oslonac na poreze na potrošnju. Deficit 2027. je iznad granice od 3% BDP-a, a projekcije ga spuštaju do 2029.
 
-## Rad
+## Zarade
 1. Minimalna neto zarada po obrazovanju: osnovno 600 → 1.000 EUR (+66,7%), srednje 600 → 1.250 EUR (+108,3%), visoko 800 → 1.400 EUR (+75%) (str. 525, 545).
 2. Prosječna neto zarada 1.040 → 1.400 EUR, oko +35% (str. 529).
 3. Obuhvaćeno više od 280.000 zaposlenih (str. 526).
 4. Doprinos za penzijsko osiguranje na teret zaposlenog: 0% (str. 544); porez na dohodak 9% do 4.200 EUR, 15% iznad (str. 526); poresko opterećenje prosječne zarade, prema obrazloženju, oko 5,6% (str. 526).
 
-## Penzija i porodica
+## Penzije i porodica
 5. Izdaci za penzije 831,2 → 996,2 mil EUR (+165,0 mil, skoro 20%) (str. 660); usklađivanje četiri puta godišnje, prosječna penzija iznad 600 EUR od aprila 2027. (str. 545).
 6. Socijalna prava 2027: tuđa njega i pomoć 84,6 mil, dječiji dodaci 59,5 mil, porodiljska odsustva 56,0 mil, naknade nezaposlenima 34,0 mil (str. 5).
 
-## Razvoj
+## Kapitalna ulaganja
 7. Kapitalni budžet 304,4 mil EUR (str. 635), kroz 392 aktivnosti; najveći: brza saobraćajnica B1 Markovići-Lastva Grbaljska i autoput Bar-Boljare po 45 mil.
 8. Ovlašćenje za zaduženje do 4.230,07 mil EUR za 37 razvojnih projekata (str. 12-15); najviše saobraćaj (2.483,7 mil), zatim bezbjednost i odbrana, digitalizacija, voda i komunalno, Univerzitetski klinički centar (313 mil). Za 21 projekat kreditor se bira tokom godine.
 
