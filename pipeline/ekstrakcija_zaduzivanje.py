@@ -18,6 +18,12 @@ def pg_flat(p):
     for k,pg in pos_map:
         if p<k: return pg
     return pos_map[-1][1]
+PN={pg:re.sub(r'\s+',' ',t.replace('\f','')) for pg,t in pages.items()}
+def pg_txt(snippet,fallback):
+    sn=re.sub(r'\s+',' ',snippet)[:45]
+    for pg,t in PN.items():
+        if sn in t: return pg
+    return fallback
 rows=[]
 gar_start=flat.find('izdati garancije')
 cl12=flat.find('Član 12')
@@ -34,7 +40,7 @@ for m in re.finditer(r'(?<![\d\.])(\d{1,2})\.\s+(.*?)u iznosu do\s+([\d\.]+,\d{2
         mk=re.search(r'između (.+?) i (.+?), za',opis)
         if mk: kreditor=mk.group(2)
     rows.append(dict(vrsta=vrsta,rb=int(m.group(1)),opis=opis,kreditor=kreditor,
-        iznos_do_eur=float(m.group(3).replace('.','').replace(',','.')),clan='11',pdf_stranica=pg_flat(start)))
+        iznos_do_eur=float(m.group(3).replace('.','').replace(',','.')),clan='11',pdf_stranica=pg_txt(m.group(1)+'. '+opis,pg_flat(start))))
 for lab,pat,cl in [('EU Instrument za reformu i rast (top-up)',r'Evropska komisija, u iznosu do ([\d\.]+,\d{2})','11'),
                   ('nedostajuća sredstva (ukupno)',r'Nedostajuća sredstva za finansiranje budžeta, u 2027\. godini, iznose ([\d\.]+,\d{2})','12'),
                   ('zaduženje za nedostajuća sredstva',r'zadužiti u iznosu do ([\d\.]+,\d{2}) eura za potrebe obezbjeđenja','12'),

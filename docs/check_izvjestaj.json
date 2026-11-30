@@ -245,6 +245,31 @@
   "detalj": ""
  },
  {
+  "provjera": "Član 1: izvorni prihodi - izdaci = deficit",
+  "rezultat": "PROLAZI",
+  "detalj": "-539,431,412.65"
+ },
+ {
+  "provjera": "Član 1: nedostajuća = deficit - otplata duga - hartije - pozajmice",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Član 1: finansiranje = krediti + imovina + otplate + depoziti",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Član 1 = tabela str. 660 (deficit, primarni, nedostajuća, mil EUR)",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
+  "provjera": "Član 1: kapitalni budžet = zbir K-aktivnosti posebnog dijela",
+  "rezultat": "PROLAZI",
+  "detalj": ""
+ },
+ {
   "provjera": "Član 11: zbir 37 projektnih kredita = limit 4.230.070.000",
   "rezultat": "PROLAZI",
   "detalj": "4,230,070,000"

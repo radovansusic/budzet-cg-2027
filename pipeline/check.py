@@ -80,6 +80,13 @@ for k in ('411','416','42','43','47'):
 ok('2027 tabela: 44 kapitalni (bez 4418) = član 3 (44 - 4418)', abs(fk[('centralni','44',2027)]-(m('44')-m('4418')))<=0.06)
 ok('2027 tabela: otplata duga = član 3 šifra 461', abs(f[('centralni','Otplata duga',2027)]-m('461'))<=0.06)
 ok('2027 tabela: porezi = član 3 šifra 711', abs(fk[('centralni','711',2027)]-o[('primici','711')]/1e6)<=0.06)
+# 3b. član 1 (bilans)
+B={r['stavka']:float(r['iznos_eur']) for r in rd('podaci/final/clan1_bilans.csv')}
+ok('Član 1: izvorni prihodi - izdaci = deficit', abs(B['IZVORNI PRIHODI']-B['IZDACI']-B['DEFICIT'])<0.01, f"{B['DEFICIT']:,.2f}")
+ok('Član 1: nedostajuća = deficit - otplata duga - hartije - pozajmice', abs(B['DEFICIT']-B['OTPLATA DUGA']-B['IZDACI ZA KUPOVINU HARTIJA OD VRIJEDNOSTI']-B['POZAJMICE I KREDITI']-B['NEDOSTAJUĆA SREDSTVA'])<0.01)
+ok('Član 1: finansiranje = krediti + imovina + otplate + depoziti', abs(sum(B[k] for k in ['Pozajmice i krediti','Primici od prodaje imovine','Primici od otplate kredita','Korišćenje depozita države'])-B['FINANSIRANJE'])<0.01)
+ok('Član 1 = tabela str. 660 (deficit, primarni, nedostajuća, mil EUR)', abs(B['DEFICIT']/1e6-f[('centralni','Gotovinski suficit/deficit',2027)])<0.06 and abs(B['PRIMARNI DEFICIT']/1e6-f[('centralni','Primarni suficit/deficit',2027)])<0.06 and abs(B['NEDOSTAJUĆA SREDSTVA']/1e6-f[('centralni','Nedostajuća sredstva',2027)])<0.06)
+ok('Član 1: kapitalni budžet = zbir K-aktivnosti posebnog dijela', abs(B['Kapitalni budžet CG']-sum(float(r['iznos_eur']) for r in P if r['kapitalni']=='da'))<1)
 # 4. zaduživanje
 pk=sum(float(r['iznos_do_eur']) for r in Z if r['vrsta']=='projektni kredit'); lim=[float(r['iznos_do_eur']) for r in Z if r['opis'].startswith('ukupni limit projektnih')][0]
 ok('Član 11: zbir 37 projektnih kredita = limit 4.230.070.000', abs(pk-lim)<1, f'{pk:,.0f}')

@@ -2,18 +2,18 @@
 
 ![Budžet Crne Gore 2027 - Schule](docs/naslovna.png)
 
-Predlog zakona o budžetu Crne Gore za 2027. godinu, od ukupnih brojki do posljednje stavke: zarade, penzije, socijalna davanja, kapitalna ulaganja, finansiranje i fiskalni okvir 2026-2029. Svaka brojka nosi broj stranice zvaničnog PDF-a, a 65 automatskih provjera ruši objavu ako se bilo koji zbir ili navod ne slaže.
+Predlog zakona o budžetu Crne Gore za 2027. godinu, od ukupnih brojki do posljednje stavke: zarade, penzije, socijalna davanja, kapitalna ulaganja, finansiranje i fiskalni okvir 2026-2029. Svaka brojka nosi broj stranice zvaničnog PDF-a, a 65 automatskih provjera zaustavlja objavu ako se bilo koji zbir ili navod ne slaže.
 
 - Izvor: PDF od 1.805 stranica sa portala Skupštine Crne Gore, preuzet 30.11.2026. ([link](https://zakoni.skupstina.me/download/364aeb45-f6c1-4586-a399-9a8e244baba8))
 - SHA-256: `84ef196f79f90390ef63d5ded7f6b6542efa2929fcbdf75e81207d0817779e1d`
-- Interaktivni prikaz: **https://radovansusic.github.io/budzet-cg-2027/** (objavljuje se automatski sa grane `main`)
+- Interaktivni prikaz: https://radovansusic.github.io/budzet-cg-2027/ (objavljuje se automatski sa grane `main`)
 
 | Najveće promjene | Namjena: gdje ide novac |
 |---|---|
-| ![Zarade prije i poslije](docs/poruka.png) | ![Treemap po namjeni](docs/namjena.png) |
-| **Tok novca: 5,03 mlrd EUR** | **Finansiranje: doprinosi i porezi** |
+| ![Zarade prije i poslije](docs/poruka.png) | ![Izdaci po namjeni](docs/namjena.png) |
+| Tok novca: 5,03 mlrd EUR | Finansiranje: doprinosi i porezi |
 | ![Tok novca](docs/tok-novca.png) | ![Vodopad prihoda](docs/finansiranje.png) |
-| **Fiskalni okvir 2026-2029** | **Kapitalna ulaganja** |
+| Fiskalni okvir 2026-2029 | Kapitalna ulaganja |
 | ![Deficit, dug, otplate](docs/fiskalni-okvir.png) | ![Kapitalni projekti i okvir zaduženja](docs/ulaganja.png) |
 
 Grafikoni na stranici su interaktivni: klik na oblast u prikazu po namjeni otvara njene grupe, klik na grupu ili na namjenu u toku novca filtrira pretragu svih stavki.
@@ -23,7 +23,7 @@ Grafikoni na stranici su interaktivni: klik na oblast u prikazu po namjeni otvar
 | Pokazatelj | Iznos | Stranica PDF-a |
 |---|---:|---:|
 | Minimalna neto zarada (osnovno / srednje / visoko obrazovanje) | 1.000 / 1.250 / 1.400 EUR | 525, 545 |
-| Prosječna neto zarada | 1.040 → 1.400 EUR (+35%) | 529 |
+| Prosječna neto zarada, cilj iz obrazloženja | 1.040 → 1.400 EUR (+35%) | 529 |
 | Zaposleni obuhvaćeni Euro modelom | više od 280.000 | 526 |
 | Doprinos za penziju na teret zaposlenog | 0% | 544 |
 | Izdaci za penzije | 996,2 mil EUR (+165,0 mil) | 5, 660 |
@@ -58,14 +58,6 @@ Detaljni nalazi sa obrazloženjem: [docs/NALAZI.md](docs/NALAZI.md).
 
 Opis kolona: [docs/DATA_CONTRACTS.md](docs/DATA_CONTRACTS.md). Šta nije pronađeno ili nedostaje u izvoru: [docs/NIJE_PRONADJENO.md](docs/NIJE_PRONADJENO.md).
 
-## Ponavljanje cijelog postupka
-
-```bash
-pip install -r requirements.txt   # pdfplumber; potreban je i poppler-utils (pdftotext)
-make sve                          # ekstrakcija, provjere, web podaci
-make provjera                     # samo provjere; izlazni kod 1 ako nešto padne
-```
-
 ## Provjere
 
 `pipeline/check.py` pokreće 65 provjera, među njima:
@@ -78,23 +70,23 @@ make provjera                     # samo provjere; izlazni kod 1 ako nešto padn
 
 Rezultat posljednjeg pokretanja: [docs/check_izvjestaj.json](docs/check_izvjestaj.json).
 
-## Metodologija i ograničenja
+## Metodologija
 
-[METODOLOGIJA.md](METODOLOGIJA.md). Ukratko: tekstualni sloj izvučen je dva puta (pdftotext i pdfplumber); tri tabele koje su u PDF-u slike prepisane su ručno uz OCR kao pomoćni sloj i provjerene identitetima. Ništa nije procijenjeno: kad brojka nije u dokumentu, to je navedeno.
+Postupak je ponovljiv; detalji su u [METODOLOGIJA.md](METODOLOGIJA.md). Ništa nije procijenjeno: kad brojka nije u dokumentu, to je navedeno.
 
 ## Istorija verzija
 
-[CHANGELOG.md](CHANGELOG.md). Planirano: v1.1 posle amandmana u Skupštini, v2.0 za usvojeni zakon, zatim mjesečno poređenje sa izvršenjem.
+[CHANGELOG.md](CHANGELOG.md). Planirano: v1.1 poslije amandmana u Skupštini, v2.0 za usvojeni zakon.
 
 ## Licence i citiranje
 
 Kod: MIT ([LICENSE](LICENSE)). Podaci i tekstovi: CC BY 4.0 ([LICENSE-DATA.md](LICENSE-DATA.md)). Citiranje: [CITATION.cff](CITATION.cff).
 
-Greška? Otvorite Issue sa brojem stranice i ispravka ide u CHANGELOG, javno.
+Greška? Otvorite prijavu (Issue) sa brojem stranice i ispravka ide u CHANGELOG, javno.
 
 ---
 
-Napravio [Schule](https://schule.co.me), konsultantska kuća iz Podgorice, osnovano 2015. · office@schule.co.me
+Izrada: [Schule](https://schule.co.me), konsultantska kuća iz Podgorice, od 2015. · office@schule.co.me
 
 Analiza je nezavisna i zasnovana isključivo na zvaničnom dokumentu.
 

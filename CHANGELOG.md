@@ -9,4 +9,3 @@
 ## Planirano
 - v1.1: amandmani usvojeni u Skupštini (svaka izmjena kao poseban red sa izvorom).
 - v2.0: usvojeni zakon.
-- Mjesečno: poređenje sa izvršenjem budžeta.

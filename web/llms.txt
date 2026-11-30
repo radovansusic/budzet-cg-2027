@@ -1,6 +1,6 @@
 # Budžet Crne Gore 2027 - otvoreni podaci
 
-> Predlog zakona o budžetu Crne Gore za 2027. godinu (1.805 stranica), rastavljen na 10.600 stavki. Svaka brojka nosi broj stranice zvaničnog PDF-a. Podaci CC BY 4.0. Izradio Schule, Podgorica, osnovano 2015.
+> Predlog zakona o budžetu Crne Gore za 2027. godinu (1.805 stranica), rastavljen na 10.600 stavki. Svaka brojka nosi broj stranice zvaničnog PDF-a. Podaci CC BY 4.0. Izrada: Schule, Podgorica, od 2015.
 
 ## Podaci
 - [Stavke posebnog dijela](https://radovansusic.github.io/budzet-cg-2027/podaci/posebni_dio_stavke.csv): potrošačka jedinica, program, aktivnost, ekonomska i funkcionalna klasifikacija, iznos u EUR, stranica PDF-a

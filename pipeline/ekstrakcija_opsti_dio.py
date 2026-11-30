@@ -29,3 +29,13 @@ for r in rows:
 with open(out,'w',newline='',encoding='utf-8') as f:
     w=csv.DictWriter(f,fieldnames=list(rows[0].keys())); w.writeheader(); w.writerows(rows)
 for r in rows: print(r['vrsta'],r['ekonomska_kod'],r['naziv'][:55],r['iznos_eur'],r['pdf_stranica'])
+
+# Član 1 (PDF str. 2): bilans budžeta - prihodi, izdaci, deficit, finansiranje
+t=subprocess.run(['pdftotext','-f','2','-l','2','-layout',pdf,'-'],capture_output=True,text=True).stdout
+b=[]
+for l in t.splitlines():
+    m=re.match(r'^\s*([A-ZČĆŠŽĐa-zčćšžđ][^\d\-]+?)\s+(-?\d{1,3}(?:,\d{3})*\.\d{2})$',l)
+    if m: b.append(dict(stavka=m.group(1).strip(),iznos_eur=float(m.group(2).replace(',','')),pdf_stranica=2,dokument='Predlog zakona o budžetu CG za 2027, član 1'))
+with open(out.replace('opsti_dio_ekonomska','clan1_bilans'),'w',newline='',encoding='utf-8') as f:
+    w=csv.DictWriter(f,fieldnames=list(b[0].keys())); w.writeheader(); w.writerows(b)
+print('član 1:',len(b),'redova')

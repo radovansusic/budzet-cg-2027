@@ -21,9 +21,10 @@ src=[['PDV',g('7114'),3],['Akcize',g('7115'),3],['Porez na dobit',g('7112'),3],[
  ['Ostali porezi',g('7116')+g('7118'),3],['Doprinosi',g('712'),3],['Takse, naknade, ostalo',g('713')+g('714')+g('715'),3],
  ['Donacije',g('74'),3],['Imovina i povrat kredita',g('72')+g('73'),3],['Novi krediti',g('75'),3],['Depoziti države',g('DEP'),3]]
 e=lambda k: o[('izdaci',k)]
-use=[['Penzije',e('423'),5],['Otplata duga',e('46'),6],['Plate u državnom sektoru',e('411')+e('412'),3],['Transferi institucijama',e('43'),5],
- ['Socijalna prava',e('421')+e('422')+e('424')+e('425'),5],['Kapitalni izdaci',e('44'),6],['Kamate',e('416'),3],
- ['Robe i usluge',e('413')+e('414')+e('415')+e('417')+e('419'),3],['Subvencije',e('418'),4],['Rezerve i pozajmice',e('47')+e('45'),6]]
+use=[['Penzije',e('423'),5],['Otplata duga',e('46'),6],['Zarade u državnom sektoru',e('411')+e('412'),4],['Transferi institucijama',e('43'),5],
+ ['Socijalna prava',e('421')+e('422')+e('424')+e('425'),5],['Kapitalni izdaci',e('44'),6],['Kamate',e('416'),4],
+ ['Robe i usluge',e('413')+e('414')+e('415')+e('417')+e('419'),4],['Subvencije',e('418'),4],['Rezerve i pozajmice',e('47')+e('45'),6]]
+use.sort(key=lambda x:-x[1])
 assert abs(sum(x[1] for x in src)-o[('primici','UKUPNO')])<0.01 and abs(sum(x[1] for x in use)-e('4'))<0.01
 # promjene 2026->2027 centralni (3-cifreni + 74, 44)
 chg=[]
@@ -74,7 +75,7 @@ D=dict(
  ukupno=o[('izdaci','4')], src=src, use=use, chg=chg,
  fisk={k:dict(c=ser('centralni',k),g=ser('opsti',k) if ('opsti',k) in fk else None,p=fp[('centralni',k)]) for k in ['Gotovinski suficit/deficit','Primarni suficit/deficit','Otplata duga','Nedostajuća sredstva','Gotovinski suficit/deficit tekuće potrošnje','416','BDP (mil. EUR)']},
  pj=pjl, lupa=lupa, mali=mali, n_stavki=len(P), loans=loans, gar=gar, ovl=ovl, macro=macro,
- kapitalni=dict(iznos=round(sum(float(r['iznos_eur']) for r in kap)/1e6,2),aktivnosti=len({(r['pj_kod'],r['aktivnost_kod']) for r in kap})),
+ kapitalni=dict(iznos=round(sum(float(r['iznos_eur']) for r in kap)/1e6,2),aktivnosti=len({r['aktivnost_kod'] for r in kap}),saobracaj=round(sum(float(r['iznos_eur']) for r in kap if r['pj_kod']=='42703')/1e6,2),saobracaj_str=min(int(r['pdf_stranica']) for r in kap if r['pj_kod']=='42703')),
  provjere=C)
 json.dump(D,open(R/'web/data.json','w',encoding='utf-8'),ensure_ascii=False,separators=(',',':'))
 # stavke kompaktno
@@ -114,20 +115,21 @@ vod=[['PDV',d('7114')],['Porez na dohodak',d('7111')],['Akcize',d('7115')],['Por
 # kapitalni projekti
 ka=collections.defaultdict(float); kn={}; kpg={}
 for r in kap:
-    k=(r['pj_kod'],r['aktivnost_kod']); ka[k]+=float(r['iznos_eur']); kn[k]=re.sub(r'^\(SAP \w+\)\s*','',re.sub(r'\)(?=\S)',') ',r['aktivnost'])); kpg.setdefault(k,int(r['pdf_stranica']))
+    k=(r['pj_kod'],r['aktivnost_kod']); ka[k]+=float(r['iznos_eur']); kn[k]=re.sub(r'^\(SAP \w+\)\s*','',re.sub(r'\)(?=\S)',') ',r['aktivnost'])).replace('˝','"'); kpg.setdefault(k,int(r['pdf_stranica']))
 kp=[[kn[k],pjn[k[0]],round(v/1e6,2),kpg[k]] for k,v in sorted(ka.items(),key=lambda x:-x[1])[:10]]
 # portfelj kredita po sektoru
 def sektor(t):
     t=t.lower()
     for s,ks in [('Saobraćaj',['put','autoput','dionic','pruge','željezn','saobraćajn','lučk','transport','obilaznic']),('Zdravstvo',['klinič','zdravst','bolnic']),
-                 ('Voda i komunalno',['vod','otpad','deponij','komunaln']),('Bezbjednost i odbrana',['odbran','vojsk','helikopter','vojn','unutrašnjih','sprovođenje zakona','skener','krivičn','letjelic']),
-                 ('Obrazovanje i djeca',['obrazov','predškol']),('Stanovanje i kultura',['stamben','muzej']),('Digitalno',['data centr','internet','tax','nekretnin','mapiranj'])]:
+                 ('Bezbjednost i odbrana',['odbran','vojsk','helikopter','vojn','unutrašnjih','sprovođenje zakona','skener','krivičn','letjelic']),
+                 ('Obrazovanje i djeca',['obrazov','predškol']),('Stanovanje i kultura',['stamben','muzej']),('Voda i komunalno',['vod','otpad','deponij','komunaln']),('Digitalno',['data centr','internet','tax','nekretnin','mapiranj'])]:
         if any(k in t for k in ks): return s
     return 'Ostalo'
 sek=collections.defaultdict(lambda:[0,0.0])
 for l in loans: s=sektor(l[1]); sek[s][0]+=1; sek[s][1]+=l[3]
 D2=json.load(open(R/'web/data.json',encoding='utf-8'))
-D2.update(cinjenice=CINJENICE,tekst=TEKST,dug=dug,dug_str=541,soc=soc,vod=vod,vod_od=fk[('centralni','Izvorni prihodi')][2026][0],vod_do=fk[('centralni','Izvorni prihodi')][2027][0],
+B1={r['stavka']:float(r['iznos_eur']) for r in rd('podaci/final/clan1_bilans.csv')}
+D2.update(clan1=B1,cinjenice=CINJENICE,tekst=TEKST,dug=dug,dug_str=541,soc=soc,vod=vod,vod_od=fk[('centralni','Izvorni prihodi')][2026][0],vod_do=fk[('centralni','Izvorni prihodi')][2027][0],
           kp=kp,sektori=sorted([[k,v[0],round(v[1],2)] for k,v in sek.items()],key=lambda x:-x[2]),
           makro2=dict(nezap={k:v for k,v in mk[('%','Stopa nezaposlenosti')].items()},sdi={k:v for k,v in mk[('%','Neto SDI % BDP')].items()}))
 for l in D2['loans']: l.append(sektor(l[1]))
