@@ -32,8 +32,8 @@ h1{font-size:clamp(32px,4.8vw,52px)}h2{font-size:clamp(26px,3vw,36px)}h3{font-si
 p{max-width:70ch;margin:0 0 12px}.mut{color:var(--mut)}.sm{font-size:13px}
 a{color:var(--stl)}a.pg{font-size:13px;color:var(--mut);text-decoration:none;border-bottom:1px dotted var(--mut);white-space:nowrap}a.pg:hover{color:var(--bor)}
 nav.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-nav .scroll{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto;white-space:nowrap}
-nav a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;font-weight:500}nav a:hover{color:var(--bor)}
+nav .scroll{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);display:flex;align-items:center;gap:18px;padding:0 max(5vw,16px);max-width:1240px;margin:0 auto;white-space:nowrap}
+nav a{flex:none;display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;font-size:14px;font-weight:500}nav a:hover{color:var(--bor)}
 .lux{--bg:#4a0a2c;--ink:#f6f1e9;--mut:#dcc9d1;--stl:#9cc8da;--bor:#d8b15e;--gold:#e4c27a;--line:rgba(246,241,233,.18);background:radial-gradient(120% 90% at 85% 10%,#7a1450 0%,#5a0c36 45%,#3c0723 100%);color:var(--ink)}
 .lux h1,.lux h2{color:#fbf7f0}.lux a.pg{color:#e8d9df;border-color:#c9a9b6}.lux a{color:#e4c27a}
 .eyebrow{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:14px;margin:0 0 14px}.eyebrow:after{content:"";flex:1;max-width:220px;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
@@ -88,6 +88,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
 <body>
 <nav class="top" aria-label="Sekcije"><img class="cgflag" src="img/zastava.png" width="30" height="15" alt="Zastava Crne Gore"><div class="scroll"><a href="#poruka">Pregled</a><a href="#namjena">Namjena</a><a href="#plata">Zarade</a><a href="#penzija">Penzije i davanja</a><a href="#razvoj">Ulaganja</a><a href="#finansiranje">Finansiranje</a><a href="#tok">Kuda ide novac</a><a href="#okvir">Fiskalni okvir</a><a href="#ko">Ko troši</a><a href="#pretraga">Pretraga</a><a href="#provjere">Provjere</a><a href="#metod">Izvor</a></div></nav>
 
+<main>
 <section class="band lux heroimg" id="poruka"><div class="wrap">
  <div class="hero">
   <div><p class="eyebrow">Predlog budžeta Crne Gore 2027 · otvoreni podaci</p>
@@ -208,6 +209,7 @@ table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-bl
  <div><h2>Preuzimanje</h2><p>Otvoreni podaci u CSV formatu, licenca CC BY 4.0.</p><ul id="dl"></ul></div>
 </div></section>
 
+</main>
 <footer class="band lux"><div class="wrap"><p class="mark"><img src="img/zastava.png" width="36" height="18" alt="Zastava Crne Gore" style="vertical-align:middle;margin:0 12px 5px 0;box-shadow:0 0 0 1px rgba(0,0,0,.15)">Schule<span>osnovano 2015.</span></p><p>Konsultantska kuća iz Podgorice · <a href="https://schule.co.me">schule.co.me</a> · office@schule.co.me</p><p class="sm mut">Analiza je zasnovana na zvaničnom dokumentu; granica deficita iz Zakona o budžetu i fiskalnoj odgovornosti. Uočili ste grešku? Prijavite je na GitHub-u kroz Issues, uz broj stranice.</p></div></footer>
 
 <script>
